@@ -159,7 +159,7 @@ for _t in soup.find_all("table"):
 
 # paragraph breaks: LaTeX \\ inside paragraphs became <br>; give them real spacing
 for _br in soup.find_all("br"):
-    if _br.parent and _br.parent.name == "p":
+    if _br.parent and _br.parent.name == "p" and _br.parent.parent.name != "blockquote":  # keep verse lines tight
         _sp = soup.new_tag("span"); _sp["class"] = "pbr"
         _br.replace_with(_sp)
 
