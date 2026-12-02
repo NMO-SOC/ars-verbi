@@ -281,10 +281,17 @@
           },
           {
             "t": "speech",
-            "x": 190,
+            "x": 120,
             "y": 60,
-            "s": "Was she a witch? Maybe.",
-            "w": 130
+            "s": "Was she a witch?",
+            "w": 86
+          },
+          {
+            "t": "speech",
+            "x": 214,
+            "y": 60,
+            "s": "Maybe",
+            "w": 52
           }
         ]
       }

@@ -13,27 +13,191 @@ INK = '#3d3629'
 
 ACCENT = '#d0644a'
 
-def person(x, y, c=None, s=1.0, label=None, slip=False, dashed=False, **_):
-    c = c or PEOPLE[0]
-    st = ' fill="none" stroke="#777" stroke-width="1" stroke-dasharray="3 2"' if dashed else ' fill="%s"' % c
-    g = '<g transform="translate(%s %s) scale(%s)"><circle cx="0" cy="-25" r="5.5"%s/><rect x="-6" y="-19" width="12" height="19" rx="4"%s/>' % (x, y, s, st, st)
-    if slip:
-        g += '<rect x="4" y="-15" width="8" height="6" fill="#fff" stroke="#777" stroke-width=".6"/>'
-    g += '</g>'
+import itertools, re as _re
+_UID = itertools.count(1)
+SKIN = '#e2bf9c'
+
+
+def _rgb(h):
+    return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+
+
+def _hexc(r, g, b):
+    return '#%02x%02x%02x' % tuple(max(0, min(255, int(round(v)))) for v in (r, g, b))
+
+
+def shade(h, f):
+    """f < 1 darkens, f > 1 lightens toward white."""
+    r, g, b = _rgb(h)
+    if f <= 1:
+        return _hexc(r * f, g * f, b * f)
+    t = f - 1
+    return _hexc(r + (255 - r) * t, g + (255 - g) * t, b + (255 - b) * t)
+
+
+_FEMRE = _re.compile(r"^(Mrs|Miss|Mademoiselle|Marcia|Tessie|Sara|Miranda|Marion|Irma|Edith|Helen|Nancy|Judy|Jean|Margie|Janey|Eva|Daphne|Clara|Carol|Elizabeth|Laurie's mother|the woman|his mother|her mother|mother|the girl|girl|woman|women|The Florist|Florist)", _re.I)
+_HANDS = {
+    'stand': ((-7.8, -15), (7.8, -15)), 'carry': ((-2.5, -20), (2.5, -20)), 'hold_r': ((-7.8, -15), (9.5, -22)),
+    'point': ((-7.8, -15), (15, -29)), 'arms_up': ((-10.5, -43), (10.5, -43)), 'reach': ((-7.8, -15), (13, -21)),
+    'wave': ((-7.8, -15), (11, -42)), 'hand_up': ((-7.8, -15), (9, -43)), 'back': ((-3, -17), (3, -17)),
+    'out': ((-15, -24), (15, -24)), 'hips': ((-9, -19), (9, -19)), 'cover': ((-3.5, -33), (3.5, -33)),
+    'both_r': ((6, -22), (10, -22)), 'fold': ((-3, -21), (3, -21)),
+}
+
+
+def _ghost(x, y, c, s, label):
+    st = ' fill="none" stroke="#777" stroke-width="1" stroke-dasharray="3 2"'
+    g = '<g transform="translate(%s %s) scale(%s)"><circle cx="0" cy="-25" r="5.5"%s/><rect x="-6" y="-19" width="12" height="19" rx="4"%s/></g>' % (x, y, s, st, st)
     if label:
         g += '<text x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (x, y + 10 + 2 * s, INK, E(label))
     return g
 
-def crowd(x, y, n, cols=5, gap=14, scale=0.8, c=None, **_):
+
+def _held(name, hx, hy):
+    d = {
+        'stone': '<ellipse cx="0" cy="-1" rx="3.4" ry="2.6" fill="#8d8d90" stroke="#5f5f64" stroke-width=".5"/><ellipse cx="-1" cy="-2" rx="1.2" ry=".8" fill="#c4c4c8"/>',
+        'bigstone': '<ellipse cx="0" cy="-3" rx="6.4" ry="4.8" fill="#8d8d90" stroke="#5f5f64" stroke-width=".6"/><ellipse cx="-2" cy="-4.6" rx="2.2" ry="1.3" fill="#c4c4c8"/>',
+        'pebbles': '<circle cx="-1.5" cy="-1" r="1.6" fill="#8d8d90"/><circle cx="1.5" cy="-1.5" r="1.4" fill="#a0a0a4"/><circle cx="0" cy="-3" r="1.3" fill="#7d7d82"/>',
+        'slip': '<rect x="-2.2" y="-6" width="4.4" height="6" fill="#fff" stroke="#8a8a8a" stroke-width=".5"/>',
+        'slip_open': '<rect x="-3.6" y="-8" width="7.2" height="8" fill="#fff" stroke="#8a8a8a" stroke-width=".5"/>',
+        'slip_spot': '<rect x="-3.6" y="-8" width="7.2" height="8" fill="#fff" stroke="#8a8a8a" stroke-width=".5"/><circle cx="0" cy="-4" r="1.9" fill="#111"/>',
+        'box': '<rect x="-7" y="-5" width="14" height="10" fill="#1d1d1f" stroke="#444" stroke-width=".6"/><path d="M4 -5 l1.5 3 l-1 3" stroke="#8a6a3a" stroke-width=".8" fill="none"/>',
+        'stool': '<ellipse cx="0" cy="2" rx="7" ry="1.8" fill="#8a6a3a"/><path d="M-4 3 l-2 9 M4 3 l2 9 M0 4 v9" stroke="#6b4a2a" stroke-width="1.4"/>',
+        'cup': '<rect x="-2.4" y="-4" width="4.8" height="4" fill="#fff" stroke="#888" stroke-width=".5"/>',
+        'bag': '<rect x="-3.5" y="-2" width="7" height="8" fill="#8a6a3a" stroke="#5a4020" stroke-width=".5"/><path d="M-2 -2 q2 -4 4 0" stroke="#5a4020" fill="none" stroke-width=".7"/>',
+        'flowers': '<path d="M0 0 v-7 M-2 0 l-1 -6 M2 0 l1 -6" stroke="#4f7a3a" stroke-width=".8"/><circle cx="0" cy="-8" r="1.8" fill="#e68aa6"/><circle cx="-3" cy="-7" r="1.6" fill="#f4d44a"/><circle cx="3" cy="-7" r="1.6" fill="#d94f5c"/>',
+        'book': '<rect x="-3.4" y="-6" width="6.8" height="8" fill="#5a6a8a" stroke="#333" stroke-width=".5"/>',
+        'paper': '<rect x="-3.4" y="-8" width="6.8" height="9" fill="#fffef6" stroke="#999" stroke-width=".5"/><path d="M-2 -6 h4 M-2 -4 h4 M-2 -2 h4" stroke="#ccc" stroke-width=".5"/>',
+        'stick': '<path d="M0 3 L4 -14" stroke="#7a5a3a" stroke-width="1.3"/>',
+        'scythe': '<path d="M0 4 L3 -26" stroke="#7a5a3a" stroke-width="1.3"/><path d="M3 -26 q10 -3 14 4" stroke="#aaa" stroke-width="1.6" fill="none"/>',
+        'plate': '<ellipse cx="0" cy="-1" rx="4.4" ry="1.6" fill="#f0e0b8" stroke="#aa8a50" stroke-width=".5"/>',
+        'cigar': '<path d="M0 -1 l5 -2" stroke="#6a4a2a" stroke-width="1.4"/>',
+        'coat': '<path d="M-3 0 q3 -8 6 0" stroke="#5a5a64" stroke-width="2" fill="none"/>',
+        'lollipop': '<path d="M0 0 v-7" stroke="#c8c8c8" stroke-width=".8"/><circle cx="0" cy="-9" r="2.6" fill="#d94f5c"/>',
+        'pail': '<path d="M-3 -5 h6 l-1 6 h-4z" fill="#8a9aa6" stroke="#556" stroke-width=".4"/>',
+    }
+    return '<g transform="translate(%s %s)">%s</g>' % (hx, hy, d.get(name, ''))
+
+
+def person(x, y, c=None, s=1.0, label=None, slip=False, dashed=False, hair=None, hat=None, outfit=None, pose=None,
+           holding=None, age=None, flip=False, build=None, **_):
+    """A faceless figure with a body, clothing, hair and hands. outfit: dress/apron/shirt/suit/coat; pose: see _HANDS or 'sit';
+    holding: see _held; age: child/old; build: round."""
+    c = c or PEOPLE[0]
+    if dashed:
+        return _ghost(x, y, c, s, label)
+    k = 0.8 * s * (0.74 if age == 'child' else 1.0)
+    fem = bool(label and _FEMRE.match(label))
+    outfit = outfit or ('dress' if fem else 'shirt')
+    if slip and not holding:
+        holding = 'slip'
+    pose = pose or ('hold_r' if holding else 'stand')
+    hair = hair or ('#e6e2da' if age == 'old' else '#4a3a2c')
+    sit = pose == 'sit'
+    hl, hr = _HANDS['stand' if sit else pose]
+    hw = 6.2 * (1.4 if build == 'round' else 1.0)
+    sleeve = c if outfit != 'apron' else c
+    longhair = outfit in ('dress', 'apron') and age != 'child' and age != 'old' or (age == 'child' and fem)
+    trouser = '#4d5870' if outfit == 'shirt' else shade(c, 0.66)
+    p = []
+    p.append('<ellipse cx="0" cy="1" rx="%s" ry="2" fill="#000" opacity=".16"/>' % (9 * (1.3 if build == 'round' else 1)))
+    if sit:
+        p.append('<g transform="translate(0 9)">')
+    # lower body
+    if outfit in ('dress', 'apron'):
+        p.append('<path d="M-%s -18 L%s -18 L%s -4 L-%s -4Z" fill="%s"/>' % (hw, hw, hw + 3.4, hw + 3.4, shade(c, 0.94)))
+        p.append('<path d="M-%s -9 L%s -9" stroke="%s" stroke-width=".6" opacity=".5"/>' % (hw + 1.4, hw + 1.4, shade(c, 0.7)))
+        p.append('<rect x="-3.8" y="-4.2" width="2.6" height="3.6" fill="%s"/><rect x="1.2" y="-4.2" width="2.6" height="3.6" fill="%s"/>' % (SKIN, SKIN))
+        p.append('<rect x="-4.4" y="-1" width="3.6" height="1.6" rx=".6" fill="#2e2622"/><rect x="0.8" y="-1" width="3.6" height="1.6" rx=".6" fill="#2e2622"/>')
+    elif outfit == 'coat':
+        p.append('<path d="M-%s -29 L%s -29 L%s -6 L-%s -6Z" fill="%s"/>' % (hw, hw, hw + 2, hw + 2, c))
+        p.append('<path d="M0 -29 V-6" stroke="%s" stroke-width=".6"/>' % shade(c, 0.6))
+        p.append('<rect x="-4" y="-6" width="3.2" height="5.4" fill="%s"/><rect x="0.8" y="-6" width="3.2" height="5.4" fill="%s"/>' % (trouser, trouser))
+        p.append('<rect x="-4.6" y="-1" width="3.8" height="1.6" rx=".6" fill="#2e2622"/><rect x="0.8" y="-1" width="3.8" height="1.6" rx=".6" fill="#2e2622"/>')
+    else:
+        lw = 4.2 * (1.25 if build == 'round' else 1)
+        leg_h = 5 if sit else 14
+        p.append('<rect x="-%s" y="%s" width="%s" height="%s" fill="%s"/><rect x="0.5" y="%s" width="%s" height="%s" fill="%s"/>' % (
+            lw + 0.2, -14 if not sit else -14, lw - 0.2, leg_h, trouser, -14, lw - 0.2, leg_h, trouser))
+        if not sit:
+            p.append('<rect x="-%s" y="-1.2" width="%s" height="1.8" rx=".7" fill="#2e2622"/><rect x="0.3" y="-1.2" width="%s" height="1.8" rx=".7" fill="#2e2622"/>' % (lw + 0.6, lw + 0.4, lw + 0.4))
+    # torso
+    if outfit != 'coat':
+        p.append('<rect x="-%s" y="-29" width="%s" height="%s" rx="2.2" fill="%s"/>' % (hw, 2 * hw, 14 if outfit not in ('dress', 'apron') else 12, c))
+        if build == 'round':
+            p.append('<ellipse cx="0" cy="-19" rx="%s" ry="6.4" fill="%s"/>' % (hw, c))
+    if outfit == 'apron':
+        p.append('<rect x="-4.6" y="-26" width="9.2" height="19" rx="1.2" fill="#f2eee4" stroke="#b8b0a0" stroke-width=".4"/>')
+    if outfit == 'suit':
+        p.append('<path d="M-2.4 -29 L2.4 -29 L0 -20Z" fill="#f4f1ea"/><path d="M0 -28 V-21" stroke="%s" stroke-width="1" /><path d="M-2.4 -29 L-4.6 -19 M2.4 -29 L4.6 -19" stroke="%s" stroke-width=".6"/>' % (shade(c, 0.5), shade(c, 0.6)))
+    # arms
+    for (ax, ay), sx in ((hl, -1), (hr, 1)):
+        p.append('<path d="M%s -28 L%s %s" stroke="%s" stroke-width="3" stroke-linecap="round"/>' % (sx * hw * 0.92, ax, ay, sleeve))
+        p.append('<circle cx="%s" cy="%s" r="1.9" fill="%s"/>' % (ax, ay, SKIN))
+    # head, hair, hat
+    if longhair:
+        p.append('<rect x="-5.9" y="-39" width="11.8" height="11" rx="3" fill="%s"/>' % hair)
+    p.append('<rect x="-1.7" y="-31.4" width="3.4" height="3.4" fill="%s"/>' % SKIN)
+    p.append('<circle cx="0" cy="-35.4" r="5.3" fill="%s"/>' % SKIN)
+    p.append('<path d="M-5.5 -35.6 A5.5 5.5 0 0 1 5.5 -35.6 Q0 -38.4 -5.5 -35.6Z" fill="%s"/>' % hair)
+    if hat:
+        p.append('<ellipse cx="0" cy="-39.6" rx="8" ry="1.9" fill="%s"/><rect x="-4.8" y="-46.4" width="9.6" height="7.2" rx="2" fill="%s"/>' % (hat, hat))
+    # held item
+    if holding:
+        hx, hy = (0, -20) if pose in ('carry', 'fold') else hr
+        p.append(_held(holding, hx, hy))
+    if sit:
+        p.append('</g>')
+    flipt = ' scale(-1 1)' if flip else ''
+    g = '<g transform="translate(%s %s) scale(%s)%s">%s</g>' % (x, y, k, flipt, ''.join(p))
+    if label:
+        g += '<text x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (x, y + 10 + 2 * s, INK, E(label))
+    return g
+
+def crowd(x, y, n, cols=5, gap=14, scale=0.8, c=None, kind=None, pose=None, **_):
+    outfits = {'women': ['dress', 'dress', 'apron'], 'men': ['shirt', 'suit', 'shirt'], 'kids': ['shirt', 'dress', 'shirt'], 'girls': ['dress', 'dress', 'dress']}
+    mix = ['shirt', 'dress', 'suit', 'dress', 'shirt', 'coat']
+    hairs = ['#4a3a2c', '#2a2018', '#7a5a3a', '#b08a50', '#8a8a8a', '#5a4636']
     out = ''
     for i in range(n):
         row = i // cols
-        out += person(x + (i % cols) * gap + (gap / 2 if row % 2 else 0), y + row * gap * 0.95, c or PEOPLE[i % len(PEOPLE)], scale)
+        col = (PEOPLE[i % len(PEOPLE)] if not c else shade(c, (0.88, 1.0, 1.12)[i % 3]))
+        of = outfits[kind][i % 3] if kind in outfits else mix[i % len(mix)]
+        out += person(x + (i % cols) * gap + (gap / 2 if row % 2 else 0), y + row * gap * 0.95, col, scale, outfit=of,
+                      hair=hairs[(i * 5 + row) % len(hairs)], age='child' if kind in ('kids', 'girls') else None, pose=pose)
     return out
 
-def building(x, w, h, label='', **_):
-    return ('<rect x="%s" y="%s" width="%s" height="%s" fill="#cdbb9c" stroke="#9a8a6c"/><rect x="%s" y="%s" width="%s" height="6" fill="#a8977a"/>'
-            '<text x="%s" y="%s" font-size="8" text-anchor="middle" fill="%s">%s</text>') % (x, 96 - h, w, h, x, 96 - h, w, x + w / 2, 96 - h / 2 + 3, INK, E(label))
+def building(x, w, h, label='', kind=None, **_):
+    y0 = 96 - h
+    wall = '#cdbb9c'
+    out = ['<rect x="%s" y="%s" width="%s" height="%s" fill="%s" stroke="%s"/>' % (x, y0, w, h, wall, shade(wall, 0.72))]
+    out.append('<rect x="%s" y="%s" width="%s" height="6" fill="%s"/><path d="M%s %s h%s" stroke="%s" stroke-width=".6"/>' % (x - 2, y0 - 2, w + 4, shade(wall, 0.66), x - 2, y0 + 4, w + 4, shade(wall, 0.5)))
+    for yy in range(int(y0) + 12, 95, 7):
+        out.append('<path d="M%s %s h%s" stroke="%s" stroke-width=".4" opacity=".45"/>' % (x, yy, w, shade(wall, 0.78)))
+    has_door = h >= 36
+    cols = max(1, int((w - 8) // 22))
+    ww = 10
+    gap = (w - cols * ww) / (cols + 1)
+    top = y0 + (17 if label else 11)
+    limit = 96 - (19 if has_door else 3)
+    wy = top
+    while wy + 12 <= limit:
+        for ci in range(cols):
+            wx = x + gap + ci * (ww + gap)
+            if has_door and wy + 12 > 96 - 24 and abs((wx + ww / 2) - (x + w / 2)) < 11:
+                continue
+            out.append('<rect x="%.1f" y="%.1f" width="%s" height="12" fill="#cfe0ea" stroke="%s" stroke-width="1"/><path d="M%.1f %.1f v12 M%.1f %.1f h%s" stroke="%s" stroke-width=".6"/><rect x="%.1f" y="%.1f" width="%s" height="1.6" fill="%s"/>'
+                       % (wx, wy, ww, shade(wall, 0.5), wx + ww / 2, wy, wx, wy + 6, ww, shade(wall, 0.5), wx - 1, wy + 12, ww + 2, shade(wall, 0.6)))
+        wy += 20
+    if has_door:
+        dx = x + w / 2 - 5
+        out.append('<rect x="%.1f" y="%s" width="10" height="17" fill="#6b4a2a" stroke="#3a2a1a" stroke-width=".6"/><path d="M%.1f %s v17" stroke="#3a2a1a" stroke-width=".5"/><circle cx="%.1f" cy="%s" r=".8" fill="#e8c46a"/><rect x="%.1f" y="%s" width="14" height="1.6" fill="%s"/>'
+                   % (dx, 96 - 17, dx + 5, 96 - 17, dx + 7.6, 96 - 8, dx - 2, 96 - 1.6, shade(wall, 0.6)))
+    if label:
+        tw = min(w - 4, len(label) * 4.4 + 8)
+        out.append('<rect x="%.1f" y="%.1f" width="%.1f" height="9.5" rx="1.5" fill="#f4eede" stroke="%s" stroke-width=".5"/><text x="%.1f" y="%.1f" font-size="7" text-anchor="middle" fill="%s">%s</text>'
+                   % (x + w / 2 - tw / 2, y0 + 5.5, tw, shade(wall, 0.55), x + w / 2, y0 + 12.4, INK, E(label)))
+    return ''.join(out)
 
 def stones(x, y, n, **_):
     out = ''
@@ -98,10 +262,22 @@ def ring(x, y, n, r, **_):
     return ''.join(person(px, py, '#6f6f78', 0.75) for px, py in pts[: n // 2]) + person(x, y + 4, ACCENT, 0.95) + ''.join(person(px, py, '#6f6f78', 0.75) for px, py in pts[n // 2:])
 
 def door(x, y, w=22, h=40, c='#7a5230', **_):
-    return '<rect x="%s" y="%s" width="%s" height="%s" fill="%s" stroke="#4a3220"/><circle cx="%s" cy="%s" r="1.6" fill="#e8c46a"/>' % (x, y - h, w, h, c, x + w - 5, y - h / 2)
+    t = y - h
+    return ('<rect x="%s" y="%s" width="%s" height="%s" fill="#3a2a1a"/><rect x="%s" y="%s" width="%s" height="%s" fill="%s" stroke="#4a3220" stroke-width=".8"/>'
+            '<rect x="%s" y="%s" width="%s" height="%s" fill="none" stroke="%s" stroke-width=".7"/><rect x="%s" y="%s" width="%s" height="%s" fill="none" stroke="%s" stroke-width=".7"/>'
+            '<circle cx="%s" cy="%s" r="1.6" fill="#e8c46a"/>') % (
+        x - 1.5, t - 1.5, w + 3, h + 1.5, x, t, w, h, c, x + 2.5, t + 3, w - 5, h * 0.4, shade(c, 0.7), x + 2.5, t + h * 0.5, w - 5, h * 0.42, shade(c, 0.7), x + w - 4.5, t + h * 0.55)
 
-def window(x, y, w=26, h=22, **_):
-    return '<rect x="%s" y="%s" width="%s" height="%s" fill="#cfe3f0" stroke="#7a6a52" stroke-width="1.5"/><path d="M%s %s v%s M%s %s h%s" stroke="#7a6a52"/>' % (x, y, w, h, x + w / 2, y, h, x, y + h / 2, w)
+def window(x, y, w=26, h=22, curtains=False, **_):
+    out = ('<rect x="%s" y="%s" width="%s" height="%s" fill="#cfe3f0" stroke="#7a6a52" stroke-width="1.5"/>'
+           '<path d="M%s %s v%s M%s %s h%s" stroke="#7a6a52" stroke-width="1"/>'
+           '<path d="M%s %s l%s %s" stroke="#fff" stroke-width="1.2" opacity=".55"/>'
+           '<rect x="%s" y="%s" width="%s" height="2.2" fill="#8a7a62"/>') % (
+        x, y, w, h, x + w / 2, y, h, x, y + h / 2, w, x + 2.5, y + h - 3, w * 0.28, -h * 0.5, x - 2, y + h, w + 4)
+    if curtains:
+        out += '<path d="M%s %s h%s v%s q-%s 3 -%s 0z" fill="#b87a7a" opacity=".85"/><path d="M%s %s h-%s v%s q%s 3 %s 0z" fill="#b87a7a" opacity=".85"/>' % (
+            x - 1, y - 1, w * 0.22, h + 2, w * 0.1, w * 0.1, x + w + 1, y - 1, w * 0.22, h + 2, w * 0.1, w * 0.1)
+    return out
 
 def table(x, y, w=60, **_):
     return '<rect x="%s" y="%s" width="%s" height="5" fill="#8a6a3a"/><path d="M%s %s v18 M%s %s v18" stroke="#6b4a2a" stroke-width="3"/>' % (x, y, w, x + 5, y + 5, x + w - 5, y + 5)
@@ -120,7 +296,10 @@ def dog(x, y, s=1.0, **_):
             '<path d="M-10 -4 v8 M-3 -4 v8 M5 -4 v8 M11 -4 v8" stroke="#9a8466" stroke-width="3"/><path d="M-13 -12 q-8 -6 -6 -12" stroke="#9a8466" stroke-width="3" fill="none"/></g>') % (x, y, s)
 
 def tree(x, y, s=1.0, **_):
-    return '<g transform="translate(%s %s) scale(%s)"><rect x="-3" y="-22" width="6" height="22" fill="#6b4a2a"/><circle cx="0" cy="-34" r="16" fill="#6f9a5c"/><circle cx="-9" cy="-26" r="10" fill="#7fae6a"/></g>' % (x, y, s)
+    return ('<g transform="translate(%s %s) scale(%s)"><ellipse cx="0" cy="1" rx="13" ry="2.4" fill="#000" opacity=".15"/>'
+            '<path d="M-3.4 0 L-2.2 -24 L2.2 -24 L3.4 0Z" fill="#6b4a2a"/><path d="M-1 -4 L-1.4 -22" stroke="#4a3220" stroke-width=".7"/>'
+            '<circle cx="-8" cy="-31" r="11" fill="#5f8a50"/><circle cx="8" cy="-31" r="11" fill="#5f8a50"/><circle cx="0" cy="-40" r="12.5" fill="#6f9a5c"/>'
+            '<circle cx="0" cy="-27" r="12" fill="#58824a"/><circle cx="-4" cy="-44" r="5" fill="#86b072" opacity=".7"/></g>') % (x, y, s)
 
 def fence(x, y, n=8, **_):
     return ''.join('<rect x="%s" y="%s" width="4" height="16" fill="#e8e2d0" stroke="#aaa" stroke-width=".5"/>' % (x + i * 9, y - 16) for i in range(n)) + '<rect x="%s" y="%s" width="%s" height="3" fill="#e8e2d0" stroke="#aaa" stroke-width=".5"/>' % (x - 2, y - 10, n * 9 + 2)
@@ -172,12 +351,128 @@ ITEM = {'rat': rat, 'cup': cup, 'door': door, 'window': window, 'table': table, 
         'person': person, 'crowd': crowd, 'building': building, 'stones': stones, 'boxstool': boxstool, 'bigbox': bigbox, 'chips': chips, 'slips': slips,
         'slipbig': slipbig, 'scatter': scatter, 'list': lst, 'motion': motion, 'arrow': arrow, 'sun': sun, 'flowers': flowers, 'text': text, 'ring': ring}
 
+def _tex(a):
+    """Ground texture type from the colour, unless the scene names one."""
+    t = a.get('ground_type')
+    if t:
+        return t
+    r, g, b = _rgb(a['ground'])
+    if g >= r and g >= b and g - b > 16:
+        return 'grass'
+    if r - b > 40:
+        return 'dirt'
+    return 'paving'
+
+
+def _bg(a):
+    uid = next(_UID)
+    hz = a.get('horizon', 96)
+    sky, gnd = a['sky'], a['ground']
+    indoor = 'horizon' in a
+    out = ['<defs><linearGradient id="sg%d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
+           '<linearGradient id="gg%d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient></defs>'
+           % (uid, shade(sky, 1.28), sky, uid, shade(gnd, 1.04), shade(gnd, 0.88))]
+    out.append('<rect width="320" height="150" fill="url(#sg%d)"/>' % uid)
+    if indoor:
+        for xx in range(0, 320, 18):
+            out.append('<rect x="%d" y="0" width="8" height="%d" fill="%s" opacity=".4"/>' % (xx, hz, shade(sky, 0.94)))
+        out.append('<rect y="%d" width="320" height="%d" fill="url(#gg%d)"/><rect y="%d" width="320" height="3.5" fill="%s"/><path d="M0 %d H320" stroke="%s" stroke-width=".6"/>'
+                   % (hz, 150 - hz, uid, hz - 3.5, shade(sky, 0.76), hz - 3.5, shade(sky, 0.6)))
+        for i, yy in enumerate((hz + 7, hz + 17, hz + 29, hz + 43)):
+            if yy < 150:
+                out.append('<path d="M0 %d H320" stroke="%s" stroke-width=".6" opacity=".55"/>' % (yy, shade(gnd, 0.8)))
+                for xx in range(i * 23 % 41, 320, 47):
+                    out.append('<path d="M%d %d v%d" stroke="%s" stroke-width=".5" opacity=".5"/>' % (xx, yy - (10 if i == 0 else 8 + i), 8 + i, shade(gnd, 0.8)))
+    else:
+        setting = a.get('setting')
+        if setting in ('town', 'square', 'street'):
+            for i, xx in enumerate(range(-6, 330, 34)):
+                hh = 14 + (i * 37) % 17
+                out.append('<rect x="%d" y="%d" width="31" height="%d" fill="%s" opacity=".55"/><path d="M%d %d h6 M%d %d h6" stroke="%s" stroke-width="2" opacity=".5"/>'
+                           % (xx, hz - hh, hh, shade(sky, 0.84), xx + 5, hz - hh + 5, xx + 18, hz - hh + 5, shade(sky, 0.7)))
+        elif setting in ('country', 'garden', 'road'):
+            out.append('<path d="M0 %d C50 %d 110 %d 180 %d S290 %d 320 %d V%d H0Z" fill="%s" opacity=".55"/>' % (hz, hz - 24, hz - 8, hz - 20, hz - 6, hz - 16, hz, shade(gnd, 1.1)))
+            out.append('<path d="M0 %d C70 %d 150 %d 230 %d S300 %d 320 %d V%d H0Z" fill="%s" opacity=".5"/>' % (hz, hz - 10, hz - 26, hz - 12, hz - 20, hz - 8, hz, shade(gnd, 0.98)))
+            for tx in (28, 96, 214, 292):
+                out.append('<circle cx="%d" cy="%d" r="%d" fill="%s" opacity=".6"/>' % (tx, hz - 14 - tx % 5, 7 + tx % 4, shade(gnd, 0.82)))
+        out.append('<rect y="%d" width="320" height="%d" fill="url(#gg%d)"/>' % (hz, 150 - hz, uid))
+        tex = _tex(a)
+        if tex == 'grass':
+            for i in range(46):
+                gx, gy = (i * 61) % 316 + 2, hz + 4 + (i * 37) % max(8, 150 - hz - 8)
+                out.append('<path d="M%d %d l-1 -3 M%d %d v-3.5 M%d %d l1 -3" stroke="%s" stroke-width=".7" opacity=".6"/>' % (gx, gy, gx, gy, gx, gy, shade(gnd, 0.7)))
+        elif tex == 'paving':
+            for yy in range(hz + 9, 150, 11):
+                out.append('<path d="M0 %d H320" stroke="%s" stroke-width=".5" opacity=".55"/>' % (yy, shade(gnd, 0.82)))
+                for xx in range(((yy // 11) * 17) % 29, 320, 29):
+                    out.append('<path d="M%d %d v11" stroke="%s" stroke-width=".4" opacity=".5"/>' % (xx, yy, shade(gnd, 0.85)))
+        elif tex == 'dirt':
+            for i in range(30):
+                out.append('<circle cx="%d" cy="%d" r="1" fill="%s" opacity=".55"/>' % ((i * 67) % 316 + 2, hz + 4 + (i * 41) % max(8, 150 - hz - 6), shade(gnd, 0.78)))
+        elif tex == 'snow':
+            for i in range(30):
+                out.append('<circle cx="%d" cy="%d" r="1" fill="#fff" opacity=".8"/>' % ((i * 59) % 316 + 2, hz + 4 + (i * 43) % max(8, 150 - hz - 6)))
+    return ''.join(out)
+
+
+def _weather(a):
+    w = a.get('weather')
+    out = ''
+    if w in ('rain', 'storm'):
+        if w == 'storm':
+            out += '<rect width="320" height="150" fill="#1c2638" opacity=".28"/>'
+        for i in range(70 if w == 'storm' else 48):
+            rx, ry = (i * 53) % 330 - 5, (i * 37) % 140
+            out += '<path d="M%d %d l-3 8" stroke="#8fa3b5" stroke-width=".7" opacity=".55"/>' % (rx, ry)
+    elif w == 'night':
+        out += '<rect width="320" height="150" fill="#14203a" opacity=".42"/><circle cx="268" cy="24" r="9" fill="#f4efd0"/>'
+        for i in range(14):
+            out += '<circle cx="%d" cy="%d" r=".9" fill="#fff" opacity=".8"/>' % ((i * 83) % 300 + 8, (i * 29) % 50 + 4)
+    elif w == 'snow':
+        for i in range(40):
+            out += '<circle cx="%d" cy="%d" r="1.1" fill="#fff" opacity=".85"/>' % ((i * 71) % 320, (i * 47) % 150)
+    elif w == 'warm':
+        out += '<rect width="320" height="150" fill="#ffd36a" opacity=".07"/>'
+    return out
+
+
+def path_item(x, y, w=60, h=40, **_):
+    return '<path d="M%s %s L%s %s L%s %s L%s %s Z" fill="#d8c49a" opacity=".85"/>' % (x - w * 0.25, y, x + w * 0.25, y, x + w * 0.5, y + h, x - w * 0.5, y + h)
+
+
+def carriage(x, y, **_):
+    return ('<path d="M%s %s h22 l-4 -12 h-14z" fill="#8aa0b8" stroke="#445" stroke-width=".6"/><path d="M%s %s q8 -16 22 -10" stroke="#445" fill="none" stroke-width="1"/>'
+            '<circle cx="%s" cy="%s" r="3.4" fill="#222"/><circle cx="%s" cy="%s" r="3.4" fill="#222"/>') % (x, y - 6, x + 3, y - 12, x + 4, y - 1, x + 20, y - 1)
+
+
+def wagon(x, y, **_):
+    return ('<rect x="%s" y="%s" width="24" height="8" rx="1.5" fill="#b84a3a" stroke="#6a2a20" stroke-width=".6"/><path d="M%s %s h-9" stroke="#6a2a20" stroke-width="1.2"/>'
+            '<circle cx="%s" cy="%s" r="3.2" fill="#333"/><circle cx="%s" cy="%s" r="3.2" fill="#333"/>') % (x, y - 8, x, y - 4, x + 5, y - 0.5, x + 19, y - 0.5)
+
+
+def shelf(x, y, w=44, h=40, **_):
+    out = '<rect x="%s" y="%s" width="%s" height="%s" fill="#7a5a3a" stroke="#4a3220"/>' % (x, y - h, w, h)
+    for i in range(1, 4):
+        yy = y - h + i * h / 4
+        out += '<path d="M%s %s h%s" stroke="#4a3220" stroke-width="1"/>' % (x, yy, w)
+        for j in range(5):
+            out += '<rect x="%s" y="%s" width="5" height="%s" fill="%s"/>' % (x + 3 + j * 8, yy - 8, 8, ['#a03a3a', '#3a5aa0', '#3a8a4a', '#c8a030', '#7a3a8a'][(i + j) % 5])
+    return out
+
+
+def lamp(x, y, **_):
+    return '<path d="M%s %s v-18" stroke="#6a5a4a" stroke-width="1.6"/><path d="M%s %s h10 l-2 -9 h-6z" fill="#e8d8a8" stroke="#8a7a52" stroke-width=".6"/><ellipse cx="%s" cy="%s" rx="7" ry="1.4" fill="#6a5a4a"/>' % (x, y, x - 5, y - 18, x, y)
+
+
+ITEM.update({'path': path_item, 'carriage': carriage, 'wagon': wagon, 'shelf': shelf, 'lamp': lamp})
+
+
 def scene_svg(sc):
     a = sc['art']
-    hz = a.get('horizon', 96)
-    body = '<rect width="320" height="150" fill="%s"/><rect y="%d" width="320" height="%d" fill="%s"/>' % (a['sky'], hz, 150 - hz, a['ground'])
+    body = _bg(a)
     for it in a['items']:
         body += ITEM[it['t']](**{k: v for k, v in it.items() if k != 't'})
+    body += _weather(a)
     return ('<svg viewBox="0 0 320 150" role="img" aria-label="%s"><title>%s</title>%s</svg>' % (E('Scene %d: %s' % (sc['id'], sc['title'])), E(sc['title']), body))
 
 def mood_svg(story):
@@ -185,7 +480,7 @@ def mood_svg(story):
     sc = story['scenes']; n = len(sc); W, H = 940, 190
     xs = [50 + i * (W - 100) / (n - 1) for i in range(n)]
     ys = [H - 25 - s['mood'] * 14.5 for s in sc]
-    stops = ''.join('<stop offset="%d%%" stop-color="%s"/>' % (100 * i / (n - 1), s['art']['sky']) for i, s in enumerate(sc))
+    stops = ''.join('<stop offset="%d%%" stop-color="%s"/>' % (100 * i / (n - 1), s.get('tone', s['art']['sky'])) for i, s in enumerate(sc))
     out = '<svg viewBox="0 0 %d %d" role="img" aria-label="How the mood changes across the story"><defs><linearGradient id="g">%s</linearGradient></defs>' % (W, H, stops)
     out += '<rect width="%d" height="%d" fill="url(#g)"/>' % (W, H)
     out += '<path d="M%s" fill="none" stroke="%s" stroke-width="2.5"/>' % (' L'.join('%.1f %.1f' % p for p in zip(xs, ys)), INK)
@@ -232,7 +527,7 @@ import colorsys, re, os, json
 SITE_ACCENT = '#7a1f2b'
 INK = '#4a453d'
 ACCENT = SITE_ACCENT          # used for the black spot, rings and highlights in the pictures
-_KEEP = {SITE_ACCENT, '#ffffff'}
+_KEEP = {SITE_ACCENT, '#ffffff', '#f4c92a', '#f7d44a'}
 
 def _muted(m):
     hx = m.group(0).lower()
