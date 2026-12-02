@@ -58,7 +58,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -66,7 +67,8 @@
             "y": 126,
             "c": "#6a7a8a",
             "label": "her husband",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           }
         ]
       }
@@ -128,7 +130,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -136,7 +139,8 @@
             "y": 126,
             "c": "#6a7a8a",
             "label": "her husband",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           }
         ]
       }
@@ -200,7 +204,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Clara, asleep",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -208,7 +213,8 @@
             "y": 112,
             "c": "#6a7a8a",
             "label": "the driver, far away",
-            "s": 0.4
+            "s": 0.4,
+            "outfit": "suit"
           }
         ]
       }
@@ -246,7 +252,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -254,7 +261,8 @@
             "y": 132,
             "c": "#3a5a9a",
             "label": "a man in a blue suit",
-            "s": 1.25
+            "s": 1.25,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -297,7 +305,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -305,7 +314,8 @@
             "y": 132,
             "c": "#3a5a9a",
             "label": "Jim",
-            "s": 1.25
+            "s": 1.25,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -320,7 +330,8 @@
             "y": 112,
             "c": "#6a7a8a",
             "label": "driver",
-            "s": 0.4
+            "s": 0.4,
+            "outfit": "suit"
           }
         ]
       }
@@ -376,7 +387,8 @@
             "y": 62,
             "c": "#a07f9a",
             "label": "Clara, at the window",
-            "s": 0.5
+            "s": 0.5,
+            "outfit": "dress"
           }
         ]
       }
@@ -415,7 +427,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -457,7 +470,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -465,7 +479,8 @@
             "y": 128,
             "c": "#3a5a9a",
             "label": "Jim, passing",
-            "s": 1.2
+            "s": 1.2,
+            "outfit": "suit"
           },
           {
             "t": "pearls",
@@ -518,7 +533,8 @@
             "y": 128,
             "c": "#f4f4f4",
             "label": "the dentist",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -526,7 +542,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           }
         ]
       }
@@ -568,7 +585,8 @@
             "y": 128,
             "c": "#f4f4f4",
             "label": "the dentist",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -576,7 +594,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Clara, masked",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "rect",
@@ -658,7 +677,8 @@
             "y": 134,
             "c": "#a07f9a",
             "label": "Clara, running",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -666,7 +686,8 @@
             "y": 132,
             "c": "#3a5a9a",
             "label": "Jim",
-            "s": 0.9
+            "s": 0.9,
+            "outfit": "suit"
           },
           {
             "t": "text",
@@ -708,7 +729,8 @@
             "y": 128,
             "c": "#e8d890",
             "label": "blonde",
-            "s": 1.05
+            "s": 1.05,
+            "hair": "#e0bf70"
           },
           {
             "t": "person",
@@ -812,7 +834,8 @@
             "y": 130,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           }
         ]
       }
@@ -844,7 +867,8 @@
             "y": 122,
             "c": "#a07f9a",
             "label": "Clara",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -852,7 +876,8 @@
             "y": 124,
             "c": "#3a5a9a",
             "label": "Jim",
-            "s": 1.25
+            "s": 1.25,
+            "outfit": "suit"
           },
           {
             "t": "text",

@@ -107,7 +107,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -141,7 +142,8 @@
             "y": 130,
             "c": "#9a8a7a",
             "label": "Mrs Anderson",
-            "s": 1
+            "s": 1,
+            "age": "old"
           },
           {
             "t": "person",
@@ -149,7 +151,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -195,7 +198,8 @@
             "y": 106,
             "c": "#7a8a5a",
             "label": "Tommy",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -203,7 +207,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "note",
@@ -255,7 +260,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -263,7 +269,8 @@
             "y": 128,
             "c": "#a07f7f",
             "label": "the woman",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -399,7 +406,8 @@
             "y": 106,
             "c": "#6a7a8a",
             "label": "Robbie",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -407,7 +415,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -479,7 +488,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -513,7 +523,9 @@
             "y": 130,
             "c": "#e8d890",
             "label": "Daphne Hill",
-            "s": 1.25
+            "s": 1.25,
+            "outfit": "dress",
+            "hair": "#e0bf70"
           },
           {
             "t": "person",
@@ -521,7 +533,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -572,7 +585,8 @@
             "y": 128,
             "c": "#6a7a8a",
             "label": "Robbie",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -580,7 +594,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -629,7 +644,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth (Beth)",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -680,7 +696,8 @@
             "y": 128,
             "c": "#6a7a8a",
             "label": "Robbie, going out",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -688,7 +705,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -696,7 +714,9 @@
             "y": 130,
             "c": "#e8d890",
             "label": "Daphne",
-            "s": 1
+            "s": 1,
+            "outfit": "dress",
+            "hair": "#e0bf70"
           },
           {
             "t": "speech",
@@ -745,7 +765,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -796,7 +817,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -804,7 +826,9 @@
             "y": 128,
             "c": "#e8d890",
             "label": "Daphne",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "dress",
+            "hair": "#e0bf70"
           },
           {
             "t": "speech",
@@ -875,7 +899,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Elizabeth",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",

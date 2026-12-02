@@ -52,7 +52,8 @@
             "y": 128,
             "c": "#8a8a96",
             "label": "Mrs Winning (older)",
-            "s": 1.1
+            "s": 1.1,
+            "age": "old"
           },
           {
             "t": "person",
@@ -60,7 +61,8 @@
             "y": 128,
             "c": "#8a8a96",
             "label": "Helen Winning",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -68,7 +70,9 @@
             "y": 128,
             "c": "#b0976b",
             "label": "baby",
-            "s": 0.55
+            "s": 0.55,
+            "age": "child",
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -115,7 +119,8 @@
             "y": 124,
             "c": "#8c6f9a",
             "label": "Helen Winning",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -203,7 +208,8 @@
             "y": 100,
             "c": "#7a8a6a",
             "label": "Tom, the grocer",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -211,7 +217,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Helen Winning",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -259,7 +266,8 @@
             "y": 98,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 0.7
+            "s": 0.7,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -267,7 +275,8 @@
             "y": 100,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.5
+            "s": 0.5,
+            "age": "child"
           },
           {
             "t": "person",
@@ -275,7 +284,8 @@
             "y": 124,
             "c": "#8c6f9a",
             "label": "Helen Winning",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "rect",
@@ -357,7 +367,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Helen",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -365,7 +376,8 @@
             "y": 128,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           }
         ]
       }
@@ -398,7 +410,8 @@
             "y": 128,
             "c": "#4a5a6a",
             "label": "old Howard",
-            "s": 1.1
+            "s": 1.1,
+            "age": "old"
           },
           {
             "t": "person",
@@ -406,7 +419,8 @@
             "y": 128,
             "c": "#5a6a7a",
             "label": "her husband",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -414,7 +428,8 @@
             "y": 130,
             "c": "#7a8a9a",
             "label": "young Howard",
-            "s": 0.7
+            "s": 0.7,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -422,7 +437,8 @@
             "y": 128,
             "c": "#8a8a96",
             "label": "Mrs Winning",
-            "s": 1.05
+            "s": 1.05,
+            "age": "old"
           },
           {
             "t": "person",
@@ -430,7 +446,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Helen",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           }
         ]
       }
@@ -474,7 +491,8 @@
             "y": 102,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -482,7 +500,8 @@
             "y": 102,
             "c": "#8c6f9a",
             "label": "Helen",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -490,7 +509,8 @@
             "y": 118,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.55
+            "s": 0.55,
+            "age": "child"
           },
           {
             "t": "person",
@@ -498,7 +518,8 @@
             "y": 118,
             "c": "#7a8a9a",
             "label": "Howard",
-            "s": 0.6
+            "s": 0.6,
+            "age": "child"
           }
         ]
       }
@@ -533,7 +554,9 @@
             "y": 86,
             "c": "#7a6a58",
             "label": "Billy Jones",
-            "s": 0.9
+            "s": 1.3,
+            "age": "child",
+            "skin": "#b07a55"
           },
           {
             "t": "person",
@@ -541,7 +564,8 @@
             "y": 126,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -549,7 +573,8 @@
             "y": 126,
             "c": "#8c6f9a",
             "label": "Helen",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -557,7 +582,8 @@
             "y": 130,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.6
+            "s": 0.6,
+            "age": "child"
           },
           {
             "t": "speech",
@@ -604,7 +630,9 @@
             "y": 128,
             "c": "#6a5a4a",
             "label": "Mr Jones, working",
-            "s": 1.3
+            "s": 1.3,
+            "skin": "#8d5f42",
+            "outfit": "shirt"
           },
           {
             "t": "person",
@@ -612,7 +640,8 @@
             "y": 126,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -620,7 +649,9 @@
             "y": 132,
             "c": "#7a6a58",
             "label": "Billy",
-            "s": 0.6
+            "s": 0.6,
+            "age": "child",
+            "skin": "#b07a55"
           },
           {
             "t": "person",
@@ -657,7 +688,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Helen",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -665,7 +697,8 @@
             "y": 128,
             "c": "#8a8a96",
             "label": "Mrs Winning",
-            "s": 1.1
+            "s": 1.1,
+            "age": "old"
           },
           {
             "t": "person",
@@ -673,7 +706,8 @@
             "y": 128,
             "c": "#8a6a5a",
             "label": "Mr Burton",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -681,7 +715,8 @@
             "y": 128,
             "c": "#a08aa0",
             "label": "Mrs Harris",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -732,7 +767,8 @@
             "y": 128,
             "c": "#a08aa0",
             "label": "Mrs Burton",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -740,7 +776,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Helen",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -813,7 +850,8 @@
             "y": 128,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -821,7 +859,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Helen: denies it",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -863,7 +902,9 @@
             "y": 126,
             "c": "#7a6a58",
             "label": "Mr Jones",
-            "s": 1.25
+            "s": 1.25,
+            "skin": "#8d5f42",
+            "outfit": "shirt"
           },
           {
             "t": "person",
@@ -871,7 +912,8 @@
             "y": 100,
             "c": "#6f9ac8",
             "label": "Mrs MacLane",
-            "s": 0.9
+            "s": 0.9,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -879,7 +921,8 @@
             "y": 104,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.55
+            "s": 0.55,
+            "age": "child"
           },
           {
             "t": "door",

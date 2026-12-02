@@ -32,6 +32,12 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
             "t": "rect",
             "x": 30,
             "y": 60,
@@ -60,7 +66,9 @@
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron",
+            "holding": "plate"
           },
           {
             "t": "door",
@@ -71,11 +79,12 @@
           },
           {
             "t": "person",
-            "x": 212,
+            "x": 214,
             "y": 130,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child"
           },
           {
             "t": "speech",
@@ -84,7 +93,8 @@
             "s": "After you, my dear Alphonse",
             "w": 144
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -104,6 +114,12 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
             "t": "door",
             "x": 250,
             "y": 128,
@@ -116,7 +132,10 @@
             "y": 130,
             "c": "#5a6a8a",
             "label": "Boyd",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42",
+            "pose": "carry"
           },
           {
             "t": "rect",
@@ -140,7 +159,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child"
           },
           {
             "t": "person",
@@ -148,7 +168,9 @@
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron",
+            "pose": "out"
           },
           {
             "t": "speech",
@@ -156,8 +178,33 @@
             "y": 56,
             "s": "Where'll I put this stuff?",
             "w": 134
+          },
+          {
+            "t": "rect",
+            "x": 217,
+            "y": 92,
+            "w": 18,
+            "h": 3,
+            "c": "#b8925a"
+          },
+          {
+            "t": "rect",
+            "x": 218,
+            "y": 96,
+            "w": 16,
+            "h": 3,
+            "c": "#a8825a"
+          },
+          {
+            "t": "rect",
+            "x": 217,
+            "y": 100,
+            "w": 18,
+            "h": 3,
+            "c": "#b8925a"
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -177,12 +224,20 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
             "t": "person",
             "x": 90,
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron",
+            "pose": "out"
           },
           {
             "t": "person",
@@ -190,7 +245,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child"
           },
           {
             "t": "person",
@@ -198,7 +254,9 @@
             "y": 128,
             "c": "#5a6a8a",
             "label": "Boyd",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42"
           },
           {
             "t": "speech",
@@ -207,7 +265,8 @@
             "s": "It's his wood",
             "w": 106
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -227,6 +286,12 @@
         "ground": "#d3b88a",
         "horizon": 100,
         "items": [
+          {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
           {
             "t": "table",
             "x": 90,
@@ -269,7 +334,10 @@
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron",
+            "pose": "hold_r",
+            "holding": "plate"
           },
           {
             "t": "person",
@@ -277,7 +345,10 @@
             "y": 130,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.8
+            "s": 1.3,
+            "age": "child",
+            "pose": "sit",
+            "holding": "plate"
           },
           {
             "t": "person",
@@ -285,9 +356,13 @@
             "y": 130,
             "c": "#5a6a8a",
             "label": "Boyd",
-            "s": 0.8
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42",
+            "pose": "sit"
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -307,12 +382,25 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
+            "t": "table",
+            "x": 120,
+            "y": 106,
+            "w": 150
+          },
+          {
             "t": "person",
             "x": 90,
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson: defeated",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron"
           },
           {
             "t": "person",
@@ -320,7 +408,9 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "pose": "sit"
           },
           {
             "t": "rect",
@@ -343,8 +433,20 @@
             "y": 60,
             "s": "He's a foreman",
             "w": 86
+          },
+          {
+            "t": "person",
+            "x": 268,
+            "y": 130,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 1.3,
+            "age": "child",
+            "pose": "sit",
+            "skin": "#8d5f42"
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -364,12 +466,25 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
+            "t": "table",
+            "x": 110,
+            "y": 106,
+            "w": 150
+          },
+          {
             "t": "person",
             "x": 70,
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron"
           },
           {
             "t": "person",
@@ -377,7 +492,9 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -385,7 +502,10 @@
             "y": 128,
             "c": "#5a6a8a",
             "label": "Boyd",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -412,7 +532,8 @@
             "s": "Why should she?",
             "w": 90
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -431,6 +552,12 @@
         "ground": "#d3b88a",
         "horizon": 100,
         "items": [
+          {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
           {
             "t": "table",
             "x": 80,
@@ -480,7 +607,9 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.8
+            "s": 1.3,
+            "age": "child",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -488,9 +617,24 @@
             "y": 128,
             "c": "#5a6a8a",
             "label": "Boyd",
-            "s": 0.8
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42",
+            "pose": "sit"
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 136,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.15,
+            "outfit": "apron",
+            "pose": "reach",
+            "holding": "cup"
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -511,6 +655,12 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
             "t": "rect",
             "x": 60,
             "y": 84,
@@ -527,11 +677,13 @@
           },
           {
             "t": "person",
-            "x": 158,
+            "x": 190,
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron",
+            "pose": "out"
           },
           {
             "t": "rect",
@@ -554,7 +706,10 @@
             "y": 128,
             "c": "#5a6a8a",
             "label": "Boyd: no, thank you",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42",
+            "pose": "out"
           },
           {
             "t": "speech",
@@ -562,8 +717,19 @@
             "y": 66,
             "s": "I have plenty of clothes",
             "w": 116
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 136,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 1.3,
+            "age": "child",
+            "pose": "stand"
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     },
     {
@@ -583,6 +749,12 @@
         "horizon": 100,
         "items": [
           {
+            "t": "window",
+            "x": 16,
+            "y": 26,
+            "curtains": true
+          },
+          {
             "t": "door",
             "x": 230,
             "y": 128,
@@ -595,7 +767,9 @@
             "y": 130,
             "c": "#6f8a99",
             "label": "Johnny",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "pose": "reach"
           },
           {
             "t": "person",
@@ -603,7 +777,10 @@
             "y": 130,
             "c": "#5a6a8a",
             "label": "Boyd",
-            "s": 0.85
+            "s": 1.3,
+            "age": "child",
+            "skin": "#8d5f42",
+            "pose": "reach"
           },
           {
             "t": "person",
@@ -611,7 +788,11 @@
             "y": 128,
             "c": "#c8a050",
             "label": "Mrs Wilson, clearing up",
-            "s": 1.1
+            "s": 1.15,
+            "outfit": "apron",
+            "pose": "carry",
+            "holding": "plate",
+            "flip": true
           },
           {
             "t": "speech",
@@ -620,7 +801,8 @@
             "s": "After you, my dear Alphonse",
             "w": 144
           }
-        ]
+        ],
+        "ground_type": "wood"
       }
     }
   ],

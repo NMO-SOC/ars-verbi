@@ -76,7 +76,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Jack",
-            "s": 0.7
+            "s": 0.7,
+            "age": "child"
           },
           {
             "t": "person",
@@ -84,7 +85,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Judy",
-            "s": 0.7
+            "s": 0.7,
+            "age": "child"
           },
           {
             "t": "person",
@@ -92,7 +94,8 @@
             "y": 130,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -133,7 +136,8 @@
             "y": 128,
             "c": "#4a5a6a",
             "label": "Mr Walpole: 'Morning'",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -141,7 +145,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -191,7 +196,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "dog",
@@ -250,7 +256,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "rect",
@@ -321,7 +328,8 @@
             "y": 128,
             "c": "#f2f2f2",
             "label": "Mrs Nash",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -329,7 +337,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -369,7 +378,8 @@
             "y": 100,
             "c": "#8a7a6a",
             "label": "Mr White",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -377,7 +387,8 @@
             "y": 126,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -417,7 +428,8 @@
             "y": 100,
             "c": "#7a8a6a",
             "label": "Mr Kittredge",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -433,7 +445,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -479,7 +492,8 @@
             "y": 126,
             "c": "#6a6a72",
             "label": "the man",
-            "s": 1.15
+            "s": 1.15,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -551,7 +565,8 @@
             "y": 128,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -592,7 +607,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "Jack",
-            "s": 0.75
+            "s": 1.09,
+            "age": "child"
           },
           {
             "t": "person",
@@ -600,7 +616,8 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "Judy",
-            "s": 0.75
+            "s": 1.09,
+            "age": "child"
           },
           {
             "t": "dog",
@@ -668,7 +685,8 @@
             "y": 126,
             "c": "#8c6f9a",
             "label": "Mrs Walpole",
-            "s": 1.2
+            "s": 1.2,
+            "outfit": "dress"
           },
           {
             "t": "text",
