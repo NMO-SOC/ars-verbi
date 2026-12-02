@@ -1,0 +1,1028 @@
+{
+  "slug": "like-mother-used-to-make",
+  "title": "Like Mother Used to Make",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "in control",
+    "high": "displaced",
+    "axis": "one evening, from the grocery to Marcia's apartment",
+    "note": "The numbers are the scenes below. David is content until Mr Harris arrives at scene 9; from there he loses ground one scene at a time."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "Evening",
+      "title": "Home from work: butter",
+      "caption": "David Turner, who does everything in small quick movements, hurries from the bus stop. He has been telling himself all day not to forget butter. At the grocery the clerk is offhand with him, and David thinks he really ought not to trade there any more. He buys a quarter of a pound of butter and a half-dozen rolls, and picks up a letter from his mother on the way in.",
+      "quote": "butter, don't forget butter coming home tonight",
+      "look": "Characterisation: even his shopping is careful and rehearsed. Notice how courteous he expects people to be.",
+      "mood": 1,
+      "motifs": [
+        "order"
+      ],
+      "art": {
+        "sky": "#dfe4e8",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "building",
+            "x": 150,
+            "w": 110,
+            "h": 56,
+            "label": "GROCERY"
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 122,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1.1
+          },
+          {
+            "t": "note",
+            "x": 30,
+            "y": 54,
+            "s": "from Mother",
+            "w": 40,
+            "h": 26
+          },
+          {
+            "t": "text",
+            "x": 205,
+            "y": 122,
+            "s": "butter, rolls",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Evening",
+      "title": "His warm, fine home",
+      "caption": "David's third-floor apartment is neat and warm. He painted the pale green walls himself, along with the desk and the bookcases. The drapes are tweedy tan, the studio couch cover and lampshades are orange, and the foyer has a small table with four careful chairs. The plaster is falling in one corner of the big room, and he consoles himself with the thought that it is cheap. He is looking for a green bowl for his marigolds.",
+      "quote": "the most comfortable home he had ever had",
+      "look": "Setting as identity: the apartment is made of David's own choices. Watch what happens to it.",
+      "mood": 1,
+      "motifs": [
+        "order",
+        "home"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 40,
+            "y": 26,
+            "w": 40,
+            "h": 32
+          },
+          {
+            "t": "rect",
+            "x": 26,
+            "y": 20,
+            "w": 12,
+            "h": 56,
+            "c": "#c9b28a"
+          },
+          {
+            "t": "rect",
+            "x": 82,
+            "y": 20,
+            "w": 12,
+            "h": 56,
+            "c": "#c9b28a"
+          },
+          {
+            "t": "rect",
+            "x": 110,
+            "y": 78,
+            "w": 76,
+            "h": 26,
+            "c": "#e08a3a"
+          },
+          {
+            "t": "text",
+            "x": 148,
+            "y": 118,
+            "s": "orange studio couch",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 220,
+            "y": 40,
+            "w": 38,
+            "h": 64,
+            "c": "#d8b440"
+          },
+          {
+            "t": "text",
+            "x": 239,
+            "y": 118,
+            "s": "bookcase",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 6,
+            "y": 0,
+            "w": 24,
+            "h": 14,
+            "c": "#e8e0cc"
+          },
+          {
+            "t": "text",
+            "x": 18,
+            "y": 28,
+            "s": "falling plaster",
+            "anchor": "start"
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 130,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Evening",
+      "title": "The silverware",
+      "caption": "David is gradually buying a complete set of silverware. He began with a service for two and has built up to more than a service for four, though not quite six, since he lacks salad forks and soup spoons. It lives in a tarnish-proof box on a high shelf by itself. He lifts it down with care and takes out a service for two, setting out far more silver than two people could use.",
+      "quote": "Gradually, tenderly, David was buying himself a complete set of silverware",
+      "look": "Detail: the silverware is a symbol of David's care and ambition. Watch where it goes at the end of the evening.",
+      "mood": 1,
+      "motifs": [
+        "order",
+        "silver"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 44,
+            "w": 80,
+            "h": 6,
+            "c": "#8a6a3a"
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 70,
+            "w": 100,
+            "h": 30,
+            "c": "#c8c8cc"
+          },
+          {
+            "t": "rect",
+            "x": 156,
+            "y": 76,
+            "w": 4,
+            "h": 18,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "rect",
+            "x": 166,
+            "y": 76,
+            "w": 4,
+            "h": 18,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "rect",
+            "x": 176,
+            "y": 76,
+            "w": 4,
+            "h": 18,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "rect",
+            "x": 186,
+            "y": 76,
+            "w": 4,
+            "h": 18,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "rect",
+            "x": 200,
+            "y": 76,
+            "w": 10,
+            "h": 18,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "rect",
+            "x": 216,
+            "y": 76,
+            "w": 10,
+            "h": 18,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "text",
+            "x": 200,
+            "y": 114,
+            "s": "service for two, out of nearly six",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 40,
+            "s": "high shelf, tarnish-proof box",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "Evening",
+      "title": "A note, and a key to her flat",
+      "caption": "David leaves his front door open and goes down the hall with a note: 'Dear Marcia, don't forget you're coming for dinner tonight.' He has a key to her apartment because she is never home when the laundryman or repairmen come. She has never asked for a key to his, and he likes having just one key to his home. Her apartment is the same size as his but bare and at random: the piano stands crookedly half in the foyer, the bed is unmade and the laundry is on the floor.",
+      "quote": "it pleased him to have only one key to his home",
+      "look": "Contrast: two identical apartments, two different ways of living. Notice who has a key to whose home.",
+      "mood": 2,
+      "motifs": [
+        "order",
+        "home"
+      ],
+      "art": {
+        "sky": "#e2e0d4",
+        "ground": "#b8a888",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 10,
+            "y": 18,
+            "w": 130,
+            "h": 82,
+            "c": "#d7e3c8"
+          },
+          {
+            "t": "rect",
+            "x": 24,
+            "y": 70,
+            "w": 30,
+            "h": 6,
+            "c": "#8a6a3a"
+          },
+          {
+            "t": "text",
+            "x": 75,
+            "y": 40,
+            "s": "David's: neat",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 180,
+            "y": 18,
+            "w": 130,
+            "h": 82,
+            "c": "#cfcbc2"
+          },
+          {
+            "t": "rect",
+            "x": 196,
+            "y": 50,
+            "w": 30,
+            "h": 46,
+            "c": "#4a4440"
+          },
+          {
+            "t": "rect",
+            "x": 252,
+            "y": 84,
+            "w": 30,
+            "h": 12,
+            "c": "#9a8a8a"
+          },
+          {
+            "t": "text",
+            "x": 245,
+            "y": 40,
+            "s": "Marcia's: bare, at random",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 126,
+            "c": "#6f8a99",
+            "label": "David, with her key",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Evening",
+      "title": "Dinner for two",
+      "caption": "David makes dinner: thin slices of last night's pot roast on an orange plate with parsley, a salad, potatoes frying, coffee on. He sets his table with a pale green tablecloth, two fresh green napkins, orange plates, salt and pepper shakers like two green frogs and glasses with green bands. Then he sets out the silver, and goes to read his mother's letter and wait.",
+      "quote": "First, the tablecloth, pale green, of course.",
+      "look": "Detail: every object is chosen to match. Notice how much the evening depends on things staying where he put them.",
+      "mood": 1,
+      "motifs": [
+        "order",
+        "silver"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 80,
+            "y": 96,
+            "w": 160,
+            "h": 8,
+            "c": "#9ec89a"
+          },
+          {
+            "t": "rect",
+            "x": 100,
+            "y": 86,
+            "w": 32,
+            "h": 10,
+            "c": "#e08a3a"
+          },
+          {
+            "t": "rect",
+            "x": 190,
+            "y": 86,
+            "w": 32,
+            "h": 10,
+            "c": "#e08a3a"
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 86,
+            "w": 18,
+            "h": 10,
+            "c": "#5aa04a"
+          },
+          {
+            "t": "rect",
+            "x": 108,
+            "y": 104,
+            "w": 4,
+            "h": 24,
+            "c": "#6b4a2a"
+          },
+          {
+            "t": "rect",
+            "x": 208,
+            "y": 104,
+            "w": 4,
+            "h": 24,
+            "c": "#6b4a2a"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 140,
+            "s": "pale green cloth, orange plates, two frog shakers",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 40,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "Evening",
+      "title": "Marcia arrives",
+      "caption": "The door bursts open and Marcia arrives with a shout and fresh air and disorder. She is a tall, handsome girl with a loud voice, in a dirty raincoat. She says she did not forget, she is just late as usual, and asks what is for dinner. David says he left her a note. She did not see it, because she has not been home.",
+      "quote": "Marcia arrived with a shout and fresh air and disorder",
+      "look": "Characterisation: she enters as a contrast to everything in the room. Note the verbs the narrator uses for David and for her.",
+      "mood": 3,
+      "motifs": [
+        "home"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 232,
+            "y": 128,
+            "w": 30,
+            "h": 58,
+            "c": "#7a5230"
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 128,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 1.3
+          },
+          {
+            "t": "motion",
+            "x": 190,
+            "y": 80
+          },
+          {
+            "t": "person",
+            "x": 80,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 150,
+            "y": 52,
+            "s": "I didn't forget, Davie",
+            "w": 112
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Evening",
+      "title": "Everything's beautiful",
+      "caption": "Marcia eats enthusiastically without admiring the serving silver, and tells him everything is beautiful: the furniture, the place, the dinner. She sighs that someone should teach her. David tells her she ought to keep her home neater, get curtains and keep her windows shut. She says she never remembers, and he blushes with pleasure when she calls him the most wonderful cook.",
+      "quote": "Someone should teach me, I guess.",
+      "look": "Dialogue: she praises him, he advises her. Notice how pleased David is by compliments, and how little he says about her.",
+      "mood": 2,
+      "motifs": [
+        "home"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 100,
+            "y": 106,
+            "w": 120
+          },
+          {
+            "t": "person",
+            "x": 84,
+            "y": 126,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 236,
+            "y": 126,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 236,
+            "y": 66,
+            "s": "Everything's beautiful",
+            "w": 110
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Evening",
+      "title": "The cherry pie",
+      "caption": "David tells Marcia he made a pie last night. She guesses apple, then pineapple, and he cannot wait any longer and says cherry. He admits it is only his third pie and says he thinks it is a little sour, because he ran out of sugar. Marcia says it is perfect, and that she always loved a cherry pie really sour.",
+      "quote": "I think it's a little sour.",
+      "look": "Detail: David is pleased and anxious at once. The pie is the thing he is proud of and the thing she will claim.",
+      "mood": 2,
+      "motifs": [
+        "pie"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 112,
+            "y": 82,
+            "w": 96,
+            "h": 20,
+            "c": "#c0392b"
+          },
+          {
+            "t": "rect",
+            "x": 112,
+            "y": 82,
+            "w": 96,
+            "h": 5,
+            "c": "#e0a070"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 118,
+            "s": "cherry pie: his third",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 52,
+            "y": 126,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 268,
+            "y": 126,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 52,
+            "y": 66,
+            "s": "a little sour",
+            "w": 70
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Evening",
+      "title": "Mr Harris at the door",
+      "caption": "Marcia's doorbell rings. She guesses it is the landlord, and buzzes the downstairs door. It is Mr Harris, a very large man from her office. She pulls him in, says 'It's just Davie', and introduces them. She asks David to bring another cup, then asks Mr Harris if he likes homemade pie.",
+      "quote": "It's just Davie.",
+      "look": "Turning point: she introduces David as 'just Davie'. Notice how quickly his role changes from host to helper.",
+      "mood": 4,
+      "motifs": [
+        "pie",
+        "home"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 252,
+            "y": 128,
+            "w": 30,
+            "h": 58,
+            "c": "#7a5230"
+          },
+          {
+            "t": "person",
+            "x": 232,
+            "y": 130,
+            "c": "#8a7a6a",
+            "label": "Mr Harris",
+            "s": 1.45
+          },
+          {
+            "t": "person",
+            "x": 178,
+            "y": 126,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#6f8a99",
+            "label": "David (fetching a cup)",
+            "s": 1
+          },
+          {
+            "t": "speech",
+            "x": 178,
+            "y": 66,
+            "s": "It's just Davie",
+            "w": 90
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "Evening",
+      "title": "Whose pie?",
+      "caption": "David cuts the pie without answering and puts it in front of Mr Harris, who says he has forgotten what homemade pie looks like. Marcia lets him assume she made it: she says she has not made but two or three pies before, and that she thinks it was too sour for David. Mr Harris says a cherry pie has to be sour, and eyes David suspiciously. David does not correct her. He wants the two of them gone.",
+      "quote": "I haven't made but two, three pies before",
+      "look": "Dramatic irony: the reader knows who made the pie and Mr Harris does not. Watch David's silence.",
+      "mood": 6,
+      "motifs": [
+        "pie"
+      ],
+      "art": {
+        "sky": "#d7e3c8",
+        "ground": "#d3a86a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 120,
+            "y": 108,
+            "w": 90
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 98,
+            "w": 30,
+            "h": 8,
+            "c": "#c0392b"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 130,
+            "c": "#8a7a6a",
+            "label": "Mr Harris",
+            "s": 1.4
+          },
+          {
+            "t": "person",
+            "x": 100,
+            "y": 126,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 36,
+            "y": 126,
+            "c": "#d9d4c8",
+            "label": "David says nothing",
+            "s": 1,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 128,
+            "y": 60,
+            "s": "I haven't made but two, three pies",
+            "w": 162
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "Evening",
+      "title": "David washes up",
+      "caption": "His clean table is now covered with dirty dishes and cigarette ashes, so David carries everything into the kitchenette and washes it. From the other room Marcia keeps calling, asking him to stop and sit down. Mr Harris says to let him work, he's happy. David puts the clean cups back until you cannot tell which one Mr Harris used, and the silverware goes back into its grooves in the box on the high shelf.",
+      "quote": "Let him work, he's happy.",
+      "look": "Symbol: washing up erases the evidence. Notice that David is the one doing the cleaning in both apartments.",
+      "mood": 7,
+      "motifs": [
+        "silver",
+        "order"
+      ],
+      "art": {
+        "sky": "#d9e0cc",
+        "ground": "#c9a06a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 24,
+            "y": 74,
+            "w": 60,
+            "h": 30,
+            "c": "#c8cdd2"
+          },
+          {
+            "t": "person",
+            "x": 54,
+            "y": 130,
+            "c": "#f2f2f2",
+            "label": "David washes up",
+            "s": 1.1
+          },
+          {
+            "t": "rect",
+            "x": 170,
+            "y": 80,
+            "w": 100,
+            "h": 26,
+            "c": "#e08a3a"
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 108,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 238,
+            "y": 110,
+            "c": "#8a7a6a",
+            "label": "Mr Harris",
+            "s": 0.95
+          },
+          {
+            "t": "speech",
+            "x": 230,
+            "y": 40,
+            "s": "Let him work, he's happy",
+            "w": 120
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "time": "Late evening",
+      "title": "Guess I better be getting along",
+      "caption": "David finds Marcia and Mr Harris close together on the studio couch. Marcia says David was so nice to do the dishes, then speaks in the tone of a hostess who does not know what else to say to a guest who has come too early or stayed too late. Mr Harris lights a cigar. David nearly says something, but what comes out is that he had better be getting along. Marcia says she is sorry he has to leave so soon, and reminds him not to forget his key.",
+      "quote": "Don't forget your key.",
+      "look": "Reversal: David is now the guest in his own apartment, and she hands him back the key to hers.",
+      "mood": 8,
+      "motifs": [
+        "home"
+      ],
+      "art": {
+        "sky": "#d3d8c8",
+        "ground": "#bd9a66",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 84,
+            "w": 110,
+            "h": 26,
+            "c": "#e08a3a"
+          },
+          {
+            "t": "person",
+            "x": 186,
+            "y": 112,
+            "c": "#d0644a",
+            "label": "Marcia",
+            "s": 0.95
+          },
+          {
+            "t": "person",
+            "x": 222,
+            "y": 114,
+            "c": "#8a7a6a",
+            "label": "Mr Harris",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "David leaves",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 150,
+            "y": 56,
+            "s": "Don't forget your key",
+            "w": 104
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "time": "Night",
+      "title": "In Marcia's apartment",
+      "caption": "David lets himself into Marcia's apartment. The piano is still crooked, the papers are still on the floor and the bed is unmade. He sits down on the bed and thinks of his warm home. Down the hall he hears laughter, a chair scraping, and then his own radio. Wearily he picks up a paper from the floor and begins to gather them up, one by one.",
+      "quote": "he began to gather them up one by one",
+      "look": "The ending: he is left to tidy someone else's mess in someone else's home. Compare this with scene 2.",
+      "mood": 10,
+      "motifs": [
+        "order",
+        "home"
+      ],
+      "art": {
+        "sky": "#a9a8a0",
+        "ground": "#7d786c",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 24,
+            "y": 50,
+            "w": 34,
+            "h": 52,
+            "c": "#3a3532"
+          },
+          {
+            "t": "rect",
+            "x": 90,
+            "y": 92,
+            "w": 70,
+            "h": 12,
+            "c": "#9a8a8a"
+          },
+          {
+            "t": "rect",
+            "x": 184,
+            "y": 110,
+            "w": 30,
+            "h": 10,
+            "c": "#cfc6b8"
+          },
+          {
+            "t": "rect",
+            "x": 214,
+            "y": 116,
+            "w": 12,
+            "h": 8,
+            "c": "#fff"
+          },
+          {
+            "t": "rect",
+            "x": 244,
+            "y": 120,
+            "w": 12,
+            "h": 8,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 230,
+            "y": 140,
+            "s": "papers on the floor",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 128,
+            "y": 112,
+            "c": "#6f8a99",
+            "label": "David",
+            "s": 1
+          },
+          {
+            "t": "text",
+            "x": 280,
+            "y": 40,
+            "s": "laughter, a chair, his radio",
+            "anchor": "end"
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "order": "Order and neatness",
+    "home": "Home as identity",
+    "silver": "The silverware",
+    "pie": "The cherry pie"
+  },
+  "characters": [
+    {
+      "name": "David Turner",
+      "group": "The neighbours",
+      "facts": "Does everything in small, quick movements. Lives on the third floor, paints and furnishes his apartment himself, and is slowly buying a set of silverware.",
+      "notice": "His home is an extension of himself."
+    },
+    {
+      "name": "Marcia",
+      "group": "The neighbours",
+      "facts": "A tall, handsome girl with a loud voice, always late and always hungry. Calls him 'Davie'. Her apartment is bare and untidy.",
+      "notice": "She praises everything and gives nothing back."
+    },
+    {
+      "name": "Mr Harris",
+      "group": "The visitor",
+      "facts": "A very large man who works in Marcia's office. Stops by without warning and eats the pie.",
+      "notice": "Never told the truth, and never asks."
+    }
+  ],
+  "compare": {
+    "title": "Two apartments, one hallway",
+    "left": {
+      "head": "David's apartment",
+      "items": [
+        "Pale green walls he painted himself",
+        "Neat small table and four careful chairs in the foyer",
+        "Tweedy tan drapes, orange couch cover and lampshades",
+        "Marigolds, and plants along the window sills",
+        "Only one flaw: the plaster falling in one corner"
+      ]
+    },
+    "right": {
+      "head": "Marcia's apartment",
+      "items": [
+        "Bare and at random",
+        "Upright piano standing crookedly, half in the foyer",
+        "Bed unmade, a pile of dirty laundry on the floor",
+        "Window open all day, papers blown around the floor",
+        "At the end of the story, David is the one tidying it"
+      ]
+    },
+    "note": "The two apartments have the same layout: foyer, kitchenette, big room. The difference is entirely in the people."
+  },
+  "web": {
+    "title": "Three people, one evening",
+    "height": 220,
+    "nodes": [
+      {
+        "id": "d",
+        "label": "David Turner",
+        "x": 120,
+        "y": 160,
+        "c": "#dbe7ee"
+      },
+      {
+        "id": "m",
+        "label": "Marcia",
+        "x": 520,
+        "y": 160,
+        "c": "#f4d8cf"
+      },
+      {
+        "id": "h",
+        "label": "Mr Harris",
+        "x": 320,
+        "y": 50,
+        "c": "#e6dfd2"
+      }
+    ],
+    "edges": [
+      {
+        "a": "d",
+        "b": "m",
+        "label": "neighbours; he has her key, she calls him Davie"
+      },
+      {
+        "a": "m",
+        "b": "h",
+        "label": "she works with him; lets him think the pie is hers"
+      },
+      {
+        "a": "d",
+        "b": "h",
+        "label": "'just Davie'; says nothing"
+      }
+    ],
+    "note": "David's silence is what holds the triangle in place."
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

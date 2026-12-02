@@ -1,0 +1,977 @@
+{
+  "slug": "the-lottery",
+  "title": "The Lottery",
+  "author": "Shirley Jackson",
+  "year": 1948,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "Includes the story's ending, in which a villager is stoned to death. The pictures are abstract and not graphic.",
+  "extras": [
+    "map",
+    "funnel"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "About 10 a.m.",
+      "title": "A fine summer morning",
+      "caption": "Late June, clear and sunny, with flowers out and the grass green. The villagers begin to gather in the square between the post office and the bank. There are only about three hundred of them, so the whole lottery will take under two hours and everyone will be home for dinner at noon.",
+      "quote": "clear and sunny, with the fresh warmth of a full-summer day",
+      "look": "Setting as contrast: everything about the morning is pleasant and ordinary, which sets up the shock to come.",
+      "mood": 1,
+      "motifs": [
+        "sun"
+      ],
+      "art": {
+        "sky": "#f7efc6",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "sun",
+            "x": 255,
+            "y": 30
+          },
+          {
+            "t": "building",
+            "x": 18,
+            "w": 78,
+            "h": 50,
+            "label": "POST OFFICE"
+          },
+          {
+            "t": "building",
+            "x": 236,
+            "w": 66,
+            "h": 46,
+            "label": "BANK"
+          },
+          {
+            "t": "flowers",
+            "n": 14
+          },
+          {
+            "t": "crowd",
+            "x": 118,
+            "y": 118,
+            "n": 9,
+            "cols": 5,
+            "gap": 14,
+            "scale": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "The children arrive first",
+      "title": "The boys and the stones",
+      "caption": "School has just ended for the summer. Bobby Martin stuffs his pockets with stones and the other boys follow him, picking the smoothest and roundest. Bobby, Harry Jones and Dickie Delacroix build a pile in one corner of the square and guard it from raids by other boys. The girls stand aside, watching. The smallest children roll in the dust.",
+      "quote": "selecting the smoothest and roundest stones",
+      "look": "Foreshadowing: the stones first appear as part of a game. Remember where they are.",
+      "mood": 2,
+      "motifs": [
+        "stones",
+        "sun"
+      ],
+      "art": {
+        "sky": "#f7efc6",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "sun",
+            "x": 270,
+            "y": 28
+          },
+          {
+            "t": "stones",
+            "x": 36,
+            "y": 120,
+            "n": 16
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 118,
+            "c": "#6f8a99",
+            "label": "Bobby",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 120,
+            "c": "#7d8f6b",
+            "label": "Harry",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 118,
+            "c": "#a07f7f",
+            "label": "Dickie",
+            "s": 0.8
+          },
+          {
+            "t": "crowd",
+            "x": 215,
+            "y": 116,
+            "n": 4,
+            "cols": 4,
+            "gap": 14,
+            "scale": 0.7,
+            "c": "#b09ab0"
+          },
+          {
+            "t": "crowd",
+            "x": 270,
+            "y": 128,
+            "n": 3,
+            "cols": 3,
+            "gap": 10,
+            "scale": 0.45,
+            "c": "#b0976b"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Soon afterwards",
+      "title": "The men and women gather",
+      "caption": "The men arrive, look over their own children and talk about planting and rain, tractors and taxes. They stand away from the pile of stones. Their jokes are quiet and they smile rather than laugh. The women come in faded house dresses and sweaters, join their husbands and call the children over. Bobby Martin ducks away from his mother, but his father speaks sharply and Bobby takes his place beside his father and oldest brother.",
+      "quote": "they smiled rather than laughed",
+      "look": "Tone: ordinary small talk with something held back.",
+      "mood": 2,
+      "motifs": [
+        "stones",
+        "jokes"
+      ],
+      "art": {
+        "sky": "#f4ecc8",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "stones",
+            "x": 30,
+            "y": 120,
+            "n": 16
+          },
+          {
+            "t": "text",
+            "x": 140,
+            "y": 84,
+            "s": "men",
+            "anchor": "middle"
+          },
+          {
+            "t": "crowd",
+            "x": 108,
+            "y": 112,
+            "n": 6,
+            "cols": 3,
+            "gap": 16,
+            "scale": 0.8,
+            "c": "#6f8a99"
+          },
+          {
+            "t": "text",
+            "x": 238,
+            "y": 84,
+            "s": "women",
+            "anchor": "middle"
+          },
+          {
+            "t": "crowd",
+            "x": 205,
+            "y": 112,
+            "n": 6,
+            "cols": 3,
+            "gap": 16,
+            "scale": 0.8,
+            "c": "#b09ab0"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "The official arrives",
+      "title": "Mr Summers and the black box",
+      "caption": "Mr Summers runs the lottery, as he runs the square dances, the teen-age club and the Halloween program. He is a round-faced, jovial man who runs the coal business. People pity him because he has no children and his wife is a scold. He arrives carrying the black wooden box and calls out a greeting. Mr Graves, the postmaster, follows with a three-legged stool. The villagers keep their distance, and there is a hesitation before Mr Martin and his oldest son, Baxter, step forward to hold the box steady.",
+      "quote": "Little late today, folks.",
+      "look": "Characterisation: authority wears a friendly face. Note the villagers' hesitation to come near.",
+      "mood": 3,
+      "motifs": [
+        "box",
+        "jokes"
+      ],
+      "art": {
+        "sky": "#f1e8c4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "crowd",
+            "x": 18,
+            "y": 112,
+            "n": 8,
+            "cols": 4,
+            "gap": 14,
+            "scale": 0.8
+          },
+          {
+            "t": "crowd",
+            "x": 258,
+            "y": 112,
+            "n": 8,
+            "cols": 4,
+            "gap": 14,
+            "scale": 0.8
+          },
+          {
+            "t": "boxstool",
+            "x": 160,
+            "y": 112
+          },
+          {
+            "t": "person",
+            "x": 118,
+            "y": 118,
+            "c": "#b0763a",
+            "label": "Mr Summers",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 202,
+            "y": 118,
+            "c": "#3a3a4a",
+            "label": "Mr Graves",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Background",
+      "title": "The box that nobody will replace",
+      "caption": "The original equipment was lost long ago. The black box was in use before Old Man Warner, the oldest man in town, was born. It is said to be made partly from the box of the first settlers. Mr Summers talks every year about a new box, and nothing happens. By now it is splintered along one side, faded and stained. Slips of paper have replaced the old chips of wood, because the village has grown past three hundred. The night before, Mr Summers and Mr Graves make the slips and the box is locked in the safe of the coal company.",
+      "quote": "no one liked to upset even as much tradition as was represented by the black box",
+      "look": "Symbol: the black box is tradition kept for its own sake. Note how it is shabby and stored casually.",
+      "mood": 4,
+      "motifs": [
+        "box",
+        "slips",
+        "tradition"
+      ],
+      "art": {
+        "sky": "#ece3c2",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "bigbox",
+            "x": 160,
+            "y": 108
+          },
+          {
+            "t": "chips",
+            "x": 40,
+            "y": 114,
+            "n": 7
+          },
+          {
+            "t": "text",
+            "x": 56,
+            "y": 132,
+            "s": "wood chips (before)",
+            "anchor": "middle"
+          },
+          {
+            "t": "slips",
+            "x": 252,
+            "y": 108,
+            "marks": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "t": "text",
+            "x": 276,
+            "y": 132,
+            "s": "paper slips (now)",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "Before the draw",
+      "title": "A ritual thinned out",
+      "caption": "Much of the ritual has been forgotten or dropped. Mr Summers must make lists: heads of families, heads of households in each family, members of each household. The postmaster swears him in as official of the lottery. An old chant and a ritual salute have both lapsed, and people disagree about how they used to go. In a clean white shirt and blue jeans, with one hand on the box, Mr Summers talks on and on to Mr Graves and the Martins.",
+      "quote": "this part of the ritual had been allowed to lapse",
+      "look": "Irony: a formal ceremony that nobody can fully explain, yet everyone obeys.",
+      "mood": 4,
+      "motifs": [
+        "tradition",
+        "box"
+      ],
+      "art": {
+        "sky": "#ece3c2",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "list",
+            "x": 28,
+            "y": 70
+          },
+          {
+            "t": "text",
+            "x": 48,
+            "y": 128,
+            "s": "the lists",
+            "anchor": "middle"
+          },
+          {
+            "t": "boxstool",
+            "x": 160,
+            "y": 112
+          },
+          {
+            "t": "person",
+            "x": 128,
+            "y": 118,
+            "c": "#b0763a",
+            "label": "Mr Summers",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 196,
+            "y": 118,
+            "c": "#3a3a4a",
+            "label": "Mr Graves",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 266,
+            "y": 118,
+            "c": "#c8c8c8",
+            "label": "chant (lapsed)",
+            "s": 1,
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Just as it begins",
+      "title": "Tessie arrives late",
+      "caption": "As Mr Summers finally turns to the crowd, Mrs Hutchinson hurries along the path with her sweater over her shoulders and slips into the back. She tells Mrs Delacroix she clean forgot what day it was, until she saw the children gone from the window. The crowd parts good-humouredly. Mr Summers says they thought they would have to start without her, and Tessie jokes that he wouldn't have her leave her dishes in the sink. Soft laughter runs through the crowd.",
+      "quote": "Clean forgot what day it was",
+      "look": "Dramatic irony: she is the one laughing. Re-read this scene after the ending.",
+      "mood": 3,
+      "motifs": [
+        "jokes"
+      ],
+      "art": {
+        "sky": "#e9dfc0",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "crowd",
+            "x": 150,
+            "y": 112,
+            "n": 10,
+            "cols": 5,
+            "gap": 16,
+            "scale": 0.8
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 120,
+            "c": "#d0644a",
+            "label": "Tessie",
+            "s": 1.1
+          },
+          {
+            "t": "motion",
+            "x": 36,
+            "y": 100
+          },
+          {
+            "t": "person",
+            "x": 110,
+            "y": 118,
+            "c": "#a07f9a",
+            "label": "Mrs Delacroix",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 278,
+            "y": 118,
+            "c": "#b0763a",
+            "label": "Mr Summers",
+            "s": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Roll call",
+      "title": "Who is drawing for whom",
+      "caption": "Mr Summers asks who is absent. Clyde Dunbar has a broken leg, so his wife Janey will draw for him; her son Horace is only sixteen. The Watson boy, Jack, says he is drawing for his mother and himself, and the crowd praises him. Old Man Warner is present. A hush falls. Mr Summers explains the rules: heads of families come up one at a time, take a folded slip and keep it closed until everyone has drawn.",
+      "quote": "Wife draws for her husband",
+      "look": "Formal language: questions everyone already knows the answers to, asked for the record.",
+      "mood": 5,
+      "motifs": [
+        "tradition"
+      ],
+      "art": {
+        "sky": "#e6dbbb",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 118,
+            "c": "#5a7a6a",
+            "label": "Mrs Dunbar",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 118,
+            "c": "#b0763a",
+            "label": "Mr Summers",
+            "s": 1
+          },
+          {
+            "t": "list",
+            "x": 168,
+            "y": 82
+          },
+          {
+            "t": "person",
+            "x": 226,
+            "y": 118,
+            "c": "#6f8a99",
+            "label": "Jack Watson",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 284,
+            "y": 120,
+            "c": "#8a7f72",
+            "label": "Old Man Warner",
+            "s": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "The first draw",
+      "title": "The names are called",
+      "caption": "Mr Summers reads the names in turn, from Adams to Zanini, and each head of family comes up for a slip. Mr Adams and Mr Summers greet each other with humourless, nervous grins. The men hurry back to their families, holding the papers firmly and not looking down. Behind them the women chat: the lottery seems to come round faster every year. Mrs Dunbar keeps saying she wishes they would hurry. Old Man Warner counts this as his seventy-seventh lottery.",
+      "quote": "Seventy-seventh year I been in the lottery",
+      "look": "Pace: ordinary chatter laid over rising dread. Notice how little anyone says about what the draw means.",
+      "mood": 5,
+      "motifs": [
+        "slips",
+        "box"
+      ],
+      "art": {
+        "sky": "#dfd5b8",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "boxstool",
+            "x": 160,
+            "y": 112
+          },
+          {
+            "t": "person",
+            "x": 40,
+            "y": 120,
+            "c": "#6f8a99",
+            "s": 0.8,
+            "slip": true
+          },
+          {
+            "t": "person",
+            "x": 78,
+            "y": 120,
+            "c": "#7d8f6b",
+            "s": 0.8,
+            "slip": true
+          },
+          {
+            "t": "person",
+            "x": 116,
+            "y": 120,
+            "c": "#a07f7f",
+            "s": 0.8,
+            "slip": true
+          },
+          {
+            "t": "person",
+            "x": 204,
+            "y": 120,
+            "c": "#b0976b",
+            "s": 0.8,
+            "slip": true
+          },
+          {
+            "t": "person",
+            "x": 242,
+            "y": 120,
+            "c": "#7a7aa0",
+            "s": 0.8,
+            "slip": true
+          },
+          {
+            "t": "person",
+            "x": 280,
+            "y": 120,
+            "c": "#8c7a6b",
+            "s": 0.8,
+            "slip": true
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 144,
+            "s": "Adams, Allen, Anderson ... Warner, Watson, Zanini",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "While they wait",
+      "title": "Old Man Warner on change",
+      "caption": "Mr Adams mentions that in the north village people are talking of giving up the lottery. Old Man Warner calls them a pack of crazy fools: next they will want to live in caves. He recalls the old saying that links the lottery in June to a heavy corn crop, and insists there has always been a lottery. Mrs Adams points out that some places have already quit. Warner answers that nothing but trouble comes of that.",
+      "quote": "There's always been a lottery",
+      "look": "Tradition defended by fear: Warner gives no reason except that it has always been done.",
+      "mood": 5,
+      "motifs": [
+        "tradition"
+      ],
+      "art": {
+        "sky": "#d8d0b8",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "person",
+            "x": 120,
+            "y": 124,
+            "c": "#6a5a4a",
+            "label": "Old Man Warner",
+            "s": 1.35
+          },
+          {
+            "t": "person",
+            "x": 196,
+            "y": 118,
+            "c": "#7a6a5a",
+            "label": "Mr Adams",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 236,
+            "y": 118,
+            "c": "#b09ab0",
+            "label": "Mrs Adams",
+            "s": 1
+          },
+          {
+            "t": "text",
+            "x": 296,
+            "y": 70,
+            "s": "north village",
+            "anchor": "end"
+          },
+          {
+            "t": "arrow",
+            "x": 296,
+            "y": 78
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "First draw: result",
+      "title": "Bill Hutchinson holds the marked slip",
+      "caption": "After a long, breathless pause Mr Summers says all right, and the slips are opened. The women ask who has it, and the answer passes through the crowd: Bill Hutchinson. Tessie shouts that Mr Summers did not give her husband time to take any paper he wanted. Mrs Delacroix tells her to be a good sport, and Mrs Graves says everyone took the same chance. Tessie demands that her married daughter's household take its chance too, but Mr Summers says daughters draw with their husbands' families.",
+      "quote": "You didn't give him time enough to take any paper he wanted.",
+      "look": "Turning point: Tessie protests only when it is her family, and the crowd answers with polite pressure to be a good sport.",
+      "mood": 7,
+      "motifs": [
+        "slips"
+      ],
+      "art": {
+        "sky": "#cfc8b4",
+        "ground": "#93b283",
+        "items": [
+          {
+            "t": "crowd",
+            "x": 18,
+            "y": 112,
+            "n": 6,
+            "cols": 3,
+            "gap": 16,
+            "scale": 0.8
+          },
+          {
+            "t": "crowd",
+            "x": 258,
+            "y": 112,
+            "n": 6,
+            "cols": 3,
+            "gap": 14,
+            "scale": 0.8
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 120,
+            "c": "#6a7a9a",
+            "label": "Bill",
+            "s": 1.1
+          },
+          {
+            "t": "slipbig",
+            "x": 150,
+            "y": 70,
+            "spot": true
+          },
+          {
+            "t": "person",
+            "x": 210,
+            "y": 120,
+            "c": "#d0644a",
+            "label": "Tessie",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "time": "Second draw",
+      "title": "Five slips for one family",
+      "caption": "The Hutchinsons are the only household: Bill, Tessie, Bill Jr., Nancy, who is twelve, and little Dave. Mr Graves puts their five slips into the box and lets all the others fall to the ground, where the breeze lifts them away. Tessie insists they should start over. Mr Graves helps little Dave draw his slip. Nancy, Bill Jr., Tessie (who snatches hers and holds it behind her) and Bill draw in turn. A girl whispers that she hopes it is not Nancy. Old Man Warner says people are not the way they used to be.",
+      "quote": "I hope it's not Nancy",
+      "look": "Tension and dramatic irony: the family stands together while the crowd, safe now, hopes for someone else.",
+      "mood": 8,
+      "motifs": [
+        "slips",
+        "box"
+      ],
+      "art": {
+        "sky": "#c4bfae",
+        "ground": "#86a276",
+        "items": [
+          {
+            "t": "slips",
+            "x": 120,
+            "y": 26,
+            "marks": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 122,
+            "c": "#6a7a9a",
+            "label": "Bill",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 122,
+            "c": "#d0644a",
+            "label": "Tessie",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 122,
+            "c": "#7d8f6b",
+            "label": "Bill Jr.",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 122,
+            "c": "#a07f9a",
+            "label": "Nancy",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 254,
+            "y": 124,
+            "c": "#b0976b",
+            "label": "Dave",
+            "s": 0.6
+          },
+          {
+            "t": "scatter",
+            "x": 280,
+            "y": 60,
+            "n": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "time": "Second draw: result",
+      "title": "Four blank slips and one black spot",
+      "caption": "Mr Summers has the slips opened. Mr Graves opens little Dave's, and a sigh goes through the crowd because it is blank. Nancy and Bill Jr. open theirs together, blank, and beam, holding them above their heads. Bill unfolds his: blank. Mr Summers says it is Tessie, his voice hushed. Bill forces the slip out of her hand. It has the black spot that Mr Summers made the night before with a heavy pencil in the coal-company office.",
+      "quote": "his voice was hushed",
+      "look": "Contrast: the family's relief is shown first, so Tessie is left alone on the page.",
+      "mood": 9,
+      "motifs": [
+        "slips"
+      ],
+      "art": {
+        "sky": "#b4b1a6",
+        "ground": "#7d9570",
+        "items": [
+          {
+            "t": "slips",
+            "x": 0,
+            "y": 52,
+            "xs": [
+              40,
+              76,
+              112,
+              148,
+              238
+            ],
+            "marks": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "big": true,
+            "labels": [
+              "Dave",
+              "Nancy",
+              "Bill Jr.",
+              "Bill",
+              "Tessie"
+            ]
+          },
+          {
+            "t": "person",
+            "x": 53,
+            "y": 136,
+            "c": "#b0976b",
+            "s": 0.6
+          },
+          {
+            "t": "person",
+            "x": 89,
+            "y": 136,
+            "c": "#a07f9a",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 125,
+            "y": 136,
+            "c": "#7d8f6b",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 161,
+            "y": 136,
+            "c": "#6a7a9a",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 251,
+            "y": 136,
+            "c": "#d0644a",
+            "s": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "time": "Before noon",
+      "title": "The stones",
+      "caption": "Although the villagers have forgotten the ritual and lost the original box, they still remember to use stones. The pile the boys made is ready, and there are stones among the scraps of paper blowing on the ground. Mrs Delacroix picks up a stone so large she needs both hands. Mrs Dunbar, out of breath, holds small stones. The children have stones, and someone gives little Davy a few pebbles. Tessie stands in a cleared space with her hands out. Old Man Warner urges everyone on, with Steve Adams at the front beside Mrs Graves. The story ends on Tessie's last words and then the crowd is upon her.",
+      "quote": "It isn't fair, it isn't right",
+      "look": "The ending: the violence is told in plain narration, and the stones from scene 2 return.",
+      "mood": 10,
+      "motifs": [
+        "stones",
+        "slips",
+        "tradition"
+      ],
+      "art": {
+        "sky": "#8d949a",
+        "ground": "#6f866a",
+        "items": [
+          {
+            "t": "stones",
+            "x": 30,
+            "y": 124,
+            "n": 16
+          },
+          {
+            "t": "ring",
+            "x": 175,
+            "y": 112,
+            "n": 14,
+            "r": 52
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "stones": "The stones",
+    "box": "The black box",
+    "slips": "Slips of paper",
+    "sun": "Sun and summer",
+    "jokes": "Jokes and small talk",
+    "tradition": "'Tradition'"
+  },
+  "characters": [
+    {
+      "name": "Mr Summers (Joe)",
+      "group": "Officials",
+      "facts": "Runs the lottery and other civic events. Round-faced, jovial; coal business; no children; his wife is a scold.",
+      "notice": "Friendly manner, grim job."
+    },
+    {
+      "name": "Mr Graves (Harry)",
+      "group": "Officials",
+      "facts": "The postmaster. Carries the stool, helps with the slips, swears Mr Summers in, helps little Dave draw.",
+      "notice": "His name echoes 'grave'."
+    },
+    {
+      "name": "Old Man Warner",
+      "group": "Villagers",
+      "facts": "The oldest man in town; this is his seventy-seventh lottery.",
+      "notice": "Defends the lottery and distrusts the young."
+    },
+    {
+      "name": "Tessie Hutchinson",
+      "group": "Hutchinsons",
+      "facts": "Arrives late, jokes about her dishes. Protests that the draw was not fair once her family is chosen.",
+      "notice": "Accepts the lottery until it reaches her."
+    },
+    {
+      "name": "Bill Hutchinson",
+      "group": "Hutchinsons",
+      "facts": "Tessie's husband. Draws the first marked slip and tells her to shut up.",
+      "notice": "Takes the husband's role in the process."
+    },
+    {
+      "name": "Bill Jr., Nancy (12), Dave",
+      "group": "Hutchinsons",
+      "facts": "Their children. Married daughter Eva and her husband Don draw with Don's family.",
+      "notice": "The children draw too."
+    },
+    {
+      "name": "Mr and Mrs Adams",
+      "group": "Villagers",
+      "facts": "Steve Adams mentions the north village is talking of quitting. Later he is at the front of the crowd.",
+      "notice": "Knows of other places quitting, joins in anyway."
+    },
+    {
+      "name": "Mrs Delacroix",
+      "group": "Villagers",
+      "facts": "Tessie's friend. Tells her to be a good sport. Picks up a stone so large she needs both hands.",
+      "notice": "Friendly one moment, first to the stones the next."
+    },
+    {
+      "name": "Mrs Dunbar (Janey)",
+      "group": "Villagers",
+      "facts": "Draws for her husband Clyde, who has a broken leg. Her son Horace is sixteen.",
+      "notice": "Wishes they'd hurry."
+    },
+    {
+      "name": "Jack Watson",
+      "group": "Villagers",
+      "facts": "Draws for his mother and himself. The crowd praises him.",
+      "notice": "Praised for taking part."
+    },
+    {
+      "name": "Bobby Martin, Harry Jones, Dickie Delacroix",
+      "group": "Children",
+      "facts": "The boys who stuff their pockets and build the pile of stones.",
+      "notice": "Where the stones come from."
+    }
+  ],
+  "funnel": [
+    {
+      "head": "Stage 1: the families",
+      "steps": [
+        {
+          "label": "About 300 villagers",
+          "detail": "Each head of family draws a folded slip from the black box."
+        },
+        {
+          "label": "One slip is marked",
+          "detail": "The Hutchinson slip. Bill is holding it."
+        }
+      ]
+    },
+    {
+      "head": "Stage 2: the household",
+      "steps": [
+        {
+          "label": "Five Hutchinson slips",
+          "detail": "Bill, Tessie, Bill Jr., Nancy and Dave each take one."
+        },
+        {
+          "label": "One slip has the black spot",
+          "detail": "Tessie's. The other four are blank."
+        }
+      ]
+    }
+  ],
+  "arc": {
+    "title": "How the mood changes",
+    "low": "calm",
+    "high": "violence",
+    "axis": "time passes: about 10 a.m. to before noon",
+    "note": "The numbers are the scenes below. The background colour moves from warm morning to a cold grey."
+  },
+  "byline": "Shirley Jackson (first published 1948)"
+}

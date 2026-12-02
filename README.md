@@ -46,3 +46,7 @@ Pushing to `main` deploys `public/` to GitHub Pages.
 - `python check_links.py` finds dead links and broken `#section` anchors (add `--offline` to skip the network). Sites that refuse automated checks (Studocu, the school SharePoint, the VCAA) show up as "blocked" or "broken": open those once in a browser.
 - `python export_log.py` saves the Ask Appleyard question log to a spreadsheet, flagging answers that declined or said the guide doesn't cover it, and listing any entries that suggest a student may be at risk first (a keyword net, not a replacement for reading the log; needs `npx wrangler login` once). The file holds network addresses and is git-ignored.
 - Self-checks: `python test_check_links.py`, `python test_export_log.py`, `node test_quiz.mjs` (run after `build.py`), `node worker/test.mjs`.
+
+## The Stories in Pictures
+
+Part 3 has a chapter after the Story Study Guides, `p03-the-stories-in-pictures.html`, with one page per Shirley Jackson story. The data is in `storypics/*.json` and `storypics.py` draws the pages (plain SVG, no dependencies); `build.py` inserts them. Quoted phrases were checked word-for-word against the book, which is not stored in this repository.

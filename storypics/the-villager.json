@@ -1,0 +1,732 @@
+{
+  "slug": "the-villager",
+  "title": "The Villager",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "confident",
+    "high": "deflated",
+    "axis": "one afternoon, about 2:15 to 3:25",
+    "note": "The numbers are the scenes below. Nothing dramatic happens, which is the point: the mood sinks quietly from scene 7."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "2:15 p.m.",
+      "title": "Early, with a book for effect",
+      "caption": "Miss Clarence stops on a corner and finds she is early. She sits at the counter in Whelan's with her copy of the Villager and The Charterhouse of Parma, orders a chocolate-frosted, buys a pack of Kools and lights one. The novel is there for show.",
+      "quote": "which she had read enthusiastically up to page fifty and only carried now for effect",
+      "look": "Props: the unfinished novel and the cigarette are for effect. Note what she wants others to think.",
+      "mood": 1,
+      "motifs": [
+        "props"
+      ],
+      "art": {
+        "sky": "#e6e2da",
+        "ground": "#b7ae9c",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 80,
+            "y": 104,
+            "w": 150
+          },
+          {
+            "t": "rect",
+            "x": 108,
+            "y": 94,
+            "w": 26,
+            "h": 10,
+            "c": "#5a6a8a"
+          },
+          {
+            "t": "text",
+            "x": 121,
+            "y": 88,
+            "s": "The Charterhouse of Parma",
+            "anchor": "middle"
+          },
+          {
+            "t": "cup",
+            "x": 176,
+            "y": 104
+          },
+          {
+            "t": "text",
+            "x": 190,
+            "y": 118,
+            "s": "chocolate-frosted",
+            "anchor": "start"
+          },
+          {
+            "t": "person",
+            "x": 54,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Backstory",
+      "title": "Twelve years in the Village",
+      "caption": "Miss Clarence is about thirty-five. At twenty-three she came to New York from a small town upstate because she wanted to be a dancer. She took a job as a stenographer in a coal and coke concern and is now a private secretary there, earning enough for a good apartment by the park and smart clothes. She still goes to an occasional dance recital, and in letters home she calls herself a Village die-hard. When she thinks about it, she congratulates herself on her common sense.",
+      "quote": "Village die-hard",
+      "look": "The gap between the plan and the life: she says 'common sense', but the dream was dancing. Count how many times she tells herself she is doing well.",
+      "mood": 1,
+      "motifs": [
+        "dance"
+      ],
+      "art": {
+        "sky": "#e6e2da",
+        "ground": "#b7ae9c",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 22,
+            "w": 70,
+            "h": 40,
+            "label": "small town upstate"
+          },
+          {
+            "t": "arrow",
+            "x": 130,
+            "y": 96
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 124,
+            "c": "#8a8a90",
+            "label": "at 23",
+            "s": 1.1
+          },
+          {
+            "t": "building",
+            "x": 196,
+            "w": 100,
+            "h": 58,
+            "label": "coal and coke concern"
+          },
+          {
+            "t": "text",
+            "x": 246,
+            "y": 122,
+            "s": "12 years later: private secretary",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "About 2:30",
+      "title": "The house, and the note on 4B",
+      "caption": "She finds the house, just west of Sixth Avenue, and compares it with her own presentable building. It is wooden and old. She goes up four flights and finds a typed note pinned to the door of 4B from Nancy Roberts, who has had to run out and will be back about half past three. Miss Clarence is asked to come in and look around: the furniture is marked with prices.",
+      "quote": "Please come on in and look around till I get back",
+      "look": "Setting: she measures everything against her own apartment. Notice who has chosen whom here.",
+      "mood": 1,
+      "motifs": [
+        "props"
+      ],
+      "art": {
+        "sky": "#dfe1e4",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "building",
+            "x": 120,
+            "w": 110,
+            "h": 72,
+            "label": "an old wooden house"
+          },
+          {
+            "t": "door",
+            "x": 160,
+            "y": 100,
+            "w": 26,
+            "h": 36
+          },
+          {
+            "t": "note",
+            "x": 164,
+            "y": 40,
+            "s": "4B: come on in",
+            "w": 40,
+            "h": 24
+          },
+          {
+            "t": "person",
+            "x": 64,
+            "y": 124,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "Afternoon",
+      "title": "Judging the rooms",
+      "caption": "Inside she finds confusion: boxes, curtains down, suitcases on the furniture. From the window she sees only dirty roofs and, far off, a tall building crowned with flower gardens, where she tells herself she will live someday. In the kitchen she finds a dirty stove, milk, three Coca-Colas, peanut butter, one glass and a bottle opener, and a roach in the cupboard. She decides the Robertses eat all their meals out.",
+      "quote": "Someday I'll live there",
+      "look": "Perspective: she reads a whole life from a fridge. Notice what she assumes, and what she ignores.",
+      "mood": 2,
+      "motifs": [
+        "props"
+      ],
+      "art": {
+        "sky": "#e6dfd2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 40,
+            "y": 22,
+            "w": 44,
+            "h": 34
+          },
+          {
+            "t": "text",
+            "x": 100,
+            "y": 70,
+            "s": "dirty roofs, a far-off garden building",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 140,
+            "y": 90,
+            "w": 40,
+            "h": 14,
+            "c": "#a8a090"
+          },
+          {
+            "t": "rect",
+            "x": 188,
+            "y": 94,
+            "w": 30,
+            "h": 10,
+            "c": "#c8b898"
+          },
+          {
+            "t": "text",
+            "x": 190,
+            "y": 130,
+            "s": "boxes and half-packed suitcases",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Afternoon",
+      "title": "Judging the furniture",
+      "caption": "She sits and decides she cannot use anything. The two chairs and the studio bed are maple, what she thinks of as Village Modern. The small bookcase is nice but scratched and stained, and marked ten dollars. Her own apartment is done in beige and off-white, and she is frightened of shiny maple. She pictures young Village characters on it, drinking rum and coke and putting glasses down anywhere.",
+      "quote": "Village Modern",
+      "look": "Tone: she dismisses the Villagers' furniture and the Village life she came for. Notice the word 'frightened'.",
+      "mood": 2,
+      "motifs": [
+        "props"
+      ],
+      "art": {
+        "sky": "#e6dfd2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "chair",
+            "x": 40,
+            "y": 124
+          },
+          {
+            "t": "chair",
+            "x": 74,
+            "y": 124
+          },
+          {
+            "t": "bed",
+            "x": 108,
+            "y": 124
+          },
+          {
+            "t": "text",
+            "x": 80,
+            "y": 140,
+            "s": "maple: Village Modern",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 196,
+            "y": 70,
+            "w": 30,
+            "h": 34,
+            "c": "#c8a060"
+          },
+          {
+            "t": "text",
+            "x": 211,
+            "y": 118,
+            "s": "bookcase: scratched, $10",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 252,
+            "y": 70,
+            "w": 50,
+            "h": 34,
+            "c": "#e8dcc8"
+          },
+          {
+            "t": "text",
+            "x": 262,
+            "y": 130,
+            "s": "her beige and off-white",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "Afternoon",
+      "title": "A book of dance photographs",
+      "caption": "She thinks of offering to buy some books, but the ones on top are mostly art books and portfolios. Some have Arthur Roberts written inside. She thinks of them as a nice young couple, and Arthur as the artist. Then she finds a book of modern dance photographs and wonders affectionately if Nancy is a dancer.",
+      "quote": "a book of modern dance photographs",
+      "look": "A clue she follows: she imagines the couple's life. Notice she hopes Nancy is a dancer.",
+      "mood": 2,
+      "motifs": [
+        "dance"
+      ],
+      "art": {
+        "sky": "#e6dfd2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 40,
+            "y": 82,
+            "w": 60,
+            "h": 22,
+            "c": "#9a8a6a"
+          },
+          {
+            "t": "rect",
+            "x": 50,
+            "y": 66,
+            "w": 50,
+            "h": 16,
+            "c": "#8a7a5a"
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 120,
+            "s": "art books, portfolios",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 170,
+            "y": 84,
+            "w": 70,
+            "h": 20,
+            "c": "#fffef6"
+          },
+          {
+            "t": "text",
+            "x": 205,
+            "y": 120,
+            "s": "modern dance photographs",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 276,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "About 3 p.m.",
+      "title": "Artie on the telephone",
+      "caption": "The phone rings and a man asks for Nancy. It is Artie Roberts, her husband. Miss Clarence says she has come to look at the furniture, and he calls her Hilda and says everything is in good condition. He is selling because he has the chance to go to Paris, and Nancy is going back to her family in Chicago. He asks her to tell Nancy to call him.",
+      "quote": "I've got this chance to go to Paris, you know.",
+      "look": "Voice: we hear only his side of the sale. Notice how easily she agrees with him.",
+      "mood": 3,
+      "motifs": [
+        "props"
+      ],
+      "art": {
+        "sky": "#e6dfd2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 130,
+            "y": 106,
+            "w": 50
+          },
+          {
+            "t": "rect",
+            "x": 146,
+            "y": 98,
+            "w": 18,
+            "h": 8,
+            "c": "#2a2a2a"
+          },
+          {
+            "t": "person",
+            "x": 78,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 218,
+            "y": 62,
+            "s": "Artie: a chance to go to Paris",
+            "w": 140
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "3:10",
+      "title": "The pose",
+      "caption": "She decides to wait until three-thirty, then leave. She picks up the dance book and comes across a Martha Graham photograph she has not seen in years. She pictures herself at twenty, before she came to New York, practising the dancer's pose. She puts the book on the floor and stands, raising her arms, and finds that it is not as easy as it used to be.",
+      "quote": "it catches you in the shoulders",
+      "look": "Symbol: the pose is the dream she gave up, and her body remembers. Watch the shoulders to the last line.",
+      "mood": 5,
+      "motifs": [
+        "dance"
+      ],
+      "art": {
+        "sky": "#e8e0d2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 98,
+            "y": 126,
+            "c": "#d9d4c8",
+            "label": "at twenty",
+            "s": 1.1,
+            "dashed": true
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 126,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1.1
+          },
+          {
+            "t": "rect",
+            "x": 220,
+            "y": 112,
+            "w": 36,
+            "h": 8,
+            "c": "#fffef6"
+          },
+          {
+            "t": "text",
+            "x": 238,
+            "y": 134,
+            "s": "book on the floor",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 40,
+            "s": "arms raised: it catches in the shoulders",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "About 3:15",
+      "title": "A young man at the door",
+      "caption": "While she is looking down at the book over her shoulder, there is a knock and the door opens. A young man about Arthur's age comes in, apologising. He asks if she is Mrs Roberts. She drops her arms and walks over to her chair and says nothing, which lets him assume she is.",
+      "quote": "You're Mrs. Roberts?",
+      "look": "Turning point: she says nothing, and the silence becomes a choice. Watch how little it takes.",
+      "mood": 6,
+      "motifs": [
+        "identity"
+      ],
+      "art": {
+        "sky": "#e8e0d2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 236,
+            "y": 128,
+            "w": 30,
+            "h": 56
+          },
+          {
+            "t": "person",
+            "x": 212,
+            "y": 130,
+            "c": "#7a8a6a",
+            "label": "Harris",
+            "s": 1.2
+          },
+          {
+            "t": "person",
+            "x": 108,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 190,
+            "y": 62,
+            "s": "You're Mrs. Roberts?",
+            "w": 104
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "About 3:20",
+      "title": "\"Dancer\"",
+      "caption": "He says his name is Harris and he is trying to furnish a place; he wants a filing cabinet and a big leather chair. He writes, or hopes to. Asked if she is an artist too, Miss Clarence says 'Dancer', and he says he might have known. He looks into the bathroom and kitchen, and says he cannot eat breakfast out: what he needs is a wife. When he says he is sorry about the furniture, she tells him that Artie is going to Paris, and he says he wishes he were.",
+      "quote": "I might have known",
+      "look": "Identity: she borrows the Robertses' life, the dancer, the Paris trip. Notice how smoothly the lines come.",
+      "mood": 7,
+      "motifs": [
+        "identity",
+        "dance"
+      ],
+      "art": {
+        "sky": "#e8e0d2",
+        "ground": "#b9a680",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 124,
+            "y": 22,
+            "w": 44,
+            "h": 34
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "Miss Clarence",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 230,
+            "y": 128,
+            "c": "#7a8a6a",
+            "label": "Harris",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 90,
+            "y": 70,
+            "s": "Dancer.",
+            "w": 56
+          },
+          {
+            "t": "speech",
+            "x": 236,
+            "y": 70,
+            "s": "I might have known",
+            "w": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "3:25",
+      "title": "The note, and the walk home",
+      "caption": "Suddenly in a hurry, she writes on the back of Nancy's note: she waited until half past three, and the furniture is out of the question for her. She adds a postscript: Mrs Roberts' husband called and wants her to ring him. She tacks the note to the door and goes back down the stairs to her own apartment. Her shoulders ache.",
+      "quote": "Her shoulders ached.",
+      "look": "The ending: no change, just a note and a small ache. Compare it with the confidence of scene 1.",
+      "mood": 9,
+      "motifs": [
+        "props",
+        "dance"
+      ],
+      "art": {
+        "sky": "#b8b4a8",
+        "ground": "#8a8576",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 90,
+            "y": 128,
+            "w": 30,
+            "h": 56
+          },
+          {
+            "t": "note",
+            "x": 94,
+            "y": 56,
+            "s": "waited till 3:30",
+            "w": 42,
+            "h": 28
+          },
+          {
+            "t": "clock",
+            "x": 190,
+            "y": 36
+          },
+          {
+            "t": "text",
+            "x": 190,
+            "y": 54,
+            "s": "3:25",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 128,
+            "c": "#8a8a90",
+            "label": "her shoulders ached",
+            "s": 1.1
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "props": "Props and appearances",
+    "dance": "Dance and shoulders",
+    "identity": "Borrowed identity"
+  },
+  "characters": [
+    {
+      "name": "Miss Hilda Clarence",
+      "group": "The visitor",
+      "facts": "About thirty-five. Came to Greenwich Village twelve years ago to be a dancer and is now a private secretary at a coal and coke concern.",
+      "notice": "She narrates her own life to herself in praise."
+    },
+    {
+      "name": "Nancy Roberts",
+      "group": "The Robertses",
+      "facts": "Never appears. Her typed note on the door invites Miss Clarence in. Artie says she is going back to her family in Chicago.",
+      "notice": "Known only through her note."
+    },
+    {
+      "name": "Artie (Arthur) Roberts",
+      "group": "The Robertses",
+      "facts": "Heard only on the phone. An artist with a chance to go to Paris, selling their things.",
+      "notice": "The life she wishes she had."
+    },
+    {
+      "name": "Harris",
+      "group": "The visitor",
+      "facts": "A young man new to the city, looking for a filing cabinet and a leather chair. Hopes to write.",
+      "notice": "Takes her for Mrs Roberts, and for a dancer."
+    }
+  ],
+  "compare": {
+    "title": "What she tells herself, and what the story shows",
+    "left": {
+      "head": "What she tells herself",
+      "items": [
+        "A good job as a private secretary",
+        "A good Village apartment by the park, and smart clothes",
+        "She congratulates herself on her common sense",
+        "She is supporting herself better than she would have at home"
+      ]
+    },
+    "right": {
+      "head": "What the story shows",
+      "items": [
+        "A novel read only to page fifty, carried for effect",
+        "An occasional dance recital with a girl from the office",
+        "'Village die-hard' in letters home",
+        "She says 'Dancer' to a stranger, and her shoulders ache"
+      ]
+    },
+    "note": "The story never says she is unhappy. It lets the details do it."
+  },
+  "route": {
+    "title": "The afternoon in order",
+    "stops": [
+      {
+        "label": "2:15, Whelan's",
+        "note": "She is early and sits with her props."
+      },
+      {
+        "label": "The house, 4B",
+        "note": "A note on the door invites her in."
+      },
+      {
+        "label": "The rooms",
+        "note": "She judges the kitchen, bathroom and furniture."
+      },
+      {
+        "label": "3:10, the phone",
+        "note": "Artie Roberts tells her about Paris."
+      },
+      {
+        "label": "The pose",
+        "note": "She raises her arms, remembering."
+      },
+      {
+        "label": "Harris",
+        "note": "He takes her for Mrs Roberts, and for a dancer."
+      },
+      {
+        "label": "3:25, she leaves",
+        "note": "A note on the door, then home."
+      }
+    ]
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

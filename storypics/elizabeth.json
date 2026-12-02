@@ -1,0 +1,1086 @@
+{
+  "slug": "elizabeth",
+  "title": "Elizabeth",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "tired routine",
+    "high": "escape into fantasy",
+    "axis": "one rainy day",
+    "note": "The numbers are the scenes below. The day is a run of small humiliations, and Elizabeth answers each with a sharper edge, until the evening plan carries her away."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "Morning",
+      "title": "The garden and the alarm",
+      "caption": "Just before the alarm, Elizabeth Style is lying in a hot sunny garden with green lawns stretching around her. The bell is an annoyance. She wakes to rain and the white outline of the window against a grey sky, and tries to turn over and bury her face in the green grass, but habit lifts her up and drags her into the rainy day. She will forget the grass and sun and look forward to dinner and the evening.",
+      "quote": "lying in a hot sunny garden",
+      "look": "Contrast: a warm, bright dream against a grey morning. The dream returns at the end.",
+      "mood": 5,
+      "motifs": [
+        "dream",
+        "rain"
+      ],
+      "art": {
+        "sky": "#f6efc0",
+        "ground": "#9fd07c",
+        "items": [
+          {
+            "t": "sun",
+            "x": 260,
+            "y": 30
+          },
+          {
+            "t": "bed",
+            "x": 100,
+            "y": 124
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 60,
+            "s": "a hot sunny garden, green lawns",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 146,
+            "s": "then the alarm, and rain",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Morning",
+      "title": "The first things she came to",
+      "caption": "Because it is raining and the day seems unimportant, she puts on the first things she finds: a shapeless grey tweed suit, too heavy now that she is so thin, and a blue blouse that never feels comfortable. At the mirror she thinks, as she thinks nearly every morning, that she wishes she had been a blonde, without realising it is because there are thin hints of grey in her hair. She knows every possibility of her one-room apartment after more than four years.",
+      "quote": "I wish I'd been a blonde",
+      "look": "Characterisation: she judges herself before anyone else does. Note how the apartment seems to act against her.",
+      "mood": 3,
+      "motifs": [
+        "rain",
+        "home"
+      ],
+      "art": {
+        "sky": "#e8e2d4",
+        "ground": "#b5a688",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 220,
+            "y": 24,
+            "w": 46,
+            "h": 38
+          },
+          {
+            "t": "bed",
+            "x": 40,
+            "y": 114
+          },
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 54,
+            "w": 36,
+            "h": 50,
+            "c": "#9a9aa0"
+          },
+          {
+            "t": "text",
+            "x": 148,
+            "y": 118,
+            "s": "grey tweed suit",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 268,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Morning",
+      "title": "The old woman in the hall",
+      "caption": "At the front door Elizabeth waits for the rain to stop. An old woman, Mrs Anderson, puts her head out. She has been trying to catch the man upstairs about his skis, which nearly broke her leg. She giggles and tells Elizabeth she nearly caught 'that man of yours' the night before last, coming down the stairs quietly. She says all the men come downstairs quiet, all afraid of something.",
+      "quote": "all the men come downstairs quiet",
+      "look": "Detail: Robbie leaves her apartment quietly, and the old woman notices. Note how the sight of her dirty house dress makes Elizabeth feel clean.",
+      "mood": 3,
+      "motifs": [
+        "rain"
+      ],
+      "art": {
+        "sky": "#dfe2e4",
+        "ground": "#a8a69c",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 200,
+            "y": 128,
+            "w": 32,
+            "h": 60
+          },
+          {
+            "t": "person",
+            "x": 180,
+            "y": 130,
+            "c": "#9a8a7a",
+            "label": "Mrs Anderson",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 150,
+            "y": 60,
+            "s": "all afraid of something",
+            "w": 116
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "Morning",
+      "title": "Tommy's play",
+      "caption": "In the corner drugstore Tommy, a small, ugly, alert soda clerk, brings her orange juice and says it is a lousy day. She asks how his play is coming. He says he has finished it and sent it away to an agent a friend told him about. When she asks why he did not give it to her, he says his friend told him she wants people from out of town who don't know if they are any good. Elizabeth thinks they will probably buy it, and that she will have to start eating in the hamburger joint across the street.",
+      "quote": "Finished the whole thing and sent it away day before yesterday",
+      "look": "Irony: even the drugstore clerk has a way out. Notice how she reads his success as her loss.",
+      "mood": 4,
+      "motifs": [
+        "rain",
+        "writing"
+      ],
+      "art": {
+        "sky": "#e8e4d8",
+        "ground": "#b5ab92",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 60,
+            "y": 106,
+            "w": 140
+          },
+          {
+            "t": "cup",
+            "x": 110,
+            "y": 106
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 106,
+            "c": "#7a8a5a",
+            "label": "Tommy",
+            "s": 0.95
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "note",
+            "x": 244,
+            "y": 44,
+            "s": "his play, sent to an agent",
+            "w": 44,
+            "h": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Morning",
+      "title": "The bus",
+      "caption": "She runs for the bus against the light, pushes into the crowd with fury left over from Tommy and his play, and a woman asks who she thinks she is pushing. Elizabeth gets an elbow into the woman's ribs and gets on first. The woman keeps talking about people who think they are important. When Elizabeth reaches her stop the woman calls her a dried-up old maid, and the people around her laugh. She wishes she had said something back.",
+      "quote": "Dried-up old maid",
+      "look": "A small cruelty: no one in the bus is listening until the last line, and then they laugh. Notice how Elizabeth starts the quarrel.",
+      "mood": 5,
+      "motifs": [
+        "rain"
+      ],
+      "art": {
+        "sky": "#d8dce0",
+        "ground": "#8e9094",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "bus",
+            "x": 40,
+            "y": 100,
+            "w": 240,
+            "c": "#7c8a96"
+          },
+          {
+            "t": "crowd",
+            "x": 70,
+            "y": 114,
+            "n": 8,
+            "cols": 8,
+            "gap": 24,
+            "scale": 0.6,
+            "c": "#6f6f78"
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 128,
+            "c": "#a07f7f",
+            "label": "the woman",
+            "s": 1.05
+          },
+          {
+            "t": "speech",
+            "x": 220,
+            "y": 56,
+            "s": "Dried-up old maid",
+            "w": 94
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "Morning",
+      "title": "The office",
+      "caption": "She has worked for Robert Shax for nearly eleven years. She came to New York at twenty, a thin dark girl afraid of subways, and answered an ad. After two years she took Robert Shax away from a thin clever man who disliked her, to start their own agency. His name is on the door and on the checks, and she hides away in her office. Their two offices are no wider than the reception room, divided by a beaverboard partition painted to look like the walls.",
+      "quote": "a beaverboard partition painted to look like the walls",
+      "look": "Setting as symbol: the office pretends to be something grander, and so do the people in it. Note who wanted the heavy carpeting.",
+      "mood": 3,
+      "motifs": [
+        "office"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 24,
+            "w": 130,
+            "h": 76,
+            "c": "#ede4d2"
+          },
+          {
+            "t": "rect",
+            "x": 170,
+            "y": 24,
+            "w": 130,
+            "h": 76,
+            "c": "#ede4d2"
+          },
+          {
+            "t": "rect",
+            "x": 155,
+            "y": 20,
+            "w": 10,
+            "h": 84,
+            "c": "#b8a888"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 14,
+            "s": "beaverboard partition",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 85,
+            "y": 118,
+            "s": "Elizabeth Style",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 235,
+            "y": 118,
+            "s": "Robert Shax",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 85,
+            "y": 100,
+            "c": "#8c6f9a",
+            "label": "",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 235,
+            "y": 100,
+            "c": "#6a7a8a",
+            "label": "",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Morning",
+      "title": "Robbie and the minister",
+      "caption": "Robbie, alone with her, lets his face look tired and worried. He tells her that the minister is in town again and he has to go and see him in his rooming-house. He will promise him something. She sees through him: he will shake the old man's hand and call him 'sir' and promise anything just to get away. He pats her head. At the door he stops and says there was something he wanted to tell her, and it doesn't matter.",
+      "quote": "Seems like there was something I wanted to tell you",
+      "look": "A gap: he never says what he is hiding. Note how Elizabeth manages him, and how he treats her.",
+      "mood": 3,
+      "motifs": [
+        "office",
+        "unsaid"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 130,
+            "y": 108,
+            "w": 70
+          },
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 30,
+            "w": 40,
+            "h": 30,
+            "c": "#f4f4ee"
+          },
+          {
+            "t": "text",
+            "x": 40,
+            "y": 74,
+            "s": "signed photo: Jim",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 106,
+            "c": "#6a7a8a",
+            "label": "Robbie",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 170,
+            "y": 54,
+            "s": "something I wanted to tell you",
+            "w": 148
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Morning",
+      "title": "The mail and the notebook",
+      "caption": "Her mail has a dentist's bill, a letter from a client in Oregon, a letter from her father and a manuscript from a young man in Allentown. Her father's letter begins 'Dearest Daughter' and says the feed store is doing badly, her sister in California is expecting again, and he is very much alone since her mother's death. She throws it into the wastebasket on top of the dentist's bill. Reading the manuscript, she copies a paragraph into a small ten-cent notebook and notes how to disguise it.",
+      "quote": "he found himself very much alone since her mother's death",
+      "look": "Contrast: she bins her father's loneliness and keeps the stranger's sentences. Notice what she chooses to keep.",
+      "mood": 4,
+      "motifs": [
+        "writing",
+        "family"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 60,
+            "y": 108,
+            "w": 180
+          },
+          {
+            "t": "note",
+            "x": 80,
+            "y": 76,
+            "s": "Dearest Daughter",
+            "w": 50,
+            "h": 30
+          },
+          {
+            "t": "rect",
+            "x": 160,
+            "y": 78,
+            "w": 24,
+            "h": 28,
+            "c": "#a8a090"
+          },
+          {
+            "t": "text",
+            "x": 172,
+            "y": 120,
+            "s": "wastebasket",
+            "anchor": "middle"
+          },
+          {
+            "t": "note",
+            "x": 210,
+            "y": 76,
+            "s": "ten-cent notebook",
+            "w": 40,
+            "h": 30
+          },
+          {
+            "t": "person",
+            "x": 276,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Midmorning",
+      "title": "Daphne Hill arrives",
+      "caption": "A big, blonde girl with a high, girlish voice comes in, walking as though ready to be impressed. She asks for Mr Shax. She says she is supposed to be working here, I guess: on Monday at about five o'clock she asked for a job in all the offices in the building, and Mr Shax showed her around and said she could do the work. Elizabeth, who was not there on Monday, now learns on Wednesday that she has a replacement for Miss Wilson. Her name is Daphne Hill.",
+      "quote": "I'm supposed to be working here, I guess",
+      "look": "The foil: Daphne is young, blonde and unbothered. Note how Elizabeth asks the questions.",
+      "mood": 5,
+      "motifs": [
+        "office"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 40,
+            "y": 128,
+            "w": 28,
+            "h": 60
+          },
+          {
+            "t": "person",
+            "x": 100,
+            "y": 130,
+            "c": "#e8d890",
+            "label": "Daphne Hill",
+            "s": 1.25
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 100,
+            "y": 60,
+            "s": "I'm supposed to be working here",
+            "w": 150
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "Lunch",
+      "title": "Lunch with Robbie",
+      "caption": "Over a Martini she remembers how excited they were at this table on their first day, planning letterhead and a move uptown. She asks Robbie whether he remembers Jim Harris, whose signed photograph hangs on his wall, and who they have not seen since Robbie quarrelled with him. Then she says 'Daphne Hill. My God.' Robbie says he thought they needed someone to brighten the place up. Elizabeth says he could have painted the wall. She tells him to let Daphne stay. Over lunch she thinks she sees Frank, a boy from her home town.",
+      "quote": "You could have painted the wall",
+      "look": "Voice: she says the sharp thing quietly, so he can ignore it. Note how she gives way.",
+      "mood": 6,
+      "motifs": [
+        "office",
+        "unsaid"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 108,
+            "w": 140
+          },
+          {
+            "t": "cup",
+            "x": 130,
+            "y": 108
+          },
+          {
+            "t": "cup",
+            "x": 190,
+            "y": 108
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#6a7a8a",
+            "label": "Robbie",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 236,
+            "y": 60,
+            "s": "You could have painted the wall",
+            "w": 150
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "Afternoon",
+      "title": "Uncle Robert on the phone",
+      "caption": "Miss Wilson has left a note saying she has gone home and wants her pay. There is also a message to call Mr Robert Hunt at his hotel. Elizabeth calls, lowering her voice, and says it is Beth. Her father's old friend says he and his wife are in New York for a couple of days and want to see her, and they have saved tonight, with a ticket for a show. Elizabeth says she has a dinner appointment she cannot break. She thinks that she lives in New York by herself and does not have to remember any of these people.",
+      "quote": "I live in New York by myself and I don't have to remember any of these people",
+      "look": "Two names: 'Beth' at home, 'Liz' or 'Miss Style' at work. Notice the lie she tells, and who hears it.",
+      "mood": 6,
+      "motifs": [
+        "family",
+        "unsaid"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 108,
+            "w": 60
+          },
+          {
+            "t": "rect",
+            "x": 106,
+            "y": 100,
+            "w": 18,
+            "h": 8,
+            "c": "#2a2a2a"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth (Beth)",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 106,
+            "c": "#d9d4c8",
+            "label": "Uncle Robert, at his hotel",
+            "s": 0.7,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 250,
+            "y": 58,
+            "s": "we've saved tonight for you",
+            "w": 140
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "time": "Afternoon",
+      "title": "Robbie's excuse",
+      "caption": "Elizabeth asks Robbie if they are having dinner together. He says, with a look of annoyance, that he has a dinner appointment he can't break, with a client, not realising he is repeating what she said on the phone. She says of course he can't break it. She sends him off to a movie, a shave or a haircut, since he will not be able to work, and walks him to the door while Daphne watches. She tells him to come back after a couple of hours, ready to out-talk the minister.",
+      "quote": "I've got a dinner appointment I can't break, with a client.",
+      "look": "Echo: Robbie's excuse is her own excuse, word for word. Notice how she sends him away without a quarrel.",
+      "mood": 5,
+      "motifs": [
+        "unsaid",
+        "office"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 260,
+            "y": 128,
+            "w": 28,
+            "h": 58
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 128,
+            "c": "#6a7a8a",
+            "label": "Robbie, going out",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 110,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 40,
+            "y": 130,
+            "c": "#e8d890",
+            "label": "Daphne",
+            "s": 1
+          },
+          {
+            "t": "speech",
+            "x": 160,
+            "y": 56,
+            "s": "a dinner I can't break",
+            "w": 112
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "time": "Afternoon",
+      "title": "Why don't we make it tonight?",
+      "caption": "Elizabeth looks for the name Frank in the telephone book, and finds Harris, James instead. She phones Jim Harris, the writer whose signed photograph hangs in Robbie's office, and says she has been waiting for him to get in touch. She asks about Frank Davis, and then says that one of these days she will take him up on that standing dinner date. She suggests tonight, and when he says his kid sister is in town, she says to bring her too, to her place for a drink at seven. Afterwards she thinks he never has a chance if you talk fast.",
+      "quote": "Why don't we make it tonight?",
+      "look": "Turning point: she makes a plan out of the day's humiliations. Note how she gives him no time to say no.",
+      "mood": 7,
+      "motifs": [
+        "unsaid",
+        "dream"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 108,
+            "w": 60
+          },
+          {
+            "t": "rect",
+            "x": 106,
+            "y": 100,
+            "w": 18,
+            "h": 8,
+            "c": "#2a2a2a"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 106,
+            "c": "#d9d4c8",
+            "label": "Jim Harris, on the phone",
+            "s": 0.75,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 160,
+            "y": 56,
+            "s": "Why don't we make it tonight?",
+            "w": 146
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "time": "Afternoon",
+      "title": "Sending Daphne away",
+      "caption": "Elizabeth tells Daphne that Mr Shax did not have the courage to tell her something, and that Miss Wilson is to be asked to come back to work. She says that Mr Shax commented on Daphne's appearance and suggests she wear a quieter suit, like Elizabeth's, and comb her hair down. Daphne asks if she means 'like yours?' while looking at the grey in Elizabeth's hair. Elizabeth tells her to leave her name and address and that Mr Shax will send her day's pay. Daphne says she does not care. Elizabeth asks whether she thinks she has any right to criticise Mr Shax's decisions.",
+      "quote": "Do you think you have any right to criticize Mr. Shax's decisions?",
+      "look": "Cruelty: she blames Robbie for her own decision, then hears Daphne say 'Damn' through the partition. Notice the moment she types 'The hell with you, Burton'.",
+      "mood": 8,
+      "motifs": [
+        "office"
+      ],
+      "art": {
+        "sky": "#e6dfd0",
+        "ground": "#a89c80",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 20,
+            "w": 8,
+            "h": 84,
+            "c": "#b8a888"
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 230,
+            "y": 128,
+            "c": "#e8d890",
+            "label": "Daphne",
+            "s": 1.15
+          },
+          {
+            "t": "speech",
+            "x": 100,
+            "y": 54,
+            "s": "a quieter suit, like mine",
+            "w": 120
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "time": "Evening",
+      "title": "Getting ready for Jim Harris",
+      "caption": "She gets out of the taxi with ten dollars and some change, and buys rye, ginger ale, crackers and potato chips. She is unused to entertaining. In her apartment she cleans up and takes a bath and puts on a dark red silk dress and a gold chain, feeling something wonderful will happen. She decides no yellow drapes will help, and that she needs a new apartment with big windows and sun. While she plans her new life, she forgets Jim Harris and his thin voice: he becomes a gallant dark man with knowing eyes who loves her and needs a warm garden, green lawns.",
+      "quote": "a gallant dark man with knowing eyes who watched her across a room",
+      "look": "The ending: the real man is replaced by a daydream, and the daydream ends where the story began, in a garden. Compare with scene 1.",
+      "mood": 10,
+      "motifs": [
+        "dream",
+        "home"
+      ],
+      "art": {
+        "sky": "#efe6c8",
+        "ground": "#c4a878",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 40,
+            "y": 108,
+            "w": 70
+          },
+          {
+            "t": "rect",
+            "x": 54,
+            "y": 96,
+            "w": 8,
+            "h": 12,
+            "c": "#a8741c"
+          },
+          {
+            "t": "text",
+            "x": 75,
+            "y": 124,
+            "s": "rye, ginger ale, crackers",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 54,
+            "w": 30,
+            "h": 46,
+            "c": "#8a1f2a"
+          },
+          {
+            "t": "text",
+            "x": 150,
+            "y": 114,
+            "s": "the red silk dress",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Elizabeth",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 110,
+            "c": "#d0d8e8",
+            "label": "Jim, as she imagines him",
+            "s": 0.9,
+            "dashed": true
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 36,
+            "s": "warm garden, green lawns",
+            "anchor": "middle"
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "dream": "Garden and sunlight",
+    "rain": "Rain and grey",
+    "home": "The one-room apartment",
+    "office": "The office and its partitions",
+    "unsaid": "Things not said",
+    "family": "Family at home",
+    "writing": "Writing and manuscripts"
+  },
+  "characters": [
+    {
+      "name": "Elizabeth Style (Liz, Beth)",
+      "group": "The woman",
+      "facts": "Works for Robert Shax and has done for nearly eleven years. Thin, dark-haired, and dissatisfied with her home. Spends her evenings with Robbie.",
+      "notice": "Different names for different people."
+    },
+    {
+      "name": "Robert Shax (Robbie)",
+      "group": "The office",
+      "facts": "Her partner. Heavy, hearty with other people, tired and worried alone with her. Hired Daphne without telling her and has a 'client' dinner tonight.",
+      "notice": "Never says what he means."
+    },
+    {
+      "name": "Daphne Hill",
+      "group": "The office",
+      "facts": "A big blonde girl with a high voice, fresh from Buffalo. Hired on Monday, turns up on Wednesday. Leaves after Elizabeth sends her away.",
+      "notice": "The foil: young, unbothered, everything Elizabeth feels she lacks."
+    },
+    {
+      "name": "Miss Wilson",
+      "group": "The office",
+      "facts": "The part-time receptionist who answers the phone sniffling. Quits with a note asking for her pay.",
+      "notice": "Never appears."
+    },
+    {
+      "name": "Tommy",
+      "group": "Her morning",
+      "facts": "A small, ugly, alert clerk in the corner drugstore. Has finished a play and sent it to an agent.",
+      "notice": "Her first reminder that others get out."
+    },
+    {
+      "name": "Jim Harris",
+      "group": "The man in a photograph",
+      "facts": "A writer who left the agency after a quarrel with Robbie. His signed photograph still hangs on Robbie's wall. She phones him on impulse.",
+      "notice": "Real, but she imagines someone else."
+    },
+    {
+      "name": "Uncle Robert Hunt and 'Mom'",
+      "group": "Home",
+      "facts": "Her father's old friend and his wife, in New York for two days, with a ticket for her to a show.",
+      "notice": "She turns them down and does not look back."
+    },
+    {
+      "name": "Her father",
+      "group": "Home",
+      "facts": "Writes 'Dearest Daughter' from the family feed store, and says he is very much alone since her mother's death.",
+      "notice": "Her answer is the wastebasket."
+    }
+  ],
+  "compare": {
+    "title": "The day she has, and the life she imagines",
+    "left": {
+      "head": "The day she has",
+      "items": [
+        "A rainy morning and a shapeless grey tweed suit",
+        "A one-room apartment she knows too well",
+        "A bus, a push, and 'dried-up old maid'",
+        "An office with a beaverboard partition",
+        "A partner who will not say what he means"
+      ]
+    },
+    "right": {
+      "head": "The life she imagines",
+      "items": [
+        "A hot sunny garden with green lawns",
+        "Yellow dishes in a row, bright drapes and slip-covers",
+        "A bookcase that opens into a table for twelve",
+        "A new apartment with big windows and sun",
+        "A gallant dark man who needs sunlight and a warm garden"
+      ]
+    },
+    "note": "Nothing on the left changes in the story, so the right-hand list keeps growing."
+  },
+  "route": {
+    "title": "Her day in order",
+    "stops": [
+      {
+        "label": "The dream and the alarm",
+        "note": "Garden, sun, green grass."
+      },
+      {
+        "label": "Mrs Anderson, the drugstore",
+        "note": "Skis, 'that man of yours', Tommy's play."
+      },
+      {
+        "label": "The bus",
+        "note": "A push and 'dried-up old maid'."
+      },
+      {
+        "label": "The office",
+        "note": "Robbie, the mail, Daphne Hill."
+      },
+      {
+        "label": "Lunch",
+        "note": "A Martini, Jim Harris's photograph, 'Let her stay'."
+      },
+      {
+        "label": "The afternoon",
+        "note": "Uncle Robert, Robbie's excuse, Daphne sent away, the call to Jim."
+      },
+      {
+        "label": "Home",
+        "note": "Rye and crackers, the red dress, a garden."
+      }
+    ]
+  },
+  "web": {
+    "title": "Who Elizabeth deals with",
+    "height": 300,
+    "nodes": [
+      {
+        "id": "e",
+        "label": "Elizabeth",
+        "x": 320,
+        "y": 150,
+        "c": "#ecdcf0"
+      },
+      {
+        "id": "r",
+        "label": "Robbie Shax",
+        "x": 120,
+        "y": 60,
+        "c": "#dde6ee"
+      },
+      {
+        "id": "d",
+        "label": "Daphne Hill",
+        "x": 120,
+        "y": 240,
+        "c": "#f4ecc8"
+      },
+      {
+        "id": "j",
+        "label": "Jim Harris",
+        "x": 520,
+        "y": 60,
+        "c": "#e6e0d4"
+      },
+      {
+        "id": "u",
+        "label": "Uncle Robert",
+        "x": 520,
+        "y": 240,
+        "c": "#e6e0d4"
+      }
+    ],
+    "edges": [
+      {
+        "a": "e",
+        "b": "r",
+        "label": "partner; he never says what he means"
+      },
+      {
+        "a": "r",
+        "b": "d",
+        "label": "hired her without telling anyone"
+      },
+      {
+        "a": "e",
+        "b": "d",
+        "label": "sends her away"
+      },
+      {
+        "a": "e",
+        "b": "j",
+        "label": "phones him; 'make it tonight'"
+      },
+      {
+        "a": "e",
+        "b": "u",
+        "label": "tells a lie to avoid seeing him"
+      }
+    ],
+    "note": "Each link is a conversation in which she says less than she means."
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

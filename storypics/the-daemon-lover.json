@@ -1,0 +1,1039 @@
+{
+  "slug": "the-daemon-lover",
+  "title": "The Daemon Lover",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "hopeful",
+    "high": "despair",
+    "axis": "a wedding day, then the weeks after",
+    "note": "The numbers are the scenes below. Notice that the hope of the morning is still there at scene 10, just before the story turns."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "Morning",
+      "title": "The wedding day begins",
+      "caption": "She slept badly. Jamie left at one-thirty and she did not get up until seven. She has coffee, then nothing to do until it is time to dress. Jamie is to come for her at ten, and they are going to have a proper breakfast on the way.",
+      "quote": "She had not slept well",
+      "look": "Setting: a single small apartment and a single morning. Notice how much of the story happens in her head.",
+      "mood": 2,
+      "motifs": [
+        "coffee",
+        "time"
+      ],
+      "art": {
+        "sky": "#efe6d2",
+        "ground": "#caa87a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 36,
+            "y": 26,
+            "w": 34,
+            "h": 30
+          },
+          {
+            "t": "bed",
+            "x": 224,
+            "y": 112
+          },
+          {
+            "t": "table",
+            "x": 110,
+            "y": 104,
+            "w": 50
+          },
+          {
+            "t": "cup",
+            "x": 130,
+            "y": 104
+          },
+          {
+            "t": "person",
+            "x": 84,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "she",
+            "s": 1.1
+          },
+          {
+            "t": "clock",
+            "x": 160,
+            "y": 30
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 48,
+            "s": "7:00",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Morning",
+      "title": "A letter and two dresses",
+      "caption": "She begins a letter to her sister Anne, telling her she will be married by the time it arrives, but she hesitates and tears it up. Then she cannot decide what to wear. The blue silk dress is plain, almost severe. The print dress has a ruffled neck and looks too young for her, and it is early in the year for a print.",
+      "quote": "it was too young for her",
+      "look": "Characterisation: she judges herself through clothes. She wants to be 'soft, feminine' but fears looking foolish.",
+      "mood": 3,
+      "motifs": [
+        "dress"
+      ],
+      "art": {
+        "sky": "#efe6d2",
+        "ground": "#caa87a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 60,
+            "y": 28,
+            "w": 40,
+            "h": 64,
+            "c": "#4a6fa5"
+          },
+          {
+            "t": "text",
+            "x": 80,
+            "y": 104,
+            "s": "blue silk: plain",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 28,
+            "w": 40,
+            "h": 64,
+            "c": "#e8a0b0"
+          },
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 28,
+            "w": 40,
+            "h": 8,
+            "c": "#f4d4dc"
+          },
+          {
+            "t": "text",
+            "x": 150,
+            "y": 104,
+            "s": "print: ruffled",
+            "anchor": "middle"
+          },
+          {
+            "t": "note",
+            "x": 224,
+            "y": 52,
+            "s": "Dearest Anne",
+            "w": 46,
+            "h": 34
+          },
+          {
+            "t": "note",
+            "x": 262,
+            "y": 100,
+            "s": "torn up",
+            "w": 24,
+            "h": 16
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Morning",
+      "title": "Everything must be correct",
+      "caption": "She puts clean sheets on the studio bed, stuffs the old ones in the hamper and puts out fresh towels. She changes the towels again after each use. She puts aspirin in her pocketbook in case of a headache. She tells herself they will come back to this apartment tonight and everything must be right.",
+      "quote": "everything must be correct",
+      "look": "Detail: the cleaning is a way of not thinking. Count how often clean towels appear.",
+      "mood": 3,
+      "motifs": [
+        "clean",
+        "coffee"
+      ],
+      "art": {
+        "sky": "#efe6d2",
+        "ground": "#caa87a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "bed",
+            "x": 100,
+            "y": 114
+          },
+          {
+            "t": "text",
+            "x": 132,
+            "y": 134,
+            "s": "clean sheets",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 220,
+            "y": 80,
+            "w": 28,
+            "h": 26,
+            "c": "#b79b6a"
+          },
+          {
+            "t": "text",
+            "x": 234,
+            "y": 120,
+            "s": "hamper",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 262,
+            "y": 70,
+            "w": 22,
+            "h": 8,
+            "c": "#fff"
+          },
+          {
+            "t": "rect",
+            "x": 262,
+            "y": 80,
+            "w": 22,
+            "h": 8,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 273,
+            "y": 100,
+            "s": "fresh towels",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "About ten o'clock",
+      "title": "Ready, and not satisfied",
+      "caption": "She takes a bath and dresses, then looks in the mirror. She tells herself she is thirty-four, though the licence says thirty. At two minutes past ten she is not satisfied with her clothes, her face or her apartment. She tries to picture Jamie and cannot see his face clearly or hear his voice. She phones to check the time, then waits.",
+      "quote": "could not see his face clearly, or hear his voice",
+      "look": "Unreliable perspective: even she cannot picture Jamie. Start doubting what she tells us.",
+      "mood": 4,
+      "motifs": [
+        "time",
+        "dress"
+      ],
+      "art": {
+        "sky": "#ece3cf",
+        "ground": "#caa87a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 220,
+            "y": 24,
+            "w": 40,
+            "h": 34
+          },
+          {
+            "t": "chair",
+            "x": 84,
+            "y": 122
+          },
+          {
+            "t": "person",
+            "x": 118,
+            "y": 124,
+            "c": "#8c6f9a",
+            "label": "she waits",
+            "s": 1.1
+          },
+          {
+            "t": "clock",
+            "x": 50,
+            "y": 34
+          },
+          {
+            "t": "text",
+            "x": 50,
+            "y": 52,
+            "s": "10:02",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 188,
+            "y": 124,
+            "c": "#d9d4c8",
+            "label": "Jamie's face?",
+            "s": 1.1,
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Late morning to afternoon",
+      "title": "Food, a note and a nap",
+      "caption": "There is nothing to eat in the apartment except the food stocked for their life together: bacon, eggs, bread and butter. At half past eleven she feels dizzy and weak. She tacks a note on the unlocked door and goes down to the drugstore, but finds nothing she wants but more coffee. Back upstairs she falls asleep by the window and wakes at twenty minutes to one, frightened.",
+      "quote": "Now, suddenly, she was frightened.",
+      "look": "Imagery: food is for the future life, so she cannot eat it. The empty apartment is a symbol of the empty life.",
+      "mood": 5,
+      "motifs": [
+        "coffee",
+        "time",
+        "door"
+      ],
+      "art": {
+        "sky": "#ebe0c8",
+        "ground": "#caa87a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 60,
+            "y": 134,
+            "w": 28,
+            "h": 52
+          },
+          {
+            "t": "note",
+            "x": 64,
+            "y": 62,
+            "s": "back in five",
+            "w": 30,
+            "h": 20
+          },
+          {
+            "t": "clock",
+            "x": 200,
+            "y": 34
+          },
+          {
+            "t": "text",
+            "x": 200,
+            "y": 52,
+            "s": "12:40",
+            "anchor": "middle"
+          },
+          {
+            "t": "chair",
+            "x": 124,
+            "y": 122
+          },
+          {
+            "t": "person",
+            "x": 158,
+            "y": 124,
+            "c": "#8c6f9a",
+            "label": "she wakes",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 250,
+            "y": 80,
+            "s": "bacon, eggs, bread, butter",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 250,
+            "y": 92,
+            "s": "for tomorrow",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "About one o'clock",
+      "title": "Nobody has heard of him",
+      "caption": "She takes a taxi to Jamie's address. His name is not on the mailboxes or the bells, so she rings for the superintendent. A man in shirtsleeves and a woman called Margie say there is nobody named Harris in the building. The man tells her she has the wrong house, and then mutters, 'or the wrong guy'. Both of them laugh.",
+      "quote": "No men named Harris here.",
+      "look": "Contrast: her formal dignity against their casual dismissal.",
+      "mood": 6,
+      "motifs": [
+        "door",
+        "laugh"
+      ],
+      "art": {
+        "sky": "#dde1e4",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "building",
+            "x": 110,
+            "w": 150,
+            "h": 66,
+            "label": "Jamie's address"
+          },
+          {
+            "t": "door",
+            "x": 168,
+            "y": 100,
+            "w": 24,
+            "h": 34
+          },
+          {
+            "t": "rect",
+            "x": 200,
+            "y": 74,
+            "w": 16,
+            "h": 26,
+            "c": "#f4e3a8"
+          },
+          {
+            "t": "person",
+            "x": 206,
+            "y": 100,
+            "c": "#7a6a5a",
+            "label": "superintendent",
+            "s": 0.6
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 122,
+            "c": "#8c6f9a",
+            "label": "she",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 50,
+            "y": 70,
+            "s": "no Harris on the bells",
+            "anchor": "start"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Afternoon",
+      "title": "The apartment on the third floor",
+      "caption": "A woman remembers a man in a blue suit who borrowed the third-floor apartment for about a month while the Roysters were away. They are back this morning. Mrs Royster, in a housecoat, and her husband each say the man was the other's friend, and they argue about it. He left before they returned and left everything perfect. They have no idea where he is.",
+      "quote": "If that was his name.",
+      "look": "A man in a blue suit: remember him. Jamie is described the same way by everyone she asks.",
+      "mood": 6,
+      "motifs": [
+        "door"
+      ],
+      "art": {
+        "sky": "#e8dcc4",
+        "ground": "#b99b6b",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 40,
+            "y": 108,
+            "w": 56
+          },
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 96,
+            "w": 30,
+            "h": 18,
+            "c": "#8a7a6a"
+          },
+          {
+            "t": "rect",
+            "x": 166,
+            "y": 100,
+            "w": 26,
+            "h": 14,
+            "c": "#8a7a6a"
+          },
+          {
+            "t": "text",
+            "x": 148,
+            "y": 130,
+            "s": "suitcases, half unpacked",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 230,
+            "y": 124,
+            "c": "#a07f7f",
+            "label": "Mrs Royster",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 276,
+            "y": 124,
+            "c": "#7a8a9a",
+            "label": "Mr Royster",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Afternoon",
+      "title": "Everyone thinks it is funny",
+      "caption": "She asks in the delicatessen next door, but the man there says he does not keep track of men in blue suits. At the newsstand, the dealer pretends to remember a tall man in a blue suit going uptown, to amuse the man waiting behind her. She hurries on. At the florist she is told, with some hesitation, that a gentleman bought a dozen chrysanthemums that morning. The florist makes the words 'your young man' sound nasty.",
+      "quote": "Everyone thinks it's so funny",
+      "look": "Tone: the small cruelties of strangers. Ask whether any of these accounts can be believed.",
+      "mood": 7,
+      "motifs": [
+        "laugh",
+        "flowers"
+      ],
+      "art": {
+        "sky": "#dfe3e6",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "building",
+            "x": 18,
+            "w": 72,
+            "h": 56,
+            "label": "DELI"
+          },
+          {
+            "t": "rect",
+            "x": 112,
+            "y": 56,
+            "w": 56,
+            "h": 40,
+            "c": "#c9a86a"
+          },
+          {
+            "t": "text",
+            "x": 140,
+            "y": 80,
+            "s": "NEWSSTAND",
+            "anchor": "middle"
+          },
+          {
+            "t": "building",
+            "x": 198,
+            "w": 80,
+            "h": 56,
+            "label": "FLORIST"
+          },
+          {
+            "t": "flowerbed",
+            "x": 214,
+            "y": 98,
+            "n": 5
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 122,
+            "c": "#6f6f78",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 172,
+            "y": 124,
+            "c": "#6f6f78",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 52,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "she",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 144,
+            "s": "ha ha ha",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Afternoon",
+      "title": "Why not the police",
+      "caption": "She thinks of going to the policeman on the corner, then pictures herself standing in a police station in her print dress and too-bright make-up, saying her fiance did not come, while the officers smile at one another. She imagines saying that there is more to her than anyone can see: talent, humour, pride, affection. She does not go.",
+      "quote": "there's more than you think when you look at me",
+      "look": "Voice: this is the most direct we get to her real self. Compare it with how everyone else treats her.",
+      "mood": 7,
+      "motifs": [],
+      "art": {
+        "sky": "#dfe3e6",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "person",
+            "x": 220,
+            "y": 122,
+            "c": "#2e3a58",
+            "label": "policeman",
+            "s": 1.1
+          },
+          {
+            "t": "rect",
+            "x": 211,
+            "y": 92,
+            "w": 18,
+            "h": 5,
+            "c": "#2e3a58"
+          },
+          {
+            "t": "person",
+            "x": 100,
+            "y": 122,
+            "c": "#8c6f9a",
+            "label": "she",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 100,
+            "y": 66,
+            "s": "there is more than you think",
+            "w": 134
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "Afternoon",
+      "title": "The shoeshine man",
+      "caption": "Near her own street an old man at a shoeshine stand says he remembers a young man with flowers who got a shine and hurried on uptown to see his girl. For the first time she feels sure Jamie will be waiting, and she runs three blocks home. It is the strongest hope she has had all day.",
+      "quote": "You got a girl, I thought.",
+      "look": "Dramatic irony: this is the most comforting report, and the least checkable. Her hope depends on a stranger half asleep in a chair.",
+      "mood": 5,
+      "motifs": [
+        "flowers"
+      ],
+      "art": {
+        "sky": "#e4e2d6",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "chair",
+            "x": 126,
+            "y": 124
+          },
+          {
+            "t": "person",
+            "x": 178,
+            "y": 124,
+            "c": "#8a7f72",
+            "label": "shoeshine man",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 122,
+            "c": "#6a7a9a",
+            "label": "a man in blue, as told",
+            "s": 1,
+            "dashed": true
+          },
+          {
+            "t": "flowerbed",
+            "x": 236,
+            "y": 86,
+            "n": 3
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 122,
+            "c": "#8c6f9a",
+            "label": "she",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "Afternoon",
+      "title": "Home to an empty apartment",
+      "caption": "She calls out as she opens the door, but the apartment is silent and empty. The only cup is the one she left that morning. She looks in the closet and the bathroom. The drugstore clerk says nobody like that has been in, and the old man at the shoeshine stand, waking again, insists the young man went right into a house on the next block.",
+      "quote": "silent, barren, afternoon shadows lengthening from the window",
+      "look": "Setting as symbol: the same room that was 'ready' in scene 3 is now empty. The shadows show time passing.",
+      "mood": 8,
+      "motifs": [
+        "clean",
+        "door"
+      ],
+      "art": {
+        "sky": "#d8cfbc",
+        "ground": "#b08f62",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 220,
+            "y": 24,
+            "w": 40,
+            "h": 34
+          },
+          {
+            "t": "rect",
+            "x": 190,
+            "y": 100,
+            "w": 40,
+            "h": 8,
+            "c": "rgba(80,70,60,.3)"
+          },
+          {
+            "t": "table",
+            "x": 100,
+            "y": 108,
+            "w": 50
+          },
+          {
+            "t": "cup",
+            "x": 118,
+            "y": 108
+          },
+          {
+            "t": "chair",
+            "x": 168,
+            "y": 124
+          },
+          {
+            "t": "person",
+            "x": 52,
+            "y": 124,
+            "c": "#8c6f9a",
+            "label": "she looks for him",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "time": "Late afternoon",
+      "title": "The boy and the top floor",
+      "caption": "On the next block a woman rocks a baby carriage. A boy of about twelve says he saw the man go in next door and that the man gave him a quarter. She gives the boy a dollar, and he runs off shouting. The street door is unlocked and the stairs lead to the top floor. Outside the front door is crumpled florist's paper and a knotted ribbon, like the final clue in a paper-chase.",
+      "quote": "like the final clue in the paper-chase",
+      "look": "Unreliable witnesses: an old man half asleep, a boy who laughs at her. Compare these with the people in scenes 6 to 8.",
+      "mood": 8,
+      "motifs": [
+        "laugh",
+        "flowers",
+        "door"
+      ],
+      "art": {
+        "sky": "#d6d9db",
+        "ground": "#9d9a90",
+        "items": [
+          {
+            "t": "building",
+            "x": 160,
+            "w": 110,
+            "h": 74,
+            "label": "the next block"
+          },
+          {
+            "t": "door",
+            "x": 200,
+            "y": 100,
+            "w": 24,
+            "h": 34
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 122,
+            "c": "#8c6f9a",
+            "label": "she",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 100,
+            "y": 124,
+            "c": "#b0976b",
+            "label": "the boy",
+            "s": 0.7
+          },
+          {
+            "t": "person",
+            "x": 138,
+            "y": 120,
+            "c": "#7d8f6b",
+            "s": 0.9
+          },
+          {
+            "t": "text",
+            "x": 152,
+            "y": 142,
+            "s": "woman, carriage",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "time": "At the top",
+      "title": "The attic and the rat",
+      "caption": "She knocks on the front door and thinks she hears voices and, far off, laughter. They go still. She knocks again and no one answers. She tries the other door, which swings open on an empty attic: bare walls, bags of plaster, old newspapers, a broken trunk. A rat sits near her with an evil face and bright eyes. She stumbles out, and the skirt of the print dress catches and tears.",
+      "quote": "its evil face alert, bright eyes watching her",
+      "look": "Imagery: the 'new life' she imagined ends in a dirty attic and a rat. Notice the torn dress, the same dress she nearly refused to wear.",
+      "mood": 9,
+      "motifs": [
+        "door",
+        "dress"
+      ],
+      "art": {
+        "sky": "#9a958b",
+        "ground": "#6f6a60",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 40,
+            "y": 82,
+            "w": 26,
+            "h": 20,
+            "c": "#c8c0b0"
+          },
+          {
+            "t": "rect",
+            "x": 72,
+            "y": 90,
+            "w": 24,
+            "h": 12,
+            "c": "#c8c0b0"
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 118,
+            "s": "plaster bags",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 208,
+            "y": 84,
+            "w": 40,
+            "h": 20,
+            "c": "#6b4a2a"
+          },
+          {
+            "t": "text",
+            "x": 228,
+            "y": 118,
+            "s": "broken trunk",
+            "anchor": "middle"
+          },
+          {
+            "t": "rat",
+            "x": 160,
+            "y": 126,
+            "s": 1.4
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 126,
+            "c": "#8c6f9a",
+            "s": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "time": "The weeks after",
+      "title": "The door that never opens",
+      "caption": "She is sure someone is inside the other apartment, because she hears low voices and sometimes laughter. She comes back many times, every day for the first week, in the mornings on her way to work and in the evenings on her way to dinner alone. However often or firmly she knocks, no one ever comes to the door.",
+      "quote": "no one ever came to the door",
+      "look": "The ending: a repeated action and no resolution. Think about how this connects to the title's ballad.",
+      "mood": 10,
+      "motifs": [
+        "door",
+        "laugh"
+      ],
+      "art": {
+        "sky": "#7c8288",
+        "ground": "#5f6468",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 110,
+            "y": 128,
+            "w": 28,
+            "h": 54
+          },
+          {
+            "t": "door",
+            "x": 190,
+            "y": 128,
+            "w": 28,
+            "h": 54
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#c0b0cc",
+            "label": "she knocks",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 60,
+            "s": "mornings and evenings, every day",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 72,
+            "s": "no one ever came to the door",
+            "anchor": "middle"
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "coffee": "Coffee, and no real food",
+    "clean": "Cleanliness and readiness",
+    "time": "The clock",
+    "dress": "The dresses",
+    "laugh": "Laughter at her",
+    "flowers": "Flowers",
+    "door": "Doors"
+  },
+  "characters": [
+    {
+      "name": "The protagonist",
+      "group": "The woman",
+      "facts": "Her name is never given. She is thirty-four (thirty on the licence). Waits for Jamie on her wedding day, then searches for him.",
+      "notice": "We only see Jamie through her."
+    },
+    {
+      "name": "Jamie Harris",
+      "group": "The man",
+      "facts": "Tall, fair, often in a blue suit, and a writer, as she describes him. He never appears in the story.",
+      "notice": "Every witness describes the man in a blue suit."
+    },
+    {
+      "name": "The superintendent and Margie",
+      "group": "People she asks",
+      "facts": "Say there is no Harris in the building. Laugh at her.",
+      "notice": "The first of many dismissals."
+    },
+    {
+      "name": "Mr and Mrs Royster",
+      "group": "People she asks",
+      "facts": "Lent their apartment to a man in a blue suit. They quarrel about whose friend he was.",
+      "notice": "Neither knows anything about him."
+    },
+    {
+      "name": "The delicatessen man, the newsdealer, the florist",
+      "group": "People she asks",
+      "facts": "A brusque man, a man who plays along for a joke, and a flatterer who 'remembers' chrysanthemums.",
+      "notice": "Each one answers to suit himself."
+    },
+    {
+      "name": "The old shoeshine man",
+      "group": "People she asks",
+      "facts": "Says he saw a young man with flowers and a shine heading to see his girl. Dozes off between her visits.",
+      "notice": "The only kind answer, and the least reliable."
+    },
+    {
+      "name": "The boy and the woman with the baby carriage",
+      "group": "People she asks",
+      "facts": "The boy, about twelve, says he followed the man and was paid a quarter. The woman only wants him quiet.",
+      "notice": "The boy mocks her."
+    }
+  ],
+  "route": {
+    "title": "Her search, step by step",
+    "stops": [
+      {
+        "label": "Her apartment",
+        "note": "Waits from seven; leaves after one."
+      },
+      {
+        "label": "Jamie's address",
+        "note": "The superintendent knows no Harris."
+      },
+      {
+        "label": "Apartment 3B",
+        "note": "The Roysters lent a flat to a man in a blue suit."
+      },
+      {
+        "label": "Delicatessen",
+        "note": "Brushed off."
+      },
+      {
+        "label": "Newsstand",
+        "note": "Teased by the dealer."
+      },
+      {
+        "label": "Florist",
+        "note": "Chrysanthemums, maybe."
+      },
+      {
+        "label": "Shoeshine stand",
+        "note": "A man with flowers, hurrying."
+      },
+      {
+        "label": "Home, empty",
+        "note": "Nothing. The clerk has not seen him."
+      },
+      {
+        "label": "The next block, top floor",
+        "note": "Voices and laughter. No answer."
+      }
+    ]
+  },
+  "compare": {
+    "title": "The two dresses",
+    "left": {
+      "head": "Blue silk dress",
+      "items": [
+        "Plain, almost severe",
+        "She has worn it several times with Jamie",
+        "Comfortable and familiar, but unexciting",
+        "Nothing about it makes it special for a wedding"
+      ]
+    },
+    "right": {
+      "head": "Print dress",
+      "items": [
+        "Overly pretty, with a ruffled neck",
+        "New to Jamie, but very early in the year for a print",
+        "Looks as if it is made for a girl",
+        "Seam rips; later the skirt tears on the attic door"
+      ]
+    },
+    "note": "She chooses neither with confidence. The print dress is the one she is wearing when the story ends."
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

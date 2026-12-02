@@ -1,0 +1,684 @@
+{
+  "slug": "after-you-my-dear-alphonse",
+  "title": "After You, My Dear Alphonse",
+  "author": "Shirley Jackson",
+  "year": 1943,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "About racial prejudice, shown through a mother's assumptions about her son's friend. The original text uses terms from its time, which are not repeated here.",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "cheerful",
+    "high": "strained",
+    "axis": "one lunchtime",
+    "note": "The numbers are the scenes below. The tension rises each time one of Mrs Wilson's assumptions is corrected."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "Lunchtime",
+      "title": "Gingerbread and a game",
+      "caption": "Mrs Wilson is taking gingerbread out of the oven when she hears Johnny outside, late for lunch, talking to someone. The two keep saying 'After you, my dear Alphonse' to each other, back and forth. She calls Johnny to come in and eat. He says he has brought a friend, Boyd, home for lunch. She does not think she has met Boyd, but tells Johnny to bring him in.",
+      "quote": "After you, my dear Alphonse",
+      "look": "Title phrase: for the boys it is a game of mutual politeness. Notice how often it returns.",
+      "mood": 1,
+      "motifs": [
+        "alphonse",
+        "food"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 30,
+            "y": 60,
+            "w": 50,
+            "h": 44,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "rect",
+            "x": 38,
+            "y": 76,
+            "w": 34,
+            "h": 8,
+            "c": "#a8652a"
+          },
+          {
+            "t": "text",
+            "x": 55,
+            "y": 120,
+            "s": "gingerbread",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 116,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.1
+          },
+          {
+            "t": "door",
+            "x": 238,
+            "y": 128,
+            "w": 30,
+            "h": 58
+          },
+          {
+            "t": "person",
+            "x": 212,
+            "y": 130,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.85
+          },
+          {
+            "t": "speech",
+            "x": 200,
+            "y": 60,
+            "s": "After you, my dear Alphonse",
+            "w": 144
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Lunchtime",
+      "title": "Boyd comes in",
+      "caption": "Boyd, a Black boy smaller than Johnny but about the same age, comes in with his arms full of split kindling wood. He asks where to put it. Johnny explains the wood is for their war game: the pieces are stood in the ground like soldiers and run over with tanks. Boyd greets Mrs Wilson politely.",
+      "quote": "Where'll I put this stuff, Johnny?",
+      "look": "First impression: Mrs Wilson sees a boy carrying wood. Watch what she assumes from that.",
+      "mood": 2,
+      "motifs": [
+        "wood"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 250,
+            "y": 128,
+            "w": 30,
+            "h": 58
+          },
+          {
+            "t": "person",
+            "x": 226,
+            "y": 130,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 0.85
+          },
+          {
+            "t": "rect",
+            "x": 232,
+            "y": 98,
+            "w": 24,
+            "h": 6,
+            "c": "#a8825a"
+          },
+          {
+            "t": "rect",
+            "x": 234,
+            "y": 92,
+            "w": 22,
+            "h": 6,
+            "c": "#b8925a"
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 226,
+            "y": 56,
+            "s": "Where'll I put this stuff?",
+            "w": 134
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Lunchtime",
+      "title": "It's his wood",
+      "caption": "Mrs Wilson tells Boyd he should not let Johnny make him carry all that wood. Johnny says, with surprise, that it is Boyd's wood: they got it at his place. She sends Johnny to eat his lunch.",
+      "quote": "It's his wood. We got it at his place.",
+      "look": "First correction: her assumption is wrong, and the boys do not see why it matters.",
+      "mood": 3,
+      "motifs": [
+        "wood"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 238,
+            "y": 128,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 0.85
+          },
+          {
+            "t": "speech",
+            "x": 170,
+            "y": 60,
+            "s": "It's his wood, Mother",
+            "w": 106
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "Lunchtime",
+      "title": "Eggs and tomatoes",
+      "caption": "Johnny offers Boyd the dish of scrambled eggs with 'After you, my dear Alphonse', and the boys giggle. Mrs Wilson tells Boyd to eat plenty and puts stewed tomatoes next to his plate. She says he wants to grow up to be a big strong man so he can work hard. She adds that she will bet his father eats stewed tomatoes. Boyd says his father eats anything he wants to.",
+      "quote": "Boyd wants to grow up and be a big strong man so he can work hard",
+      "look": "Assumption: she decides what Boyd wants and what his family is like. Notice that Boyd answers every question politely.",
+      "mood": 3,
+      "motifs": [
+        "food",
+        "alphonse"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 106,
+            "w": 140
+          },
+          {
+            "t": "rect",
+            "x": 108,
+            "y": 96,
+            "w": 26,
+            "h": 10,
+            "c": "#f4d44a"
+          },
+          {
+            "t": "rect",
+            "x": 180,
+            "y": 96,
+            "w": 26,
+            "h": 10,
+            "c": "#c0392b"
+          },
+          {
+            "t": "text",
+            "x": 120,
+            "y": 90,
+            "s": "eggs",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 193,
+            "y": 90,
+            "s": "stewed tomatoes",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 130,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 130,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Lunchtime",
+      "title": "Boyd's father",
+      "caption": "Mrs Wilson hesitates and asks whether Boyd's father works. Johnny says he works in a factory. She says that proves it: he must be strong to do all that lifting and carrying. Johnny says he does not have to, because he is a foreman. Mrs Wilson feels defeated.",
+      "quote": "He's a foreman.",
+      "look": "Second correction: each assumption she makes is corrected in a sentence. Notice how short the answers are.",
+      "mood": 4,
+      "motifs": [
+        "assumption"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson: defeated",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 210,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.85
+          },
+          {
+            "t": "rect",
+            "x": 250,
+            "y": 66,
+            "w": 52,
+            "h": 36,
+            "c": "#c9c3b5"
+          },
+          {
+            "t": "text",
+            "x": 276,
+            "y": 88,
+            "s": "factory",
+            "anchor": "middle"
+          },
+          {
+            "t": "speech",
+            "x": 210,
+            "y": 60,
+            "s": "He's a foreman",
+            "w": 86
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "Lunchtime",
+      "title": "Boyd's mother and sister",
+      "caption": "She asks what Boyd's mother does. Boyd, surprised, says she takes care of the kids. Mrs Wilson asks if she does not work, and Johnny says why should she, Mrs Wilson does not work either. Boyd's sister is going to be a teacher, which Mrs Wilson calls a very fine attitude. She holds back an impulse to pat Boyd on the head. Boyd says there is only him and his sister Jean.",
+      "quote": "Why should she?",
+      "look": "Johnny's logic: he compares his mother with Boyd's, and does not see why she is surprised. Notice the impulse to pat him on the head.",
+      "mood": 5,
+      "motifs": [
+        "assumption"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 140,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 128,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 232,
+            "y": 106,
+            "c": "#d9d4c8",
+            "label": "his mother",
+            "s": 0.6,
+            "dashed": true
+          },
+          {
+            "t": "person",
+            "x": 290,
+            "y": 106,
+            "c": "#d9d4c8",
+            "label": "sister Jean",
+            "s": 0.6,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 140,
+            "y": 60,
+            "s": "Why should she?",
+            "w": 90
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Lunchtime",
+      "title": "Tanks and gingerbread",
+      "caption": "Johnny's napkin ring becomes a tank and ploughs across the table, and Boyd announces a foxhole. Mrs Wilson catches Boyd's glass of milk. With the speed of long experience, she takes the gingerbread off the shelf and sets it between the tank and the foxhole. She tells Boyd to eat as much as he wants. The boys carry on, easy with each other.",
+      "quote": "took the gingerbread off the shelf and placed it carefully between the tank and the foxhole",
+      "look": "A lighter moment: she acts as a peacemaker between the boys, and the boys go on playing. Contrast this with the next scene.",
+      "mood": 3,
+      "motifs": [
+        "food"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 80,
+            "y": 106,
+            "w": 160
+          },
+          {
+            "t": "rect",
+            "x": 100,
+            "y": 98,
+            "w": 14,
+            "h": 8,
+            "c": "#6a7a5a"
+          },
+          {
+            "t": "text",
+            "x": 107,
+            "y": 92,
+            "s": "tank",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 140,
+            "y": 98,
+            "w": 40,
+            "h": 8,
+            "c": "#a8652a"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 90,
+            "s": "gingerbread",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 214,
+            "y": 92,
+            "s": "foxhole",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 50,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 128,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Lunchtime",
+      "title": "The old clothes",
+      "caption": "Mrs Wilson takes a deep breath and offers Boyd some suits Johnny has outgrown, a winter coat and a few dresses his mother or sister could use. Boyd looks puzzled and says politely that he has plenty of clothes, and thanks her. Mrs Wilson lifts the plate of gingerbread from the table just as Boyd is about to take another piece. She says she is not angry, only disappointed in him.",
+      "quote": "But I have plenty of clothes, thank you",
+      "look": "The turn: when her generosity is politely declined, she takes it back. Notice the gingerbread leaving the table.",
+      "mood": 8,
+      "motifs": [
+        "assumption",
+        "food"
+      ],
+      "art": {
+        "sky": "#efe6d2",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 60,
+            "y": 84,
+            "w": 54,
+            "h": 22,
+            "c": "#8a7a6a"
+          },
+          {
+            "t": "text",
+            "x": 87,
+            "y": 120,
+            "s": "old suits, a coat, dresses",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 158,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson",
+            "s": 1.1
+          },
+          {
+            "t": "rect",
+            "x": 160,
+            "y": 52,
+            "w": 40,
+            "h": 8,
+            "c": "#a8652a"
+          },
+          {
+            "t": "text",
+            "x": 180,
+            "y": 46,
+            "s": "lifted away",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 128,
+            "c": "#5a6a8a",
+            "label": "Boyd: no, thank you",
+            "s": 0.85
+          },
+          {
+            "t": "speech",
+            "x": 250,
+            "y": 66,
+            "s": "I have plenty of clothes",
+            "w": 116
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Lunchtime",
+      "title": "At the door",
+      "caption": "Mrs Wilson starts clearing the table and Johnny takes Boyd by the hand and pulls him to the door. Boyd stands for a moment, staring at her back. At the door Johnny says 'After you, my dear Alphonse'. Boyd asks quietly if his mother is still mad. Johnny says he does not know and that she is screwy sometimes. Boyd says his is, too.",
+      "quote": "She's screwy sometimes.",
+      "look": "The ending: the boys have an easy way with each other that she lacks. Notice they say the game phrase again.",
+      "mood": 6,
+      "motifs": [
+        "alphonse"
+      ],
+      "art": {
+        "sky": "#f3ecd8",
+        "ground": "#d3b88a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 230,
+            "y": 128,
+            "w": 34,
+            "h": 62
+          },
+          {
+            "t": "person",
+            "x": 204,
+            "y": 130,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 130,
+            "c": "#5a6a8a",
+            "label": "Boyd",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#c8a050",
+            "label": "Mrs Wilson, clearing up",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 190,
+            "y": 60,
+            "s": "After you, my dear Alphonse",
+            "w": 144
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "alphonse": "'After you, my dear Alphonse'",
+    "food": "Food and the gingerbread",
+    "wood": "The wood",
+    "assumption": "Mrs Wilson's assumptions"
+  },
+  "characters": [
+    {
+      "name": "Mrs Wilson",
+      "group": "The Wilsons",
+      "facts": "Baking gingerbread when the boys arrive. Polite, generous and sure of what she knows.",
+      "notice": "Takes back her kindness when it is turned down."
+    },
+    {
+      "name": "Johnny",
+      "group": "The Wilsons",
+      "facts": "Late for lunch, brings his friend Boyd home. Plays tanks with him and speaks plainly.",
+      "notice": "Does not see why his mother is surprised."
+    },
+    {
+      "name": "Boyd",
+      "group": "The visitor",
+      "facts": "A Black boy, smaller than Johnny but about the same age. Carries kindling, answers every question politely, and declines the old clothes.",
+      "notice": "Never says anything unkind, and is still the one blamed."
+    },
+    {
+      "name": "Boyd's family",
+      "group": "Mentioned only",
+      "facts": "His father is a foreman at a factory. His mother takes care of the children. His sister Jean is going to be a teacher.",
+      "notice": "They are described only through Boyd's answers."
+    }
+  ],
+  "compare": {
+    "title": "What Mrs Wilson assumes, and what she is told",
+    "left": {
+      "head": "What she assumes",
+      "items": [
+        "Johnny is making Boyd carry the wood",
+        "Boyd's father must be strong because he does heavy work",
+        "Boyd's mother probably works",
+        "The family needs old clothes",
+        "Boyd will be grateful for them"
+      ]
+    },
+    "right": {
+      "head": "What she is told",
+      "items": [
+        "It is Boyd's wood: they got it at his place",
+        "His father is a foreman, so he does not have to lift",
+        "His mother takes care of the kids",
+        "Boyd has plenty of clothes, thank you",
+        "She takes the gingerbread back and says she is disappointed"
+      ]
+    },
+    "note": "She is never rude. The unkindness is in the assumptions."
+  },
+  "byline": "Shirley Jackson (first published 1943)"
+}

@@ -1,0 +1,644 @@
+{
+  "slug": "of-course",
+  "title": "Of Course",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "friendly",
+    "high": "uneasy",
+    "axis": "one moving-day morning",
+    "note": "The numbers are the scenes below. The unease builds with each of Mr Harris's rules, and the last scene releases it."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "A busy morning",
+      "title": "Nice people, obviously",
+      "caption": "Mrs Tylor is far too polite to go out on the porch and stare, but sees no reason to avoid the windows. As she vacuums, does the dishes and makes the beds, she lifts the curtain a little to look at the moving van next door. The furniture looks fine. Then a taxi stops and a small boy of about four dances on the pavement. The woman who gets out wears a nicely cut tan suit, a little worn. Mrs Tylor decides they are nice people, obviously.",
+      "quote": "Nice people, obviously.",
+      "look": "Characterisation: she judges the neighbours by their furniture and a suit. Notice how quickly she decides.",
+      "mood": 1,
+      "motifs": [
+        "judging"
+      ],
+      "art": {
+        "sky": "#e6f0f4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "window",
+            "x": 20,
+            "y": 22,
+            "w": 46,
+            "h": 42
+          },
+          {
+            "t": "person",
+            "x": 44,
+            "y": 62,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor, peeking",
+            "s": 0.6
+          },
+          {
+            "t": "bus",
+            "x": 110,
+            "y": 96,
+            "w": 100,
+            "c": "#b8a070"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 56,
+            "s": "the moving van",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 234,
+            "y": 124,
+            "c": "#c8a878",
+            "label": "Mrs Harris, tan suit",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 298,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "James",
+            "s": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Morning",
+      "title": "Across the fence",
+      "caption": "Carol, Mrs Tylor's youngest, leans on the fence and says hi to the little boy next door, who steps back and says hi. Mrs Tylor, on a sudden impulse, dries her hands and goes out to the front. The new neighbour says the children were making friends. They introduce themselves: the Tylors, and the Harrises, with James Junior. The children are shy and both mothers laugh and say 'Children!'",
+      "quote": "The children were making friends",
+      "look": "Tone: the friendly small-talk the story depends on. Listen for how often both women say what the other expects.",
+      "mood": 2,
+      "motifs": [
+        "judging"
+      ],
+      "art": {
+        "sky": "#e6f0f4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "fence",
+            "x": 140,
+            "y": 118,
+            "n": 6
+          },
+          {
+            "t": "person",
+            "x": 110,
+            "y": 126,
+            "c": "#b09ab0",
+            "label": "Carol",
+            "s": 0.65
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "James",
+            "s": 0.65
+          },
+          {
+            "t": "person",
+            "x": 56,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 266,
+            "y": 126,
+            "c": "#c8a878",
+            "label": "Mrs Harris",
+            "s": 1.05
+          },
+          {
+            "t": "speech",
+            "x": 160,
+            "y": 60,
+            "s": "Children!",
+            "w": 70
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Morning",
+      "title": "James does not go to movies",
+      "caption": "Mrs Tylor offers to let James spend the afternoon at her house, and mentions that Carol's two older sisters might take Carol to the movies. Mrs Harris says flatly that James does not go to movies, or any of them: Mr Harris feels that movies harm the mind. Mrs Tylor agrees, 'Naturally', and asks, cautiously, whether he would object to a sandbox. Carol says she wants to go to the movies.",
+      "quote": "We do not go to movies, any of us.",
+      "look": "Turning point: Mr Harris is introduced by a rule. Notice that Mrs Tylor agrees before she understands it.",
+      "mood": 3,
+      "motifs": [
+        "rules",
+        "movies"
+      ],
+      "art": {
+        "sky": "#e6f0f4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 166,
+            "y": 126,
+            "c": "#c8a878",
+            "label": "Mrs Harris",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 236,
+            "y": 128,
+            "c": "#b09ab0",
+            "label": "Carol",
+            "s": 0.65
+          },
+          {
+            "t": "speech",
+            "x": 166,
+            "y": 58,
+            "s": "We do not go to movies",
+            "w": 120
+          },
+          {
+            "t": "speech",
+            "x": 252,
+            "y": 100,
+            "s": "I want to go",
+            "w": 70
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "Morning",
+      "title": "The sandbox",
+      "caption": "Mrs Tylor invites the Harrises to rest at her house, where they can keep an eye on the movers from the garden. She pushes Carol to show James the sandbox. Carol takes him by the hand sullenly, then goes to kick the fence pickets. Mrs Tylor sets Mrs Harris in a garden chair and finds James a shovel. Mrs Harris says moving is the most terrible thing she has to do.",
+      "quote": "Show James the sandbox, dear",
+      "look": "Detail: Carol's sulky kicking shows what the new rule means for her. The adults carry on regardless.",
+      "mood": 4,
+      "motifs": [
+        "movies"
+      ],
+      "art": {
+        "sky": "#e6f0f4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "rect",
+            "x": 40,
+            "y": 112,
+            "w": 56,
+            "h": 22,
+            "c": "#d8c08a"
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 146,
+            "s": "sandbox",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 68,
+            "y": 122,
+            "c": "#6f8a99",
+            "label": "",
+            "s": 0.6
+          },
+          {
+            "t": "fence",
+            "x": 20,
+            "y": 108,
+            "n": 5
+          },
+          {
+            "t": "person",
+            "x": 140,
+            "y": 128,
+            "c": "#b09ab0",
+            "label": "Carol, kicking the fence",
+            "s": 0.65
+          },
+          {
+            "t": "chair",
+            "x": 220,
+            "y": 126
+          },
+          {
+            "t": "person",
+            "x": 246,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor",
+            "s": 0.95
+          },
+          {
+            "t": "person",
+            "x": 290,
+            "y": 126,
+            "c": "#c8a878",
+            "label": "Mrs Harris",
+            "s": 0.95
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "In the garden",
+      "title": "No radio",
+      "caption": "Mrs Harris says how disagreeable their old neighbours were: small things, like a loud radio all day. Mrs Tylor, catching her breath, says she must tell them if hers is ever too loud. Mrs Harris says Mr Harris cannot bear the radio, so they do not own one. 'Of course,' says Mrs Tylor. 'No radio.' Mrs Harris asks if she thinks her husband is crazy.",
+      "quote": "Mr. Harris cannot bear the radio",
+      "look": "Dialogue: Mrs Tylor's 'Of course' now means 'I am not sure what to say'. Count how many times the phrase appears.",
+      "mood": 5,
+      "motifs": [
+        "rules"
+      ],
+      "art": {
+        "sky": "#e6ecee",
+        "ground": "#a9c48e",
+        "items": [
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 64,
+            "w": 60,
+            "h": 36,
+            "c": "#8a6a4a"
+          },
+          {
+            "t": "rect",
+            "x": 140,
+            "y": 72,
+            "w": 20,
+            "h": 20,
+            "c": "#d9d0b8"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 56,
+            "s": "a radio: not in this house",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor: 'Of course'",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 126,
+            "c": "#c8a878",
+            "label": "Mrs Harris",
+            "s": 1.05
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "In the garden",
+      "title": "Newspapers, and a scholar",
+      "caption": "Mrs Harris adds that newspapers are out, too: they once took The New Republic, before James was born, but Mr Harris thinks newspapers are a mass degradation of taste. Mrs Tylor, feeling nervous and out of control, asks what he does. 'He's a scholar,' says Mrs Harris proudly: he writes monographs, and for relaxation he reads plays, pre-Elizabethan, of course. The neighbours once left their New York Times on the Harrises' doorstep three times.",
+      "quote": "He's a scholar",
+      "look": "Escalation: each new rule is announced as if it were reasonable. Notice the nervous feeling Mrs Tylor names, like a car sliding on ice.",
+      "mood": 7,
+      "motifs": [
+        "rules"
+      ],
+      "art": {
+        "sky": "#e6ecee",
+        "ground": "#a9c48e",
+        "items": [
+          {
+            "t": "rect",
+            "x": 30,
+            "y": 80,
+            "w": 60,
+            "h": 24,
+            "c": "#e8e4d8"
+          },
+          {
+            "t": "rect",
+            "x": 34,
+            "y": 70,
+            "w": 60,
+            "h": 12,
+            "c": "#d8d4c4"
+          },
+          {
+            "t": "text",
+            "x": 62,
+            "y": 120,
+            "s": "newspapers: not here",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 78,
+            "w": 56,
+            "h": 26,
+            "c": "#6b4a2a"
+          },
+          {
+            "t": "text",
+            "x": 158,
+            "y": 120,
+            "s": "monographs, old plays",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 126,
+            "c": "#c8a878",
+            "label": "Mrs Harris, proud",
+            "s": 1.05
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 44,
+            "s": "Mr Harris: a scholar",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Late morning",
+      "title": "Where is Mr Harris?",
+      "caption": "Feeling that she has been rude, Mrs Tylor asks where Mr Harris is now. At his mother's, says Mrs Harris: he always stays there when they move, because the radio is not turned on while he is there. Mrs Tylor says 'Of course' again, feeling as if she has said nothing else all morning.",
+      "quote": "He always stays there when we move.",
+      "look": "The absent man: Mr Harris never appears, and yet everything is arranged around him. Think about what that does to the two women.",
+      "mood": 7,
+      "motifs": [
+        "rules"
+      ],
+      "art": {
+        "sky": "#e6ecee",
+        "ground": "#a9c48e",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 214,
+            "w": 80,
+            "h": 46,
+            "label": "his mother's house"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 106,
+            "c": "#d9d4c8",
+            "label": "Mr Harris: not here",
+            "s": 0.9,
+            "dashed": true
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 142,
+            "y": 126,
+            "c": "#c8a878",
+            "label": "Mrs Harris",
+            "s": 1.05
+          },
+          {
+            "t": "speech",
+            "x": 108,
+            "y": 60,
+            "s": "At his mother's",
+            "w": 84
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "The end",
+      "title": "I'll go with you, dear",
+      "caption": "Mrs Harris says how much it means to have really thoughtful neighbours, and Mrs Tylor says 'Of course' once more. Then she suggests a game of bridge, sees Mrs Harris's face, and takes it back. They wave from the doorway as Mrs Harris and James go into their house. Carol asks if she can go to the movies, please. Mrs Tylor says she will go with her.",
+      "quote": "I'll go with you, dear",
+      "look": "The ending: the only open resistance is quiet and indirect. Compare the last two lines with the first scene.",
+      "mood": 4,
+      "motifs": [
+        "movies"
+      ],
+      "art": {
+        "sky": "#e6f0f4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 214,
+            "w": 80,
+            "h": 46,
+            "label": "the Harrises"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 106,
+            "c": "#c8a878",
+            "label": "",
+            "s": 0.7
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Mrs Tylor",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 164,
+            "y": 130,
+            "c": "#b09ab0",
+            "label": "Carol",
+            "s": 0.7
+          },
+          {
+            "t": "speech",
+            "x": 150,
+            "y": 62,
+            "s": "I'll go with you, dear",
+            "w": 112
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "judging": "Judging by appearances",
+    "rules": "Mr Harris's rules",
+    "movies": "The movies"
+  },
+  "characters": [
+    {
+      "name": "Mrs Tylor",
+      "group": "The Tylors",
+      "facts": "Busy and polite. Watches the new neighbours from the windows and decides they are nice people. Keeps saying 'Of course'.",
+      "notice": "Her answers are agreement on the surface."
+    },
+    {
+      "name": "Carol",
+      "group": "The Tylors",
+      "facts": "Mrs Tylor's youngest. Says 'hi' over the fence, then wants to go to the movies.",
+      "notice": "The only one who says what she wants."
+    },
+    {
+      "name": "Mrs Harris",
+      "group": "The Harrises",
+      "facts": "New next door. Friendly and nervous. Explains her husband's rules as if they were obvious.",
+      "notice": "Speaks for someone who is not there."
+    },
+    {
+      "name": "James Junior",
+      "group": "The Harrises",
+      "facts": "About four. Does not go to movies. Digs in the Tylors' sandbox.",
+      "notice": "Never speaks in the story."
+    },
+    {
+      "name": "Mr Harris",
+      "group": "The Harrises",
+      "facts": "Never appears. A scholar who writes monographs, reads plays, and stays at his mother's when they move.",
+      "notice": "Rules the household without being present."
+    }
+  ],
+  "compare": {
+    "title": "Mr Harris's rules, and Mrs Tylor's answers",
+    "left": {
+      "head": "What Mrs Harris says",
+      "items": [
+        "We do not go to movies, any of us",
+        "Mr Harris cannot bear the radio, so we do not own one",
+        "Newspapers are a mass degradation of taste",
+        "He is a scholar who writes monographs",
+        "He stays at his mother's whenever they move"
+      ]
+    },
+    "right": {
+      "head": "What Mrs Tylor says",
+      "items": [
+        "'Naturally', and asks about a sandbox",
+        "'Of course. No radio.'",
+        "'I never read anything but the--'",
+        "Asks timidly what his business is",
+        "'Of course', then offers bridge and takes it back"
+      ]
+    },
+    "note": "She is polite every time. The unease is in what she does not say."
+  },
+  "web": {
+    "title": "Who answers to whom",
+    "height": 260,
+    "nodes": [
+      {
+        "id": "mh",
+        "label": "Mr Harris (absent)",
+        "x": 320,
+        "y": 40,
+        "c": "#e6dfd2"
+      },
+      {
+        "id": "hr",
+        "label": "Mrs Harris",
+        "x": 140,
+        "y": 130,
+        "c": "#f0e4d0"
+      },
+      {
+        "id": "j",
+        "label": "James",
+        "x": 140,
+        "y": 220,
+        "c": "#dbe7ee"
+      },
+      {
+        "id": "t",
+        "label": "Mrs Tylor",
+        "x": 500,
+        "y": 130,
+        "c": "#ead8e8"
+      },
+      {
+        "id": "c",
+        "label": "Carol",
+        "x": 500,
+        "y": 220,
+        "c": "#e8dce8"
+      }
+    ],
+    "edges": [
+      {
+        "a": "mh",
+        "b": "hr",
+        "label": "his rules, spoken by her"
+      },
+      {
+        "a": "hr",
+        "b": "j",
+        "label": "James does not go to movies"
+      },
+      {
+        "a": "hr",
+        "b": "t",
+        "label": "she says 'Of course'"
+      },
+      {
+        "a": "t",
+        "b": "c",
+        "label": "'I'll go with you, dear'"
+      }
+    ],
+    "note": "Mr Harris never speaks, but the first three links in this chain exist because of him."
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}
