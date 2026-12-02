@@ -1204,6 +1204,7 @@ hub_tools = TOOL_LABEL + """<h1>Study Tools</h1>
   <a class="ch-card" href="topic-unpacker.html"><span>Topic Unpacker</span></a>
   <a class="ch-card" href="paragraph-checker.html"><span>Paragraph Checker</span></a>
   <a class="ch-card" href="self-assessment.html"><span>Essay Self-Assessment</span></a>
+  <a class="ch-card" href="https://nmo-soc.github.io/soc-at-hanging-rock/" target="_blank" rel="noopener"><span>Appleyard Quest: a study game (opens in a new tab)</span></a>
 </div>"""
 _snip = lambda f: TOOL_LABEL + open(os.path.join(BUILD, "snippets", f), encoding="utf-8").read()
 tu_page, pc_page, sa_page = _snip("topic-unpacker.html"), _snip("paragraph-checker.html"), _snip("self-assessment.html")
@@ -1920,6 +1921,7 @@ before_links = "".join('<li><a href="%s">%s</a></li>' % (f, t) for f, t in [
 
 # What's new: newest first; add a line whenever something students should notice goes live. The home page shows the top 4.
 WHATS_NEW = [
+    ("Dec 2026", "Appleyard Quest: a free study game for Picnic at Hanging Rock and The Lottery and Other Stories", "https://nmo-soc.github.io/soc-at-hanging-rock/"),
     ("Nov 2026", "Three new study tools: Topic Unpacker, Paragraph Checker and Essay Self-Assessment", "study-tools.html"),
     ("Nov 2026", "Search: press Enter for a full page of results", "search.html"),
     ("Nov 2026", "A second set of Picnic at Hanging Rock sample essays, on convention and freedom", "p02-written-exemplars.html"),
