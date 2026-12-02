@@ -69,7 +69,8 @@
             "y": 128,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -169,7 +170,8 @@
             "y": 124,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -233,7 +235,8 @@
             "y": 128,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           }
         ]
       }
@@ -369,7 +372,8 @@
             "y": 128,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           }
         ]
       }
@@ -410,7 +414,8 @@
             "y": 128,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -453,7 +458,8 @@
             "y": 126,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "rect",
@@ -509,7 +515,8 @@
             "y": 130,
             "c": "#7a8a6a",
             "label": "Harris",
-            "s": 1.2
+            "s": 1.2,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -517,7 +524,8 @@
             "y": 128,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -559,7 +567,8 @@
             "y": 128,
             "c": "#8a8a90",
             "label": "Miss Clarence",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -567,7 +576,8 @@
             "y": 128,
             "c": "#7a8a6a",
             "label": "Harris",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "speech",

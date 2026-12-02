@@ -60,7 +60,8 @@
             "y": 126,
             "c": "#8c6f9a",
             "label": "she",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "clock",
@@ -255,7 +256,8 @@
             "y": 124,
             "c": "#8c6f9a",
             "label": "she waits",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "clock",
@@ -337,7 +339,8 @@
             "y": 124,
             "c": "#8c6f9a",
             "label": "she wakes",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -400,7 +403,8 @@
             "y": 100,
             "c": "#7a6a5a",
             "label": "superintendent",
-            "s": 0.6
+            "s": 0.6,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -408,7 +412,8 @@
             "y": 122,
             "c": "#8c6f9a",
             "label": "she",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -471,7 +476,8 @@
             "y": 124,
             "c": "#a07f7f",
             "label": "Mrs Royster",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -479,7 +485,8 @@
             "y": 124,
             "c": "#7a8a9a",
             "label": "Mr Royster",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           }
         ]
       }
@@ -555,7 +562,8 @@
             "y": 126,
             "c": "#8c6f9a",
             "label": "she",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -586,7 +594,8 @@
             "y": 122,
             "c": "#2e3a58",
             "label": "policeman",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "rect",
@@ -602,7 +611,8 @@
             "y": 122,
             "c": "#8c6f9a",
             "label": "she",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -640,7 +650,8 @@
             "y": 124,
             "c": "#8a7f72",
             "label": "shoeshine man",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -663,7 +674,8 @@
             "y": 122,
             "c": "#8c6f9a",
             "label": "she",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -722,7 +734,8 @@
             "y": 124,
             "c": "#8c6f9a",
             "label": "she looks for him",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           }
         ]
       }
@@ -764,7 +777,8 @@
             "y": 122,
             "c": "#8c6f9a",
             "label": "she",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -772,7 +786,8 @@
             "y": 124,
             "c": "#b0976b",
             "label": "the boy",
-            "s": 0.7
+            "s": 0.7,
+            "age": "child"
           },
           {
             "t": "person",
@@ -899,7 +914,8 @@
             "y": 128,
             "c": "#c0b0cc",
             "label": "she knocks",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "text",

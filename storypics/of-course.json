@@ -42,7 +42,8 @@
             "y": 62,
             "c": "#a07f9a",
             "label": "Mrs Tylor, peeking",
-            "s": 0.6
+            "s": 0.6,
+            "outfit": "dress"
           },
           {
             "t": "bus",
@@ -64,7 +65,8 @@
             "y": 124,
             "c": "#c8a878",
             "label": "Mrs Harris, tan suit",
-            "s": 1
+            "s": 1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -72,7 +74,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "James",
-            "s": 0.6
+            "s": 0.6,
+            "age": "child"
           }
         ]
       }
@@ -104,7 +107,8 @@
             "y": 126,
             "c": "#b09ab0",
             "label": "Carol",
-            "s": 0.65
+            "s": 0.65,
+            "age": "child"
           },
           {
             "t": "person",
@@ -112,7 +116,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "James",
-            "s": 0.65
+            "s": 0.65,
+            "age": "child"
           },
           {
             "t": "person",
@@ -120,7 +125,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Mrs Tylor",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -128,7 +134,8 @@
             "y": 126,
             "c": "#c8a878",
             "label": "Mrs Harris",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -162,7 +169,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Mrs Tylor",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -170,7 +178,8 @@
             "y": 126,
             "c": "#c8a878",
             "label": "Mrs Harris",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -178,7 +187,8 @@
             "y": 128,
             "c": "#b09ab0",
             "label": "Carol",
-            "s": 0.65
+            "s": 0.65,
+            "age": "child"
           },
           {
             "t": "speech",
@@ -247,7 +257,8 @@
             "y": 128,
             "c": "#b09ab0",
             "label": "Carol, kicking the fence",
-            "s": 0.65
+            "s": 0.65,
+            "age": "child"
           },
           {
             "t": "chair",
@@ -260,7 +271,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Mrs Tylor",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -268,7 +280,8 @@
             "y": 126,
             "c": "#c8a878",
             "label": "Mrs Harris",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "dress"
           }
         ]
       }
@@ -317,7 +330,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Mrs Tylor: 'Of course'",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -325,7 +339,8 @@
             "y": 126,
             "c": "#c8a878",
             "label": "Mrs Harris",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           }
         ]
       }
@@ -389,7 +404,8 @@
             "y": 126,
             "c": "#c8a878",
             "label": "Mrs Harris, proud",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "text",
@@ -438,7 +454,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Mrs Tylor",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -446,7 +463,8 @@
             "y": 126,
             "c": "#c8a878",
             "label": "Mrs Harris",
-            "s": 1.05
+            "s": 1.05,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -494,7 +512,8 @@
             "y": 126,
             "c": "#a07f9a",
             "label": "Mrs Tylor",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -502,7 +521,8 @@
             "y": 130,
             "c": "#b09ab0",
             "label": "Carol",
-            "s": 0.7
+            "s": 0.7,
+            "age": "child"
           },
           {
             "t": "speech",

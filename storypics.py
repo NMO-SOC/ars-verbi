@@ -80,10 +80,11 @@ def _held(name, hx, hy):
 
 
 def person(x, y, c=None, s=1.0, label=None, slip=False, dashed=False, hair=None, hat=None, outfit=None, pose=None,
-           holding=None, age=None, flip=False, build=None, **_):
+           holding=None, age=None, flip=False, build=None, skin=None, **_):
     """A faceless figure with a body, clothing, hair and hands. outfit: dress/apron/shirt/suit/coat; pose: see _HANDS or 'sit';
     holding: see _held; age: child/old; build: round."""
     c = c or PEOPLE[0]
+    skin = skin or SKIN
     if dashed:
         return _ghost(x, y, c, s, label)
     k = 0.8 * s * (0.74 if age == 'child' else 1.0)
@@ -107,7 +108,7 @@ def person(x, y, c=None, s=1.0, label=None, slip=False, dashed=False, hair=None,
     if outfit in ('dress', 'apron'):
         p.append('<path d="M-%s -18 L%s -18 L%s -4 L-%s -4Z" fill="%s"/>' % (hw, hw, hw + 3.4, hw + 3.4, shade(c, 0.94)))
         p.append('<path d="M-%s -9 L%s -9" stroke="%s" stroke-width=".6" opacity=".5"/>' % (hw + 1.4, hw + 1.4, shade(c, 0.7)))
-        p.append('<rect x="-3.8" y="-4.2" width="2.6" height="3.6" fill="%s"/><rect x="1.2" y="-4.2" width="2.6" height="3.6" fill="%s"/>' % (SKIN, SKIN))
+        p.append('<rect x="-3.8" y="-4.2" width="2.6" height="3.6" fill="%s"/><rect x="1.2" y="-4.2" width="2.6" height="3.6" fill="%s"/>' % (skin, skin))
         p.append('<rect x="-4.4" y="-1" width="3.6" height="1.6" rx=".6" fill="#2e2622"/><rect x="0.8" y="-1" width="3.6" height="1.6" rx=".6" fill="#2e2622"/>')
     elif outfit == 'coat':
         p.append('<path d="M-%s -29 L%s -29 L%s -6 L-%s -6Z" fill="%s"/>' % (hw, hw, hw + 2, hw + 2, c))
@@ -133,12 +134,12 @@ def person(x, y, c=None, s=1.0, label=None, slip=False, dashed=False, hair=None,
     # arms
     for (ax, ay), sx in ((hl, -1), (hr, 1)):
         p.append('<path d="M%s -28 L%s %s" stroke="%s" stroke-width="3" stroke-linecap="round"/>' % (sx * hw * 0.92, ax, ay, sleeve))
-        p.append('<circle cx="%s" cy="%s" r="1.9" fill="%s"/>' % (ax, ay, SKIN))
+        p.append('<circle cx="%s" cy="%s" r="1.9" fill="%s"/>' % (ax, ay, skin))
     # head, hair, hat
     if longhair:
         p.append('<rect x="-5.9" y="-39" width="11.8" height="11" rx="3" fill="%s"/>' % hair)
-    p.append('<rect x="-1.7" y="-31.4" width="3.4" height="3.4" fill="%s"/>' % SKIN)
-    p.append('<circle cx="0" cy="-35.4" r="5.3" fill="%s"/>' % SKIN)
+    p.append('<rect x="-1.7" y="-31.4" width="3.4" height="3.4" fill="%s"/>' % skin)
+    p.append('<circle cx="0" cy="-35.4" r="5.3" fill="%s"/>' % skin)
     p.append('<path d="M-5.5 -35.6 A5.5 5.5 0 0 1 5.5 -35.6 Q0 -38.4 -5.5 -35.6Z" fill="%s"/>' % hair)
     if hat:
         p.append('<ellipse cx="0" cy="-39.6" rx="8" ry="1.9" fill="%s"/><rect x="-4.8" y="-46.4" width="9.6" height="7.2" rx="2" fill="%s"/>' % (hat, hat))

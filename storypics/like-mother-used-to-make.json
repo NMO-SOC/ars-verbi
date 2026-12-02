@@ -42,7 +42,8 @@
             "y": 122,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "note",
@@ -153,7 +154,8 @@
             "y": 130,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           }
         ]
       }
@@ -259,7 +261,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           }
         ]
       }
@@ -341,7 +344,8 @@
             "y": 126,
             "c": "#6f8a99",
             "label": "David, with her key",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           }
         ]
       }
@@ -424,7 +428,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           }
         ]
       }
@@ -459,7 +464,8 @@
             "y": 128,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 1.3
+            "s": 1.3,
+            "outfit": "dress"
           },
           {
             "t": "motion",
@@ -472,7 +478,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -512,7 +519,8 @@
             "y": 126,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -520,7 +528,8 @@
             "y": 126,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -577,7 +586,8 @@
             "y": 126,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -585,7 +595,8 @@
             "y": 126,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "speech",
@@ -628,7 +639,8 @@
             "y": 130,
             "c": "#8a7a6a",
             "label": "Mr Harris",
-            "s": 1.45
+            "s": 1.45,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -636,7 +648,8 @@
             "y": 126,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -644,7 +657,8 @@
             "y": 126,
             "c": "#6f8a99",
             "label": "David (fetching a cup)",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -692,7 +706,8 @@
             "y": 130,
             "c": "#8a7a6a",
             "label": "Mr Harris",
-            "s": 1.4
+            "s": 1.4,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -700,7 +715,8 @@
             "y": 126,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -752,7 +768,8 @@
             "y": 130,
             "c": "#f2f2f2",
             "label": "David washes up",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "rect",
@@ -768,7 +785,8 @@
             "y": 108,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 0.8
+            "s": 0.8,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -776,7 +794,8 @@
             "y": 110,
             "c": "#8a7a6a",
             "label": "Mr Harris",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -818,7 +837,8 @@
             "y": 112,
             "c": "#d0644a",
             "label": "Marcia",
-            "s": 0.95
+            "s": 0.95,
+            "outfit": "dress"
           },
           {
             "t": "person",
@@ -826,7 +846,8 @@
             "y": 114,
             "c": "#8a7a6a",
             "label": "Mr Harris",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "person",
@@ -834,7 +855,8 @@
             "y": 128,
             "c": "#6f8a99",
             "label": "David leaves",
-            "s": 1.1
+            "s": 1.1,
+            "outfit": "suit"
           },
           {
             "t": "speech",
@@ -916,7 +938,8 @@
             "y": 112,
             "c": "#6f8a99",
             "label": "David",
-            "s": 1
+            "s": 1,
+            "outfit": "suit"
           },
           {
             "t": "text",
