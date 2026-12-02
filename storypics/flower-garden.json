@@ -129,7 +129,9 @@
             "s": "snow, icicles",
             "anchor": "middle"
           }
-        ]
+        ],
+        "weather": "snow",
+        "ground_type": "snow"
       }
     },
     {
@@ -175,9 +177,12 @@
             "y": 112,
             "c": "#8c6f9a",
             "label": "",
-            "s": 0.9
+            "s": 1.15,
+            "outfit": "dress",
+            "hair": "#4a3a2c"
           }
-        ]
+        ],
+        "ground_type": "dirt"
       }
     },
     {
@@ -197,6 +202,13 @@
         "horizon": 100,
         "items": [
           {
+            "t": "shelf",
+            "x": 10,
+            "y": 100,
+            "w": 44,
+            "h": 44
+          },
+          {
             "t": "table",
             "x": 120,
             "y": 104,
@@ -206,10 +218,10 @@
             "t": "person",
             "x": 170,
             "y": 100,
-            "c": "#7a8a6a",
+            "c": "#f0eee6",
             "label": "Tom, the grocer",
             "s": 0.95,
-            "outfit": "suit"
+            "outfit": "shirt"
           },
           {
             "t": "person",
@@ -218,7 +230,8 @@
             "c": "#8c6f9a",
             "label": "Helen Winning",
             "s": 1.1,
-            "outfit": "dress"
+            "outfit": "dress",
+            "holding": "bag"
           },
           {
             "t": "speech",
@@ -264,10 +277,11 @@
             "t": "person",
             "x": 214,
             "y": 98,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 0.7,
-            "outfit": "dress"
+            "outfit": "dress",
+            "hat": "#4a7a6a"
           },
           {
             "t": "person",
@@ -275,7 +289,7 @@
             "y": 100,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.5,
+            "s": 1.3,
             "age": "child"
           },
           {
@@ -374,7 +388,7 @@
             "t": "person",
             "x": 130,
             "y": 128,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 1,
             "outfit": "dress"
@@ -411,7 +425,8 @@
             "c": "#4a5a6a",
             "label": "old Howard",
             "s": 1.1,
-            "age": "old"
+            "age": "old",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -420,7 +435,8 @@
             "c": "#5a6a7a",
             "label": "her husband",
             "s": 1.1,
-            "outfit": "suit"
+            "outfit": "suit",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -429,7 +445,8 @@
             "c": "#7a8a9a",
             "label": "young Howard",
             "s": 0.7,
-            "outfit": "suit"
+            "outfit": "suit",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -438,7 +455,8 @@
             "c": "#8a8a96",
             "label": "Mrs Winning",
             "s": 1.05,
-            "age": "old"
+            "age": "old",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -447,7 +465,8 @@
             "c": "#8c6f9a",
             "label": "Helen",
             "s": 1.05,
-            "outfit": "dress"
+            "outfit": "dress",
+            "pose": "sit"
           }
         ]
       }
@@ -489,10 +508,11 @@
             "t": "person",
             "x": 110,
             "y": 102,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 1,
-            "outfit": "dress"
+            "outfit": "dress",
+            "hat": "#4a7a6a"
           },
           {
             "t": "person",
@@ -509,7 +529,7 @@
             "y": 118,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.55,
+            "s": 1.3,
             "age": "child"
           },
           {
@@ -518,10 +538,11 @@
             "y": 118,
             "c": "#7a8a9a",
             "label": "Howard",
-            "s": 0.6,
+            "s": 1.3,
             "age": "child"
           }
-        ]
+        ],
+        "weather": "warm"
       }
     },
     {
@@ -556,16 +577,18 @@
             "label": "Billy Jones",
             "s": 1.3,
             "age": "child",
-            "skin": "#b07a55"
+            "skin": "#b07a55",
+            "pose": "sit"
           },
           {
             "t": "person",
             "x": 120,
             "y": 126,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 1.1,
-            "outfit": "dress"
+            "outfit": "dress",
+            "hat": "#4a7a6a"
           },
           {
             "t": "person",
@@ -582,7 +605,7 @@
             "y": 130,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.6,
+            "s": 1.3,
             "age": "child"
           },
           {
@@ -591,8 +614,19 @@
             "y": 56,
             "s": "Go tell that boy you're sorry",
             "w": 150
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 132,
+            "c": "#6a8aa8",
+            "s": 1.3,
+            "label": "Howard",
+            "age": "child",
+            "pose": "point"
           }
-        ]
+        ],
+        "weather": "warm"
       }
     },
     {
@@ -638,10 +672,11 @@
             "t": "person",
             "x": 150,
             "y": 126,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 1,
-            "outfit": "dress"
+            "outfit": "dress",
+            "hat": "#4a7a6a"
           },
           {
             "t": "person",
@@ -649,7 +684,7 @@
             "y": 132,
             "c": "#7a6a58",
             "label": "Billy",
-            "s": 0.6,
+            "s": 1.3,
             "age": "child",
             "skin": "#b07a55"
           },
@@ -662,7 +697,8 @@
             "s": 0.9,
             "dashed": true
           }
-        ]
+        ],
+        "weather": "warm"
       }
     },
     {
@@ -682,6 +718,13 @@
         "ground": "#b6aa90",
         "horizon": 100,
         "items": [
+          {
+            "t": "shelf",
+            "x": 10,
+            "y": 100,
+            "w": 44,
+            "h": 44
+          },
           {
             "t": "person",
             "x": 70,
@@ -746,6 +789,13 @@
         "horizon": 100,
         "items": [
           {
+            "t": "shelf",
+            "x": 10,
+            "y": 100,
+            "w": 44,
+            "h": 44
+          },
+          {
             "t": "rect",
             "x": 40,
             "y": 70,
@@ -783,7 +833,7 @@
             "t": "person",
             "x": 272,
             "y": 120,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane, watching",
             "s": 0.8,
             "dashed": true
@@ -848,7 +898,7 @@
             "t": "person",
             "x": 210,
             "y": 128,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 1.1,
             "outfit": "dress"
@@ -862,7 +912,8 @@
             "s": 1.1,
             "outfit": "dress"
           }
-        ]
+        ],
+        "weather": "warm"
       }
     },
     {
@@ -910,7 +961,7 @@
             "t": "person",
             "x": 150,
             "y": 100,
-            "c": "#6f9ac8",
+            "c": "#4a7a6a",
             "label": "Mrs MacLane",
             "s": 0.9,
             "outfit": "dress"
@@ -921,7 +972,7 @@
             "y": 104,
             "c": "#7aa8d8",
             "label": "Davey",
-            "s": 0.55,
+            "s": 1.3,
             "age": "child"
           },
           {

@@ -49,7 +49,7 @@ def _ghost(x, y, c, s, label):
     st = ' fill="none" stroke="#777" stroke-width="1" stroke-dasharray="3 2"'
     g = '<g transform="translate(%s %s) scale(%s)"><circle cx="0" cy="-25" r="5.5"%s/><rect x="-6" y="-19" width="12" height="19" rx="4"%s/></g>' % (x, y, s, st, st)
     if label:
-        g += '<text x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (x, y + 10 + 2 * s, INK, E(label))
+        g += '<text class="plbl" x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (x, y + 10 + 2 * s, INK, E(label))
     return g
 
 
@@ -152,7 +152,7 @@ def person(x, y, c=None, s=1.0, label=None, slip=False, dashed=False, hair=None,
     flipt = ' scale(-1 1)' if flip else ''
     g = '<g transform="translate(%s %s) scale(%s)%s">%s</g>' % (x, y, k, flipt, ''.join(p))
     if label:
-        g += '<text x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (x, y + 10 + 2 * s, INK, E(label))
+        g += '<text class="plbl" x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (x, y + 10 + 2 * s, INK, E(label))
     return g
 
 def crowd(x, y, n, cols=5, gap=14, scale=0.8, c=None, kind=None, pose=None, **_):
@@ -230,7 +230,7 @@ def slips(x, y, marks, big=False, labels=None, xs=None, **_):
         if m:
             out += '<circle cx="%s" cy="%s" r="%s" fill="#111"/><circle cx="%s" cy="%s" r="%s" fill="none" stroke="%s" stroke-width="1.5"/>' % (sx + w / 2, y + h / 2, 5 if big else 3, sx + w / 2, y + h / 2, 14 if big else 9, ACCENT)
         if labels:
-            out += '<text x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (sx + w / 2, y - 5, INK, E(labels[i]))
+            out += '<text class="plbl" x="%s" y="%s" font-size="7.5" text-anchor="middle" fill="%s">%s</text>' % (sx + w / 2, y - 5, INK, E(labels[i]))
     return out
 
 def slipbig(x, y, spot=False, **_):
@@ -413,6 +413,10 @@ def _bg(a):
         elif tex == 'snow':
             for i in range(30):
                 out.append('<circle cx="%d" cy="%d" r="1" fill="#fff" opacity=".8"/>' % ((i * 59) % 316 + 2, hz + 4 + (i * 43) % max(8, 150 - hz - 6)))
+    if a.get('weather') == 'night':
+        out.append('<rect width="320" height="150" fill="#14203a" opacity=".3"/><circle cx="268" cy="24" r="9" fill="#f4efd0"/>')
+        for i in range(14):
+            out.append('<circle cx="%d" cy="%d" r=".9" fill="#fff" opacity=".8"/>' % ((i * 83) % 300 + 8, (i * 29) % 50 + 4))
     return ''.join(out)
 
 
@@ -425,10 +429,6 @@ def _weather(a):
         for i in range(70 if w == 'storm' else 48):
             rx, ry = (i * 53) % 330 - 5, (i * 37) % 140
             out += '<path d="M%d %d l-3 8" stroke="#8fa3b5" stroke-width=".7" opacity=".55"/>' % (rx, ry)
-    elif w == 'night':
-        out += '<rect width="320" height="150" fill="#14203a" opacity=".42"/><circle cx="268" cy="24" r="9" fill="#f4efd0"/>'
-        for i in range(14):
-            out += '<circle cx="%d" cy="%d" r=".9" fill="#fff" opacity=".8"/>' % ((i * 83) % 300 + 8, (i * 29) % 50 + 4)
     elif w == 'snow':
         for i in range(40):
             out += '<circle cx="%d" cy="%d" r="1.1" fill="#fff" opacity=".85"/>' % ((i * 71) % 320, (i * 47) % 150)
@@ -474,6 +474,8 @@ def scene_svg(sc):
     for it in a['items']:
         body += ITEM[it['t']](**{k: v for k, v in it.items() if k != 't'})
     body += _weather(a)
+    if a.get('weather') == 'night':
+        body = _re.sub(r'(<text class="plbl"[^>]*?fill=")%s(")' % _re.escape(INK), r'\g<1>#e6eaf2\g<2>', body)
     return ('<svg viewBox="0 0 320 150" role="img" aria-label="%s"><title>%s</title>%s</svg>' % (E('Scene %d: %s' % (sc['id'], sc['title'])), E(sc['title']), body))
 
 def mood_svg(story):
