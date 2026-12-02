@@ -172,7 +172,7 @@
             "t": "person",
             "x": 214,
             "y": 134,
-            "c": "#5a5a64",
+            "c": "#3a4a8a",
             "label": "the man",
             "s": 1.2,
             "outfit": "suit",
@@ -241,7 +241,7 @@
             "t": "person",
             "x": 214,
             "y": 134,
-            "c": "#5a5a64",
+            "c": "#3a4a8a",
             "label": "the man",
             "s": 1.2,
             "outfit": "suit",
@@ -288,12 +288,13 @@
             "t": "person",
             "x": 172,
             "y": 132,
-            "c": "#5a5a64",
+            "c": "#3a4a8a",
             "label": "the man",
             "s": 1.2,
             "outfit": "suit",
             "age": "old",
-            "pose": "sit"
+            "pose": "sit",
+            "holding": "cigar"
           },
           {
             "t": "person",
@@ -362,21 +363,24 @@
             "t": "person",
             "x": 170,
             "y": 132,
-            "c": "#5a5a64",
+            "c": "#3a4a8a",
             "label": "the man: calm",
             "s": 1.2,
             "outfit": "suit",
             "age": "old",
-            "pose": "sit"
+            "pose": "sit",
+            "holding": "cigar"
           },
           {
             "t": "person",
             "x": 44,
             "y": 128,
-            "c": "#d9d4c8",
+            "c": "#a07f9a",
             "label": "the mother turns",
-            "s": 1.05,
-            "dashed": true
+            "s": 1.2,
+            "outfit": "dress",
+            "flip": true,
+            "pose": "sit"
           },
           {
             "t": "speech",
@@ -417,11 +421,13 @@
             "t": "person",
             "x": 150,
             "y": 134,
-            "c": "#5a5a64",
+            "c": "#3a4a8a",
             "label": "the man",
             "s": 1.2,
             "outfit": "suit",
-            "age": "old"
+            "age": "old",
+            "holding": "cigar",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -431,7 +437,8 @@
             "label": "the boy laughs",
             "s": 1.4,
             "age": "child",
-            "outfit": "shirt"
+            "outfit": "shirt",
+            "pose": "sit"
           },
           {
             "t": "speech",

@@ -76,7 +76,8 @@
             "c": "#7a9ab8",
             "label": "James",
             "s": 1.3,
-            "age": "child"
+            "age": "child",
+            "pose": "wave"
           }
         ]
       }
@@ -141,7 +142,7 @@
           },
           {
             "t": "speech",
-            "x": 160,
+            "x": 161,
             "y": 60,
             "s": "Children!",
             "w": 70
@@ -513,9 +514,10 @@
             "x": 250,
             "y": 106,
             "c": "#7a9ab8",
-            "label": "",
-            "s": 1.3,
-            "age": "child"
+            "label": "James",
+            "s": 1.0,
+            "age": "child",
+            "pose": "wave"
           },
           {
             "t": "person",
@@ -537,10 +539,20 @@
           },
           {
             "t": "speech",
-            "x": 150,
+            "x": 120,
             "y": 62,
             "s": "I'll go with you, dear",
             "w": 112
+          },
+          {
+            "t": "person",
+            "x": 226,
+            "y": 126,
+            "c": "#c8a878",
+            "s": 1.2,
+            "label": "Mrs Harris",
+            "outfit": "dress",
+            "pose": "wave"
           }
         ]
       }

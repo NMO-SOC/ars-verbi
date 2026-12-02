@@ -741,8 +741,8 @@
             "c": "#6a7a5a",
             "label": "David says nothing",
             "s": 1.15,
-            "dashed": true,
-            "outfit": "shirt"
+            "outfit": "shirt",
+            "hair": "#4a3a2c"
           },
           {
             "t": "speech",
@@ -965,7 +965,8 @@
             "c": "#6a7a5a",
             "label": "David",
             "s": 1.15,
-            "outfit": "shirt"
+            "outfit": "shirt",
+            "pose": "sit"
           },
           {
             "t": "text",

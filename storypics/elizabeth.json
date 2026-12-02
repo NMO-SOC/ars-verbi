@@ -153,7 +153,7 @@
             "t": "person",
             "x": 180,
             "y": 130,
-            "c": "#9a8a7a",
+            "c": "#8a8070",
             "label": "Mrs Anderson",
             "s": 1,
             "age": "old",
@@ -168,7 +168,8 @@
             "label": "Elizabeth",
             "s": 1.15,
             "outfit": "coat",
-            "hair": "#5a4a40"
+            "hair": "#5a4a40",
+            "hat": "#4a4a52"
           },
           {
             "t": "speech",
@@ -225,7 +226,9 @@
             "label": "Elizabeth",
             "s": 1.15,
             "outfit": "coat",
-            "hair": "#5a4a40"
+            "hair": "#5a4a40",
+            "hat": "#4a4a52",
+            "pose": "sit"
           },
           {
             "t": "note",
@@ -279,7 +282,8 @@
             "label": "Elizabeth",
             "s": 1.15,
             "outfit": "coat",
-            "hair": "#5a4a40"
+            "hair": "#5a4a40",
+            "hat": "#4a4a52"
           },
           {
             "t": "person",
@@ -427,11 +431,13 @@
             "t": "person",
             "x": 170,
             "y": 106,
-            "c": "#6a7a8a",
+            "c": "#7a7a82",
             "label": "Robbie",
-            "s": 1.15,
+            "s": 1.25,
             "outfit": "suit",
-            "pose": "reach"
+            "pose": "reach",
+            "build": "round",
+            "hair": "#9a9a9a"
           },
           {
             "t": "person",
@@ -611,10 +617,13 @@
             "t": "person",
             "x": 70,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#7a7a82",
             "label": "Robbie",
-            "s": 1.15,
-            "outfit": "suit"
+            "s": 1.25,
+            "outfit": "suit",
+            "build": "round",
+            "hair": "#9a9a9a",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -624,7 +633,8 @@
             "label": "Elizabeth",
             "s": 1.15,
             "outfit": "coat",
-            "hair": "#5a4a40"
+            "hair": "#5a4a40",
+            "pose": "sit"
           },
           {
             "t": "speech",
@@ -726,10 +736,14 @@
             "t": "person",
             "x": 220,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#7a7a82",
             "label": "Robbie, going out",
-            "s": 1.15,
-            "outfit": "suit"
+            "s": 1.25,
+            "outfit": "suit",
+            "build": "round",
+            "hair": "#9a9a9a",
+            "holding": "coat",
+            "pose": "carry"
           },
           {
             "t": "person",

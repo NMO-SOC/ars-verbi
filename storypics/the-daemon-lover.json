@@ -148,6 +148,18 @@
             "s": "torn up",
             "w": 24,
             "h": 16
+          },
+          {
+            "t": "person",
+            "x": 268,
+            "y": 132,
+            "c": "#c8d0e0",
+            "s": 1.2,
+            "label": "she",
+            "outfit": "dress",
+            "hair": "#3a2a22",
+            "pose": "sit",
+            "holding": "paper"
           }
         ]
       }
@@ -218,6 +230,18 @@
             "y": 100,
             "s": "fresh towels",
             "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 134,
+            "c": "#c8d0e0",
+            "s": 1.2,
+            "label": "she",
+            "outfit": "dress",
+            "hair": "#3a2a22",
+            "pose": "reach",
+            "holding": "paper"
           }
         ]
       }
@@ -255,7 +279,7 @@
             "t": "person",
             "x": 118,
             "y": 124,
-            "c": "#d89aa8",
+            "c": "#4a6a9a",
             "label": "she waits",
             "s": 1.2,
             "outfit": "dress",
@@ -414,10 +438,10 @@
             "t": "person",
             "x": 60,
             "y": 122,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
@@ -426,6 +450,15 @@
             "y": 70,
             "s": "no Harris on the bells",
             "anchor": "start"
+          },
+          {
+            "t": "person",
+            "x": 236,
+            "y": 130,
+            "c": "#b0a0b8",
+            "s": 1.2,
+            "label": "Margie",
+            "outfit": "dress"
           }
         ]
       }
@@ -482,7 +515,9 @@
             "c": "#a8b4c0",
             "label": "Mrs Royster",
             "s": 1,
-            "outfit": "dress"
+            "outfit": "dress",
+            "holding": "plate",
+            "pose": "hold_r"
           },
           {
             "t": "person",
@@ -491,7 +526,9 @@
             "c": "#7a8a9a",
             "label": "Mr Royster",
             "s": 1,
-            "outfit": "shirt"
+            "outfit": "shirt",
+            "pose": "sit",
+            "holding": "book"
           }
         ]
       }
@@ -567,10 +604,10 @@
             "t": "person",
             "x": 52,
             "y": 126,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
@@ -618,18 +655,18 @@
             "t": "person",
             "x": 100,
             "y": 122,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
             "t": "speech",
-            "x": 100,
+            "x": 120,
             "y": 66,
-            "s": "there's more than you think",
-            "w": 134
+            "s": "(imagines) there's more than you think",
+            "w": 190
           }
         ]
       }
@@ -684,10 +721,10 @@
             "t": "person",
             "x": 60,
             "y": 122,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           }
         ]
@@ -745,10 +782,10 @@
             "t": "person",
             "x": 52,
             "y": 124,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she looks for him",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           }
         ]
@@ -789,10 +826,10 @@
             "t": "person",
             "x": 60,
             "y": 122,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
@@ -806,19 +843,18 @@
           },
           {
             "t": "person",
-            "x": 138,
+            "x": 214,
             "y": 120,
-            "c": "#7d8f6b",
+            "c": "#6a8a6a",
             "s": 1.15,
             "outfit": "dress",
-            "pose": "sit"
+            "pose": "sit",
+            "label": "woman, carriage"
           },
           {
-            "t": "text",
-            "x": 152,
-            "y": 142,
-            "s": "woman, carriage",
-            "anchor": "middle"
+            "t": "carriage",
+            "x": 226,
+            "y": 128
           }
         ]
       }
@@ -888,9 +924,9 @@
             "t": "person",
             "x": 270,
             "y": 126,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           }
         ]
@@ -931,10 +967,10 @@
             "t": "person",
             "x": 150,
             "y": 128,
-            "c": "#d89aa8",
+            "c": "#7a6a5a",
             "label": "she knocks",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
