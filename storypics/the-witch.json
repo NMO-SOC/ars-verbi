@@ -56,10 +56,12 @@
             "t": "person",
             "x": 56,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -67,8 +69,9 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "his mother",
-            "s": 1.1,
-            "outfit": "dress"
+            "s": 1.2,
+            "outfit": "dress",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -76,9 +79,11 @@
             "y": 128,
             "c": "#b0976b",
             "label": "baby, strapped in",
-            "s": 0.55,
+            "s": 0.85,
             "age": "child",
-            "outfit": "dress"
+            "outfit": "dress",
+            "pose": "sit",
+            "holding": "plate"
           }
         ]
       }
@@ -120,10 +125,13 @@
             "t": "person",
             "x": 80,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "pose": "sit",
+            "holding": "lollipop"
           },
           {
             "t": "person",
@@ -131,7 +139,7 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "his mother: 'Fine'",
-            "s": 1.1,
+            "s": 1.2,
             "outfit": "dress"
           }
         ]
@@ -164,19 +172,23 @@
             "t": "person",
             "x": 214,
             "y": 134,
-            "c": "#3a4a6a",
+            "c": "#5a5a64",
             "label": "the man",
-            "s": 1.25,
-            "outfit": "suit"
+            "s": 1.2,
+            "outfit": "suit",
+            "age": "old",
+            "holding": "cigar"
           },
           {
             "t": "person",
             "x": 120,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -184,7 +196,7 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "his mother",
-            "s": 1,
+            "s": 1.2,
             "outfit": "dress"
           }
         ]
@@ -212,26 +224,28 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "mother: 'Four.'",
-            "s": 1.05,
+            "s": 1.2,
             "outfit": "dress"
           },
           {
             "t": "person",
             "x": 150,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "Johnny",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt"
           },
           {
             "t": "person",
             "x": 214,
             "y": 134,
-            "c": "#3a4a6a",
+            "c": "#5a5a64",
             "label": "the man",
-            "s": 1.25,
-            "outfit": "suit"
+            "s": 1.2,
+            "outfit": "suit",
+            "age": "old"
           },
           {
             "t": "speech",
@@ -263,19 +277,23 @@
             "t": "person",
             "x": 130,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "pose": "sit"
           },
           {
             "t": "person",
             "x": 172,
             "y": 132,
-            "c": "#3a4a6a",
+            "c": "#5a5a64",
             "label": "the man",
-            "s": 1.25,
-            "outfit": "suit"
+            "s": 1.2,
+            "outfit": "suit",
+            "age": "old",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -283,7 +301,9 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "back to her book",
-            "s": 1.05
+            "s": 1.2,
+            "outfit": "dress",
+            "pose": "sit"
           },
           {
             "t": "rect",
@@ -331,19 +351,23 @@
             "t": "person",
             "x": 110,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy: eager",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "pose": "sit"
           },
           {
             "t": "person",
             "x": 170,
             "y": 132,
-            "c": "#3a4a6a",
+            "c": "#5a5a64",
             "label": "the man: calm",
-            "s": 1.25,
-            "outfit": "suit"
+            "s": 1.2,
+            "outfit": "suit",
+            "age": "old",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -393,19 +417,21 @@
             "t": "person",
             "x": 150,
             "y": 134,
-            "c": "#3a4a6a",
+            "c": "#5a5a64",
             "label": "the man",
-            "s": 1.25,
-            "outfit": "suit"
+            "s": 1.2,
+            "outfit": "suit",
+            "age": "old"
           },
           {
             "t": "person",
             "x": 220,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy laughs",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt"
           },
           {
             "t": "speech",
@@ -446,17 +472,19 @@
             "y": 128,
             "c": "#a07f9a",
             "label": "mother",
-            "s": 1.1,
+            "s": 1.2,
             "outfit": "dress"
           },
           {
             "t": "person",
             "x": 160,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "holding": "lollipop"
           },
           {
             "t": "speech",
@@ -505,10 +533,13 @@
             "t": "person",
             "x": 140,
             "y": 128,
-            "c": "#6f8a99",
+            "c": "#6a8aa8",
             "label": "the boy",
-            "s": 1.16,
-            "age": "child"
+            "s": 1.4,
+            "age": "child",
+            "outfit": "shirt",
+            "pose": "sit",
+            "holding": "lollipop"
           },
           {
             "t": "text",
