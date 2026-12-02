@@ -414,10 +414,10 @@
           },
           {
             "t": "speech",
-            "x": 218,
+            "x": 214,
             "y": 62,
-            "s": "Artie: a chance to go to Paris",
-            "w": 140
+            "s": "I've got this chance to go to Paris",
+            "w": 170
           }
         ]
       }

@@ -22,43 +22,80 @@
         "sun"
       ],
       "art": {
-        "sky": "#f7efc6",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#9fc986",
+        "ground_type": "grass",
+        "setting": "town",
+        "weather": "warm",
         "items": [
           {
             "t": "sun",
-            "x": 255,
-            "y": 30
+            "x": 262,
+            "y": 26
+          },
+          {
+            "t": "tree",
+            "x": 106,
+            "y": 96,
+            "s": 0.9
+          },
+          {
+            "t": "tree",
+            "x": 222,
+            "y": 96,
+            "s": 1.0
           },
           {
             "t": "building",
-            "x": 18,
-            "w": 78,
-            "h": 50,
+            "x": 12,
+            "w": 82,
+            "h": 54,
             "label": "POST OFFICE"
           },
           {
             "t": "building",
-            "x": 236,
-            "w": 66,
-            "h": 46,
+            "x": 232,
+            "w": 76,
+            "h": 48,
             "label": "BANK"
           },
           {
-            "t": "flowers",
-            "n": 14
+            "t": "path",
+            "x": 160,
+            "y": 96,
+            "w": 70,
+            "h": 54
+          },
+          {
+            "t": "flowerbed",
+            "x": 20,
+            "y": 110,
+            "n": 7
+          },
+          {
+            "t": "flowerbed",
+            "x": 236,
+            "y": 112,
+            "n": 7
+          },
+          {
+            "t": "flowerbed",
+            "x": 112,
+            "y": 147,
+            "n": 9
           },
           {
             "t": "crowd",
-            "x": 118,
+            "x": 128,
             "y": 118,
-            "n": 9,
-            "cols": 5,
-            "gap": 14,
-            "scale": 0.7
+            "n": 8,
+            "cols": 4,
+            "gap": 17,
+            "scale": 0.78
           }
         ]
-      }
+      },
+      "tone": "#f7efc6"
     },
     {
       "id": 2,
@@ -73,66 +110,94 @@
         "sun"
       ],
       "art": {
-        "sky": "#f7efc6",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
             "t": "sun",
             "x": 270,
-            "y": 28
+            "y": 26
           },
           {
             "t": "stones",
-            "x": 36,
-            "y": 120,
-            "n": 16
+            "x": 22,
+            "y": 128,
+            "n": 20
           },
           {
             "t": "person",
-            "x": 90,
-            "y": 118,
-            "c": "#6f8a99",
+            "x": 84,
+            "y": 126,
+            "c": "#6a8aa8",
+            "s": 1.2,
             "label": "Bobby",
-            "s": 0.8
+            "pose": "hold_r",
+            "holding": "stone",
+            "age": "child"
           },
           {
             "t": "person",
             "x": 120,
-            "y": 120,
+            "y": 128,
             "c": "#7d8f6b",
+            "s": 1.2,
             "label": "Harry",
-            "s": 0.8
+            "pose": "hips",
+            "age": "child"
           },
           {
             "t": "person",
-            "x": 150,
-            "y": 118,
-            "c": "#a07f7f",
+            "x": 156,
+            "y": 126,
+            "c": "#a88080",
+            "s": 1.2,
             "label": "Dickie",
-            "s": 0.8
+            "pose": "out",
+            "age": "child"
+          },
+          {
+            "t": "person",
+            "x": 192,
+            "y": 122,
+            "c": "#8a8a8a",
+            "s": 1.1,
+            "pose": "reach",
+            "age": "child"
           },
           {
             "t": "crowd",
-            "x": 215,
-            "y": 116,
+            "x": 226,
+            "y": 110,
             "n": 4,
             "cols": 4,
-            "gap": 14,
-            "scale": 0.7,
-            "c": "#b09ab0"
+            "gap": 15,
+            "scale": 1.0,
+            "kind": "girls"
           },
           {
-            "t": "crowd",
-            "x": 270,
-            "y": 128,
-            "n": 3,
-            "cols": 3,
-            "gap": 10,
-            "scale": 0.45,
-            "c": "#b0976b"
+            "t": "person",
+            "x": 262,
+            "y": 136,
+            "c": "#b0976b",
+            "s": 1.1,
+            "pose": "sit",
+            "age": "child"
+          },
+          {
+            "t": "person",
+            "x": 288,
+            "y": 138,
+            "c": "#9a8a6a",
+            "s": 1.1,
+            "pose": "sit",
+            "age": "child"
           }
         ]
-      }
+      },
+      "tone": "#f7efc6"
     },
     {
       "id": 3,
@@ -147,51 +212,80 @@
         "jokes"
       ],
       "art": {
-        "sky": "#f4ecc8",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
+            "t": "sun",
+            "x": 280,
+            "y": 24
+          },
+          {
             "t": "stones",
-            "x": 30,
-            "y": 120,
-            "n": 16
+            "x": 20,
+            "y": 128,
+            "n": 18
           },
           {
             "t": "text",
-            "x": 140,
-            "y": 84,
-            "s": "men",
+            "x": 112,
+            "y": 46,
+            "s": "men: planting, rain, tractors, taxes",
             "anchor": "middle"
           },
           {
             "t": "crowd",
-            "x": 108,
-            "y": 112,
-            "n": 6,
-            "cols": 3,
-            "gap": 16,
-            "scale": 0.8,
-            "c": "#6f8a99"
+            "x": 78,
+            "y": 106,
+            "n": 8,
+            "cols": 4,
+            "gap": 17,
+            "scale": 1.0,
+            "kind": "men"
           },
           {
             "t": "text",
-            "x": 238,
-            "y": 84,
-            "s": "women",
+            "x": 252,
+            "y": 46,
+            "s": "women, in faded house dresses",
             "anchor": "middle"
           },
           {
             "t": "crowd",
-            "x": 205,
-            "y": 112,
-            "n": 6,
-            "cols": 3,
-            "gap": 16,
-            "scale": 0.8,
-            "c": "#b09ab0"
+            "x": 206,
+            "y": 106,
+            "n": 8,
+            "cols": 4,
+            "gap": 17,
+            "scale": 1.0,
+            "kind": "women"
+          },
+          {
+            "t": "person",
+            "x": 142,
+            "y": 136,
+            "c": "#8a7a6a",
+            "s": 1.2,
+            "label": "his father",
+            "pose": "point",
+            "outfit": "shirt"
+          },
+          {
+            "t": "person",
+            "x": 178,
+            "y": 138,
+            "c": "#6a8aa8",
+            "s": 1.1,
+            "label": "Bobby",
+            "pose": "out",
+            "age": "child"
           }
         ]
-      }
+      },
+      "tone": "#f4ecc8"
     },
     {
       "id": 4,
@@ -206,50 +300,88 @@
         "jokes"
       ],
       "art": {
-        "sky": "#f1e8c4",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
-            "t": "crowd",
-            "x": 18,
-            "y": 112,
-            "n": 8,
-            "cols": 4,
-            "gap": 14,
-            "scale": 0.8
+            "t": "sun",
+            "x": 288,
+            "y": 22
           },
           {
             "t": "crowd",
-            "x": 258,
-            "y": 112,
-            "n": 8,
-            "cols": 4,
-            "gap": 14,
-            "scale": 0.8
+            "x": 10,
+            "y": 104,
+            "n": 10,
+            "cols": 5,
+            "gap": 15,
+            "scale": 0.95
+          },
+          {
+            "t": "crowd",
+            "x": 250,
+            "y": 104,
+            "n": 10,
+            "cols": 5,
+            "gap": 15,
+            "scale": 0.95
           },
           {
             "t": "boxstool",
             "x": 160,
-            "y": 112
+            "y": 110
           },
           {
             "t": "person",
-            "x": 118,
-            "y": 118,
-            "c": "#b0763a",
+            "x": 92,
+            "y": 130,
+            "c": "#f3efe6",
+            "s": 1.25,
             "label": "Mr Summers",
-            "s": 1
+            "build": "round",
+            "pose": "wave"
           },
           {
             "t": "person",
-            "x": 202,
-            "y": 118,
-            "c": "#3a3a4a",
+            "x": 140,
+            "y": 136,
+            "c": "#8a7a6a",
+            "s": 1.15,
+            "label": "Mr Martin",
+            "pose": "reach",
+            "outfit": "suit"
+          },
+          {
+            "t": "person",
+            "x": 182,
+            "y": 136,
+            "c": "#7a8a9a",
+            "s": 1.1,
+            "label": "Baxter",
+            "pose": "reach"
+          },
+          {
+            "t": "person",
+            "x": 230,
+            "y": 130,
+            "c": "#4a4a56",
+            "s": 1.2,
             "label": "Mr Graves",
-            "s": 1
+            "outfit": "suit"
+          },
+          {
+            "t": "speech",
+            "x": 92,
+            "y": 60,
+            "s": "Little late today, folks.",
+            "w": 128
           }
         ]
-      }
+      },
+      "tone": "#f1e8c4"
     },
     {
       "id": 5,
@@ -265,33 +397,55 @@
         "tradition"
       ],
       "art": {
-        "sky": "#ece3c2",
-        "ground": "#a9d18e",
+        "sky": "#e8e0cc",
+        "ground": "#bfa578",
+        "horizon": 100,
+        "weather": "warm",
         "items": [
           {
+            "t": "text",
+            "x": 14,
+            "y": 22,
+            "s": "kept in: Mr Graves’s barn,",
+            "anchor": "start"
+          },
+          {
+            "t": "text",
+            "x": 14,
+            "y": 33,
+            "s": "the post office, underfoot,",
+            "anchor": "start"
+          },
+          {
+            "t": "text",
+            "x": 14,
+            "y": 44,
+            "s": "a shelf in the Martin grocery",
+            "anchor": "start"
+          },
+          {
             "t": "bigbox",
-            "x": 160,
-            "y": 108
+            "x": 100,
+            "y": 112
           },
           {
             "t": "chips",
-            "x": 40,
-            "y": 114,
+            "x": 168,
+            "y": 118,
             "n": 7
           },
           {
             "t": "text",
-            "x": 56,
-            "y": 132,
+            "x": 184,
+            "y": 140,
             "s": "wood chips (before)",
             "anchor": "middle"
           },
           {
             "t": "slips",
-            "x": 252,
-            "y": 108,
+            "x": 232,
+            "y": 106,
             "marks": [
-              0,
               0,
               0,
               0,
@@ -300,13 +454,44 @@
           },
           {
             "t": "text",
-            "x": 276,
-            "y": 132,
+            "x": 270,
+            "y": 140,
             "s": "paper slips (now)",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 232,
+            "y": 24,
+            "w": 60,
+            "h": 42,
+            "c": "#8a8f96"
+          },
+          {
+            "t": "rect",
+            "x": 238,
+            "y": 30,
+            "w": 48,
+            "h": 30,
+            "c": "#a8adb4"
+          },
+          {
+            "t": "text",
+            "x": 262,
+            "y": 80,
+            "s": "locked in the coal",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 262,
+            "y": 90,
+            "s": "company safe",
             "anchor": "middle"
           }
         ]
-      }
+      },
+      "tone": "#ece3c2"
     },
     {
       "id": 6,
@@ -321,53 +506,71 @@
         "box"
       ],
       "art": {
-        "sky": "#ece3c2",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
-            "t": "list",
-            "x": 28,
-            "y": 70
-          },
-          {
-            "t": "text",
-            "x": 48,
-            "y": 128,
-            "s": "the lists",
-            "anchor": "middle"
+            "t": "sun",
+            "x": 288,
+            "y": 22
           },
           {
             "t": "boxstool",
             "x": 160,
-            "y": 112
+            "y": 110
           },
           {
             "t": "person",
-            "x": 128,
-            "y": 118,
-            "c": "#b0763a",
+            "x": 50,
+            "y": 132,
+            "c": "#8a7a6a",
+            "s": 1.15,
+            "label": "Mr Martin",
+            "outfit": "suit"
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 134,
+            "c": "#7a8a9a",
+            "s": 1.1,
+            "label": "Baxter"
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 130,
+            "c": "#f3efe6",
+            "s": 1.25,
             "label": "Mr Summers",
-            "s": 1
+            "build": "round",
+            "pose": "reach"
           },
           {
             "t": "person",
-            "x": 196,
-            "y": 118,
-            "c": "#3a3a4a",
+            "x": 204,
+            "y": 130,
+            "c": "#4a4a56",
+            "s": 1.2,
             "label": "Mr Graves",
-            "s": 1
+            "outfit": "suit",
+            "holding": "paper"
           },
           {
             "t": "person",
-            "x": 266,
-            "y": 118,
+            "x": 272,
+            "y": 128,
             "c": "#c8c8c8",
+            "s": 1.15,
             "label": "chant (lapsed)",
-            "s": 1,
             "dashed": true
           }
         ]
-      }
+      },
+      "tone": "#ece3c2"
     },
     {
       "id": 7,
@@ -381,49 +584,77 @@
         "jokes"
       ],
       "art": {
-        "sky": "#e9dfc0",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
+            "t": "sun",
+            "x": 286,
+            "y": 22
+          },
+          {
+            "t": "path",
+            "x": 52,
+            "y": 96,
+            "w": 90,
+            "h": 54
+          },
+          {
             "t": "crowd",
-            "x": 150,
-            "y": 112,
+            "x": 156,
+            "y": 100,
             "n": 10,
             "cols": 5,
             "gap": 16,
-            "scale": 0.8
+            "scale": 0.95
           },
           {
             "t": "person",
-            "x": 60,
-            "y": 120,
-            "c": "#d0644a",
+            "x": 56,
+            "y": 130,
+            "c": "#d8a898",
+            "s": 1.3,
             "label": "Tessie",
-            "s": 1.1
+            "outfit": "apron",
+            "pose": "fold"
           },
           {
             "t": "motion",
-            "x": 36,
+            "x": 28,
             "y": 100
           },
           {
             "t": "person",
-            "x": 110,
-            "y": 118,
+            "x": 112,
+            "y": 130,
             "c": "#a07f9a",
+            "s": 1.15,
             "label": "Mrs Delacroix",
-            "s": 0.9
+            "outfit": "apron"
           },
           {
             "t": "person",
-            "x": 278,
-            "y": 118,
-            "c": "#b0763a",
+            "x": 296,
+            "y": 130,
+            "c": "#f3efe6",
+            "s": 1.2,
             "label": "Mr Summers",
-            "s": 0.9
+            "build": "round",
+            "pose": "wave"
+          },
+          {
+            "t": "speech",
+            "x": 80,
+            "y": 62,
+            "s": "Clean forgot what day it was",
+            "w": 136
           }
         ]
-      }
+      },
+      "tone": "#e9dfc0"
     },
     {
       "id": 8,
@@ -437,48 +668,76 @@
         "tradition"
       ],
       "art": {
-        "sky": "#e6dbbb",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
+            "t": "sun",
+            "x": 292,
+            "y": 20
+          },
+          {
             "t": "person",
-            "x": 70,
-            "y": 118,
-            "c": "#5a7a6a",
+            "x": 54,
+            "y": 128,
+            "c": "#8a9a8a",
+            "s": 1.15,
             "label": "Mrs Dunbar",
-            "s": 1
+            "outfit": "apron"
           },
           {
             "t": "person",
-            "x": 150,
-            "y": 118,
-            "c": "#b0763a",
+            "x": 98,
+            "y": 134,
+            "c": "#7a8a9a",
+            "s": 1.3,
+            "label": "Horace",
+            "age": "child"
+          },
+          {
+            "t": "person",
+            "x": 162,
+            "y": 130,
+            "c": "#f3efe6",
+            "s": 1.25,
             "label": "Mr Summers",
-            "s": 1
-          },
-          {
-            "t": "list",
-            "x": 168,
-            "y": 82
+            "build": "round",
+            "holding": "paper",
+            "pose": "hold_r"
           },
           {
             "t": "person",
-            "x": 226,
-            "y": 118,
-            "c": "#6f8a99",
+            "x": 228,
+            "y": 130,
+            "c": "#6a8aa8",
+            "s": 1.3,
             "label": "Jack Watson",
-            "s": 1
+            "pose": "hand_up"
           },
           {
             "t": "person",
-            "x": 284,
-            "y": 120,
-            "c": "#8a7f72",
+            "x": 288,
+            "y": 130,
+            "c": "#6a5a4a",
+            "s": 1.15,
             "label": "Old Man Warner",
-            "s": 0.9
+            "age": "old",
+            "outfit": "suit",
+            "holding": "stick"
+          },
+          {
+            "t": "speech",
+            "x": 162,
+            "y": 58,
+            "s": "Wife draws for her husband",
+            "w": 130
           }
         ]
-      }
+      },
+      "tone": "#e6dbbb"
     },
     {
       "id": 9,
@@ -493,71 +752,101 @@
         "box"
       ],
       "art": {
-        "sky": "#dfd5b8",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
+          {
+            "t": "sun",
+            "x": 292,
+            "y": 20
+          },
+          {
+            "t": "crowd",
+            "x": 20,
+            "y": 98,
+            "n": 6,
+            "cols": 6,
+            "gap": 14,
+            "scale": 0.85,
+            "kind": "women"
+          },
           {
             "t": "boxstool",
             "x": 160,
-            "y": 112
+            "y": 110
           },
           {
             "t": "person",
-            "x": 40,
-            "y": 120,
-            "c": "#6f8a99",
-            "s": 0.8,
-            "slip": true
+            "x": 126,
+            "y": 130,
+            "c": "#f3efe6",
+            "s": 1.25,
+            "label": "Mr Summers",
+            "build": "round",
+            "pose": "wave"
           },
           {
             "t": "person",
-            "x": 78,
-            "y": 120,
+            "x": 36,
+            "y": 134,
+            "c": "#6a8aa8",
+            "s": 1.15,
+            "holding": "slip"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 134,
             "c": "#7d8f6b",
-            "s": 0.8,
-            "slip": true
-          },
-          {
-            "t": "person",
-            "x": 116,
-            "y": 120,
-            "c": "#a07f7f",
-            "s": 0.8,
-            "slip": true
+            "s": 1.15,
+            "holding": "slip"
           },
           {
             "t": "person",
             "x": 204,
-            "y": 120,
-            "c": "#b0976b",
-            "s": 0.8,
-            "slip": true
+            "y": 134,
+            "c": "#a88080",
+            "s": 1.15,
+            "holding": "slip"
           },
           {
             "t": "person",
-            "x": 242,
-            "y": 120,
-            "c": "#7a7aa0",
-            "s": 0.8,
-            "slip": true
+            "x": 238,
+            "y": 134,
+            "c": "#8a8a8a",
+            "s": 1.15,
+            "holding": "slip"
           },
           {
             "t": "person",
-            "x": 280,
-            "y": 120,
-            "c": "#8c7a6b",
-            "s": 0.8,
-            "slip": true
+            "x": 278,
+            "y": 132,
+            "c": "#8a7a6a",
+            "s": 1.2,
+            "label": "Mr Adams",
+            "outfit": "suit",
+            "holding": "slip"
+          },
+          {
+            "t": "speech",
+            "x": 126,
+            "y": 58,
+            "s": "Adams",
+            "w": 56
           },
           {
             "t": "text",
             "x": 160,
-            "y": 144,
+            "y": 14,
             "s": "Adams, Allen, Anderson ... Warner, Watson, Zanini",
             "anchor": "middle"
           }
         ]
-      }
+      },
+      "tone": "#dfd5b8"
     },
     {
       "id": 10,
@@ -571,47 +860,69 @@
         "tradition"
       ],
       "art": {
-        "sky": "#d8d0b8",
-        "ground": "#a9d18e",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
+            "t": "sun",
+            "x": 296,
+            "y": 20
+          },
+          {
             "t": "person",
-            "x": 120,
-            "y": 124,
+            "x": 104,
+            "y": 128,
             "c": "#6a5a4a",
+            "s": 1.35,
             "label": "Old Man Warner",
-            "s": 1.35
+            "age": "old",
+            "outfit": "suit",
+            "holding": "stick",
+            "build": "round"
           },
           {
             "t": "person",
-            "x": 196,
-            "y": 118,
+            "x": 190,
+            "y": 130,
             "c": "#7a6a5a",
+            "s": 1.2,
             "label": "Mr Adams",
-            "s": 1
+            "outfit": "suit"
           },
           {
             "t": "person",
-            "x": 236,
-            "y": 118,
+            "x": 240,
+            "y": 130,
             "c": "#b09ab0",
+            "s": 1.15,
             "label": "Mrs Adams",
-            "s": 1
+            "outfit": "dress"
+          },
+          {
+            "t": "speech",
+            "x": 104,
+            "y": 56,
+            "s": "Pack of crazy fools",
+            "w": 108
           },
           {
             "t": "text",
-            "x": 296,
-            "y": 70,
+            "x": 300,
+            "y": 62,
             "s": "north village",
             "anchor": "end"
           },
           {
             "t": "arrow",
-            "x": 296,
-            "y": 78
+            "x": 312,
+            "y": 80
           }
         ]
-      }
+      },
+      "tone": "#d8d0b8"
     },
     {
       "id": 11,
@@ -625,51 +936,71 @@
         "slips"
       ],
       "art": {
-        "sky": "#cfc8b4",
-        "ground": "#93b283",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
-            "t": "crowd",
-            "x": 18,
-            "y": 112,
-            "n": 6,
-            "cols": 3,
-            "gap": 16,
-            "scale": 0.8
+            "t": "sun",
+            "x": 296,
+            "y": 20
           },
           {
             "t": "crowd",
-            "x": 258,
-            "y": 112,
-            "n": 6,
-            "cols": 3,
-            "gap": 14,
-            "scale": 0.8
+            "x": 10,
+            "y": 104,
+            "n": 8,
+            "cols": 4,
+            "gap": 15,
+            "scale": 0.95
           },
           {
             "t": "person",
             "x": 150,
-            "y": 120,
+            "y": 130,
             "c": "#6a7a9a",
+            "s": 1.25,
             "label": "Bill",
-            "s": 1.1
+            "outfit": "shirt",
+            "holding": "slip_open"
           },
           {
             "t": "slipbig",
             "x": 150,
-            "y": 70,
+            "y": 64,
             "spot": true
           },
           {
             "t": "person",
-            "x": 210,
-            "y": 120,
-            "c": "#d0644a",
+            "x": 214,
+            "y": 130,
+            "c": "#d8a898",
+            "s": 1.25,
             "label": "Tessie",
-            "s": 1.1
+            "outfit": "apron",
+            "pose": "point"
+          },
+          {
+            "t": "person",
+            "x": 284,
+            "y": 130,
+            "c": "#f3efe6",
+            "s": 1.2,
+            "label": "Mr Summers",
+            "build": "round"
+          },
+          {
+            "t": "speech",
+            "x": 226,
+            "y": 56,
+            "s": "It wasn’t fair!",
+            "w": 96
           }
         ]
-      }
+      },
+      "tone": "#cfc8b4"
     },
     {
       "id": 12,
@@ -684,69 +1015,104 @@
         "box"
       ],
       "art": {
-        "sky": "#c4bfae",
-        "ground": "#86a276",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
-            "t": "slips",
-            "x": 120,
-            "y": 26,
-            "marks": [
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
+            "t": "sun",
+            "x": 296,
+            "y": 20
           },
           {
-            "t": "person",
-            "x": 70,
-            "y": 122,
-            "c": "#6a7a9a",
-            "label": "Bill",
-            "s": 1
-          },
-          {
-            "t": "person",
-            "x": 120,
-            "y": 122,
-            "c": "#d0644a",
-            "label": "Tessie",
-            "s": 1
-          },
-          {
-            "t": "person",
-            "x": 170,
-            "y": 122,
-            "c": "#7d8f6b",
-            "label": "Bill Jr.",
-            "s": 0.9
-          },
-          {
-            "t": "person",
-            "x": 214,
-            "y": 122,
-            "c": "#a07f9a",
-            "label": "Nancy",
-            "s": 0.85
-          },
-          {
-            "t": "person",
-            "x": 254,
-            "y": 124,
-            "c": "#b0976b",
-            "label": "Dave",
-            "s": 0.6
+            "t": "boxstool",
+            "x": 36,
+            "y": 112
           },
           {
             "t": "scatter",
-            "x": 280,
-            "y": 60,
+            "x": 120,
+            "y": 66,
             "n": 6
+          },
+          {
+            "t": "person",
+            "x": 84,
+            "y": 130,
+            "c": "#6a7a9a",
+            "s": 1.25,
+            "label": "Bill",
+            "pose": "reach"
+          },
+          {
+            "t": "person",
+            "x": 124,
+            "y": 130,
+            "c": "#d8a898",
+            "s": 1.25,
+            "label": "Tessie",
+            "outfit": "apron",
+            "pose": "back"
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 134,
+            "c": "#7d8f6b",
+            "s": 1.4,
+            "label": "Bill Jr.",
+            "age": "child"
+          },
+          {
+            "t": "person",
+            "x": 196,
+            "y": 134,
+            "c": "#a07f9a",
+            "s": 1.3,
+            "label": "Nancy",
+            "age": "child",
+            "outfit": "dress"
+          },
+          {
+            "t": "person",
+            "x": 226,
+            "y": 136,
+            "c": "#b0976b",
+            "s": 1.15,
+            "label": "Dave",
+            "age": "child"
+          },
+          {
+            "t": "person",
+            "x": 258,
+            "y": 130,
+            "c": "#4a4a56",
+            "s": 1.2,
+            "label": "Mr Graves",
+            "outfit": "suit",
+            "pose": "reach"
+          },
+          {
+            "t": "person",
+            "x": 298,
+            "y": 132,
+            "c": "#c8a0a0",
+            "s": 1.25,
+            "age": "child",
+            "outfit": "dress"
+          },
+          {
+            "t": "speech",
+            "x": 240,
+            "y": 60,
+            "s": "I hope it’s not Nancy",
+            "w": 112
           }
         ]
-      }
+      },
+      "tone": "#c4bfae"
     },
     {
       "id": 13,
@@ -760,73 +1126,81 @@
         "slips"
       ],
       "art": {
-        "sky": "#b4b1a6",
-        "ground": "#7d9570",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
-            "t": "slips",
-            "x": 0,
-            "y": 52,
-            "xs": [
-              40,
-              76,
-              112,
-              148,
-              238
-            ],
-            "marks": [
-              0,
-              0,
-              0,
-              0,
-              1
-            ],
-            "big": true,
-            "labels": [
-              "Dave",
-              "Nancy",
-              "Bill Jr.",
-              "Bill",
-              "Tessie"
-            ]
+            "t": "sun",
+            "x": 296,
+            "y": 20
           },
           {
             "t": "person",
-            "x": 53,
+            "x": 44,
+            "y": 130,
+            "c": "#4a4a56",
+            "s": 1.2,
+            "label": "Mr Graves",
+            "outfit": "suit",
+            "holding": "slip_open"
+          },
+          {
+            "t": "person",
+            "x": 84,
             "y": 136,
             "c": "#b0976b",
-            "s": 0.6
+            "s": 1.15,
+            "label": "Dave",
+            "age": "child"
           },
           {
             "t": "person",
-            "x": 89,
-            "y": 136,
+            "x": 124,
+            "y": 134,
             "c": "#a07f9a",
-            "s": 0.8
+            "s": 1.3,
+            "label": "Nancy",
+            "age": "child",
+            "outfit": "dress",
+            "holding": "slip_open",
+            "pose": "arms_up"
           },
           {
             "t": "person",
-            "x": 125,
-            "y": 136,
+            "x": 166,
+            "y": 134,
             "c": "#7d8f6b",
-            "s": 0.8
+            "s": 1.4,
+            "label": "Bill Jr.",
+            "age": "child",
+            "holding": "slip_open",
+            "pose": "arms_up"
           },
           {
             "t": "person",
-            "x": 161,
-            "y": 136,
+            "x": 210,
+            "y": 130,
             "c": "#6a7a9a",
-            "s": 0.9
+            "s": 1.25,
+            "label": "Bill",
+            "holding": "slip_open"
           },
           {
             "t": "person",
-            "x": 251,
-            "y": 136,
-            "c": "#d0644a",
-            "s": 1.0
+            "x": 284,
+            "y": 130,
+            "c": "#d8a898",
+            "s": 1.25,
+            "label": "Tessie",
+            "outfit": "apron",
+            "holding": "slip_spot"
           }
         ]
-      }
+      },
+      "tone": "#b4b1a6"
     },
     {
       "id": 14,
@@ -842,24 +1216,107 @@
         "tradition"
       ],
       "art": {
-        "sky": "#8d949a",
-        "ground": "#6f866a",
+        "sky": "#cfe6f2",
+        "ground": "#cdbf97",
+        "ground_type": "dirt",
+        "setting": "square",
+        "weather": "warm",
         "items": [
           {
-            "t": "stones",
-            "x": 30,
-            "y": 124,
-            "n": 16
+            "t": "sun",
+            "x": 296,
+            "y": 20
           },
           {
-            "t": "ring",
-            "x": 175,
+            "t": "stones",
+            "x": 20,
+            "y": 130,
+            "n": 20
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 134,
+            "c": "#6a8aa8",
+            "s": 1.2,
+            "age": "child",
+            "holding": "stone"
+          },
+          {
+            "t": "person",
+            "x": 112,
+            "y": 124,
+            "c": "#a07f9a",
+            "s": 1.2,
+            "label": "Mrs Delacroix",
+            "outfit": "dress",
+            "pose": "carry",
+            "holding": "bigstone"
+          },
+          {
+            "t": "person",
+            "x": 148,
+            "y": 136,
+            "c": "#8a9a8a",
+            "s": 1.15,
+            "label": "Mrs Dunbar",
+            "outfit": "apron",
+            "holding": "pebbles"
+          },
+          {
+            "t": "person",
+            "x": 176,
+            "y": 118,
+            "c": "#d8a898",
+            "s": 1.2,
+            "label": "Tessie",
+            "outfit": "apron",
+            "pose": "out"
+          },
+          {
+            "t": "person",
+            "x": 228,
+            "y": 136,
+            "c": "#7a6a5a",
+            "s": 1.2,
+            "label": "Steve Adams",
+            "outfit": "suit",
+            "holding": "stone"
+          },
+          {
+            "t": "person",
+            "x": 276,
+            "y": 136,
+            "c": "#9aa0b0",
+            "s": 1.15,
+            "label": "Mrs Graves",
+            "outfit": "dress",
+            "holding": "stone"
+          },
+          {
+            "t": "person",
+            "x": 300,
+            "y": 120,
+            "c": "#6a5a4a",
+            "s": 1.1,
+            "age": "old",
+            "outfit": "suit",
+            "pose": "wave",
+            "holding": "stick"
+          },
+          {
+            "t": "person",
+            "x": 214,
             "y": 112,
-            "n": 14,
-            "r": 52
+            "c": "#b0976b",
+            "s": 1.1,
+            "label": "little Davy",
+            "age": "child",
+            "holding": "pebbles"
           }
         ]
-      }
+      },
+      "tone": "#8d949a"
     }
   ],
   "motif_labels": {

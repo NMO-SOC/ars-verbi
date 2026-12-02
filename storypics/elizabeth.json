@@ -644,7 +644,7 @@
             "t": "speech",
             "x": 250,
             "y": 58,
-            "s": "we've saved tonight for you",
+            "s": "we're very anxious to see you",
             "w": 140
           }
         ]
@@ -700,10 +700,10 @@
           },
           {
             "t": "speech",
-            "x": 160,
+            "x": 165,
             "y": 56,
-            "s": "a dinner I can't break",
-            "w": 112
+            "s": "a dinner appointment I can't break",
+            "w": 170
           }
         ]
       }
@@ -810,8 +810,8 @@
             "t": "speech",
             "x": 100,
             "y": 54,
-            "s": "a quieter suit, like mine",
-            "w": 120
+            "s": "A suit would be fine",
+            "w": 108
           }
         ]
       }
