@@ -26,6 +26,7 @@ HTML/CSS/JS and can be served by any web server (IIS, Apache, nginx).
 |---|---|---|
 | fonts.googleapis.com / gstatic.com | Typefaces | Site falls back to system fonts, fully functional |
 | nmo.goatcounter.com | Anonymous page-view counts | Silently does nothing |
+| nmo-soc.github.io/soc-at-hanging-rock | The Appleyard Quest study game, linked from Study Tools and What's new | The link simply fails to open; nothing else on the site depends on it |
 
 The Exam Generator's JSZip library is bundled locally (`assets/vendor/`) — no
 CDN dependency.
