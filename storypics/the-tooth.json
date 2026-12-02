@@ -56,12 +56,12 @@
             "t": "person",
             "x": 100,
             "y": 126,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22",
-            "pose": "hold_r"
+            "outfit": "coat",
+            "hair": "#6a4a32",
+            "pose": "cover"
           },
           {
             "t": "person",
@@ -131,11 +131,11 @@
             "t": "person",
             "x": 190,
             "y": 126,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           },
           {
             "t": "person",
@@ -207,11 +207,11 @@
             "t": "person",
             "x": 70,
             "y": 128,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara, asleep",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22",
+            "outfit": "coat",
+            "hair": "#6a4a32",
             "pose": "sit"
           },
           {
@@ -259,11 +259,11 @@
             "t": "person",
             "x": 120,
             "y": 128,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22",
+            "outfit": "coat",
+            "hair": "#6a4a32",
             "pose": "sit"
           },
           {
@@ -317,11 +317,11 @@
             "t": "person",
             "x": 120,
             "y": 128,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22",
+            "outfit": "coat",
+            "hair": "#6a4a32",
             "pose": "sit"
           },
           {
@@ -405,11 +405,11 @@
             "t": "person",
             "x": 220,
             "y": 62,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara, at the window",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           }
         ],
         "weather": "night"
@@ -447,11 +447,11 @@
             "t": "person",
             "x": 110,
             "y": 128,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           },
           {
             "t": "person",
@@ -491,11 +491,11 @@
             "t": "person",
             "x": 70,
             "y": 126,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           },
           {
             "t": "person",
@@ -565,11 +565,11 @@
             "t": "person",
             "x": 256,
             "y": 128,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           }
         ]
       }
@@ -618,11 +618,11 @@
             "t": "person",
             "x": 240,
             "y": 128,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara, masked",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           },
           {
             "t": "rect",
@@ -702,11 +702,11 @@
             "t": "person",
             "x": 70,
             "y": 134,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara, running",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           },
           {
             "t": "person",
@@ -865,11 +865,11 @@
             "t": "person",
             "x": 270,
             "y": 130,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32"
           }
         ]
       }
@@ -899,11 +899,12 @@
             "t": "person",
             "x": 120,
             "y": 122,
-            "c": "#9a6a7a",
+            "c": "#5a5a62",
             "label": "Clara",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#6a4a32",
+            "pose": "reach"
           },
           {
             "t": "person",
@@ -913,7 +914,8 @@
             "label": "Jim",
             "s": 1.35,
             "outfit": "suit",
-            "build": null
+            "build": null,
+            "pose": "reach"
           },
           {
             "t": "text",

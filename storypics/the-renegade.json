@@ -198,32 +198,38 @@
           },
           {
             "t": "person",
-            "x": 98,
+            "x": 90,
             "y": 128,
             "c": "#c8a88a",
             "label": "Mrs Walpole",
             "s": 1.2,
-            "outfit": "apron"
-          },
-          {
-            "t": "dog",
-            "x": 200,
-            "y": 128,
-            "s": 1.2
-          },
-          {
-            "t": "text",
-            "x": 200,
-            "y": 144,
-            "s": "Lady",
-            "anchor": "middle"
+            "outfit": "apron",
+            "pose": "hold_r",
+            "holding": "cup"
           },
           {
             "t": "speech",
-            "x": 220,
+            "x": 250,
             "y": 56,
             "s": "Brown-and-black hound?",
-            "w": 120
+            "w": 130
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 130,
+            "c": "#c8c8c8",
+            "s": 1.2,
+            "label": "the caller, on the party line",
+            "outfit": "dress",
+            "dashed": true
+          },
+          {
+            "t": "text",
+            "x": 60,
+            "y": 46,
+            "s": "Lady is out of the house",
+            "anchor": "middle"
           }
         ]
       }
@@ -344,7 +350,8 @@
             "c": "#c8a88a",
             "label": "Mrs Walpole",
             "s": 1.2,
-            "outfit": "apron"
+            "outfit": "apron",
+            "hat": "#b8a07a"
           },
           {
             "t": "speech",
@@ -396,7 +403,8 @@
             "c": "#c8a88a",
             "label": "Mrs Walpole",
             "s": 1.2,
-            "outfit": "apron"
+            "outfit": "apron",
+            "hat": "#b8a07a"
           },
           {
             "t": "speech",
@@ -455,7 +463,8 @@
             "c": "#c8a88a",
             "label": "Mrs Walpole",
             "s": 1.2,
-            "outfit": "apron"
+            "outfit": "apron",
+            "hat": "#b8a07a"
           },
           {
             "t": "speech",
@@ -508,9 +517,11 @@
             "t": "person",
             "x": 56,
             "y": 126,
-            "c": "#8c6f9a",
-            "label": "faint",
-            "s": 1.1
+            "c": "#c8a88a",
+            "label": "Mrs Walpole, faint",
+            "s": 1.2,
+            "hat": "#b8a07a",
+            "outfit": "apron"
           }
         ]
       }
@@ -617,7 +628,8 @@
             "c": "#6f8a99",
             "label": "Jack",
             "s": 1.3,
-            "age": "child"
+            "age": "child",
+            "pose": "sit"
           },
           {
             "t": "person",
@@ -626,7 +638,8 @@
             "c": "#a07f9a",
             "label": "Judy",
             "s": 1.3,
-            "age": "child"
+            "age": "child",
+            "pose": "sit"
           },
           {
             "t": "dog",
@@ -638,10 +651,12 @@
             "t": "person",
             "x": 276,
             "y": 130,
-            "c": "#d9d4c8",
-            "label": "their mother",
-            "s": 1,
-            "dashed": true
+            "c": "#c8a88a",
+            "label": "Mrs Walpole",
+            "s": 1.2,
+            "outfit": "apron",
+            "pose": "hold_r",
+            "holding": "plate"
           },
           {
             "t": "text",

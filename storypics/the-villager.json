@@ -67,10 +67,10 @@
             "t": "person",
             "x": 54,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22",
             "pose": "sit"
           }
@@ -172,10 +172,10 @@
             "t": "person",
             "x": 64,
             "y": 124,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           }
         ]
@@ -238,10 +238,10 @@
             "t": "person",
             "x": 270,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           }
         ]
@@ -314,6 +314,17 @@
             "y": 130,
             "s": "her beige and off-white",
             "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 132,
+            "c": "#8a8a90",
+            "s": 1.2,
+            "label": "Miss Clarence",
+            "outfit": "coat",
+            "hair": "#3a2a22",
+            "pose": "sit"
           }
         ]
       }
@@ -376,10 +387,10 @@
             "t": "person",
             "x": 276,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           }
         ]
@@ -417,20 +428,30 @@
           },
           {
             "t": "person",
-            "x": 78,
+            "x": 70,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#3a2a22",
+            "pose": "hold_r"
           },
           {
             "t": "speech",
-            "x": 214,
+            "x": 226,
             "y": 62,
             "s": "I've got this chance to go to Paris",
             "w": 170
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 118,
+            "c": "#c8c8c8",
+            "s": 1.1,
+            "label": "Artie Roberts, on the phone",
+            "dashed": true
           }
         ]
       }
@@ -465,10 +486,10 @@
             "t": "person",
             "x": 170,
             "y": 126,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22",
             "pose": "arms_up"
           },
@@ -533,10 +554,10 @@
             "t": "person",
             "x": 108,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
@@ -577,10 +598,10 @@
             "t": "person",
             "x": 90,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "Miss Clarence",
             "s": 1.2,
-            "outfit": "dress",
+            "outfit": "coat",
             "hair": "#3a2a22"
           },
           {
@@ -657,11 +678,12 @@
             "t": "person",
             "x": 250,
             "y": 128,
-            "c": "#6a7a8a",
+            "c": "#8a8a90",
             "label": "her shoulders ached",
             "s": 1.2,
-            "outfit": "dress",
-            "hair": "#3a2a22"
+            "outfit": "coat",
+            "hair": "#3a2a22",
+            "holding": "book"
           }
         ]
       }
