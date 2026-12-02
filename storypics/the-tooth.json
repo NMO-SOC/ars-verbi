@@ -1,0 +1,964 @@
+{
+  "slug": "the-tooth",
+  "title": "The Tooth",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "Includes a tooth extraction under anaesthetic. The pictures show none of it.",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "ordinary",
+    "high": "unmoored",
+    "axis": "one night and one day, to New York and back to the street",
+    "note": "The numbers are the scenes below. Clara's grip on her ordinary self loosens steadily, and the last scene is left open: is it escape or collapse?"
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "Midnight",
+      "title": "At the bus station",
+      "caption": "A blue-and-silver bus waits at the curb in a small town at midnight. Clara Spencer, her jaw swollen, holds her husband's arm. She is going to New York to have her tooth seen to. She feels light-headed from codeine, whisky and not eating. He tells her it is only a toothache, and says he is glad a New York dentist will take care of it, not the 'butcher' up here. Clara says she feels as if she were all tooth.",
+      "quote": "I just feel as if I were all tooth.",
+      "look": "Setting and character: she is being sent, advised and reassured, and she has already started to feel strange.",
+      "mood": 2,
+      "motifs": [
+        "tooth",
+        "bus"
+      ],
+      "art": {
+        "sky": "#1f2a44",
+        "ground": "#2b2f38",
+        "items": [
+          {
+            "t": "bus",
+            "x": 150,
+            "y": 96,
+            "w": 150,
+            "c": "#7c9ab8"
+          },
+          {
+            "t": "rect",
+            "x": 24,
+            "y": 70,
+            "w": 40,
+            "h": 26,
+            "c": "#f4e3a8"
+          },
+          {
+            "t": "text",
+            "x": 56,
+            "y": 112,
+            "s": "ticket office, one lamp",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 100,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 138,
+            "y": 126,
+            "c": "#6a7a8a",
+            "label": "her husband",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Midnight",
+      "title": "A list for the household",
+      "caption": "Clara runs through her instructions. Mrs Lang will come in the morning to make breakfast and will look after the baby, and Johnny need not go to school if things are too mixed up. There is the grocery order, cold tongue for lunch, and the cleaner at four, who is to get her husband's brown suit with the pockets emptied. She has to leave a note for the milkman asking for eggs. Her husband tells her to wire or call if she needs more money.",
+      "quote": "Leave a note telling him we want eggs.",
+      "look": "Detail: she is handing over her whole day in a list. Notice how much of it is about other people.",
+      "mood": 2,
+      "motifs": [
+        "tooth"
+      ],
+      "art": {
+        "sky": "#1f2a44",
+        "ground": "#2b2f38",
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 24,
+            "w": 130,
+            "h": 62,
+            "c": "#fffef6"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 38,
+            "s": "Mrs Lang: breakfast, the baby",
+            "anchor": "start"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 50,
+            "s": "grocery order, cold tongue",
+            "anchor": "start"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 62,
+            "s": "the cleaner: brown suit",
+            "anchor": "start"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 74,
+            "s": "milkman: a note for eggs",
+            "anchor": "start"
+          },
+          {
+            "t": "person",
+            "x": 190,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 126,
+            "c": "#6a7a8a",
+            "label": "her husband",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Night",
+      "title": "On the bus",
+      "caption": "Clara sits at the back of the nearly empty bus, at the window where her husband waits, and waves. The familiar street slips past, strange and dark. She notices that she has dressed in a rush: old stockings with a run and a hole in the toe, the old lipstick. She checks her codeine tablets and presses her tongue on the tooth. A sleeping pill draws her under, and she falls asleep without saying good-bye to the town.",
+      "quote": "fell asleep without saying good-bye to the town",
+      "look": "Imagery: the bus is a space between places. Look for the 'thin line of lights' that holds the passengers together.",
+      "mood": 3,
+      "motifs": [
+        "bus",
+        "tooth"
+      ],
+      "art": {
+        "sky": "#2b3350",
+        "ground": "#38384a",
+        "horizon": 104,
+        "items": [
+          {
+            "t": "rect",
+            "x": 0,
+            "y": 30,
+            "w": 320,
+            "h": 2,
+            "c": "#f4e3a8"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 24,
+            "s": "a thin thread of lights",
+            "anchor": "middle"
+          },
+          {
+            "t": "window",
+            "x": 40,
+            "y": 48,
+            "w": 50,
+            "h": 30
+          },
+          {
+            "t": "window",
+            "x": 130,
+            "y": 48,
+            "w": 50,
+            "h": 30
+          },
+          {
+            "t": "window",
+            "x": 220,
+            "y": 48,
+            "w": 50,
+            "h": 30
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Clara, asleep",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 276,
+            "y": 112,
+            "c": "#6a7a8a",
+            "label": "the driver, far away",
+            "s": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "In the night",
+      "title": "A man in a blue suit",
+      "caption": "The bus stops at an all-night restaurant. Half asleep, Clara finds a seat at the counter and someone sits next to her and asks if she is travelling far. He is tall, in a blue suit, and she cannot focus on more. He points to a cup of coffee in front of her and tells her to drink it quickly. He talks in a soft musical voice about places farther than Samarkand, with waves ringing on the shore like bells.",
+      "quote": "Even farther than Samarkand",
+      "look": "Dream logic: a stranger appears just as she is least able to question him. Remember the blue suit.",
+      "mood": 4,
+      "motifs": [
+        "jim"
+      ],
+      "art": {
+        "sky": "#e2d8bc",
+        "ground": "#a89a78",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 108,
+            "w": 140
+          },
+          {
+            "t": "cup",
+            "x": 150,
+            "y": 108
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 196,
+            "y": 132,
+            "c": "#3a5a9a",
+            "label": "a man in a blue suit",
+            "s": 1.25
+          },
+          {
+            "t": "speech",
+            "x": 196,
+            "y": 64,
+            "s": "farther than Samarkand",
+            "w": 124
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "In the night",
+      "title": "My name is Jim",
+      "caption": "Back on the bus the strange man sits beside her. In the dark, the lights from the restaurant are so glaring she closes her eyes. He talks on: flutes all night, stars as big as the moon, nothing to do all day but lie under the trees. Only the thin thread of lights along the ceiling joins her at the back to the driver at the front. Then he says his name is Jim.",
+      "quote": "My name is Jim",
+      "look": "Voice: Jim speaks in short pictures. Notice that Clara never answers him in his own terms.",
+      "mood": 4,
+      "motifs": [
+        "jim",
+        "bus"
+      ],
+      "art": {
+        "sky": "#2b3350",
+        "ground": "#38384a",
+        "horizon": 104,
+        "items": [
+          {
+            "t": "rect",
+            "x": 0,
+            "y": 30,
+            "w": 320,
+            "h": 2,
+            "c": "#f4e3a8"
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 132,
+            "c": "#3a5a9a",
+            "label": "Jim",
+            "s": 1.25
+          },
+          {
+            "t": "speech",
+            "x": 190,
+            "y": 70,
+            "s": "My name is Jim",
+            "w": 90
+          },
+          {
+            "t": "person",
+            "x": 292,
+            "y": 112,
+            "c": "#6a7a8a",
+            "label": "driver",
+            "s": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "In the night",
+      "title": "The codeine left behind",
+      "caption": "The bus stops again and again. Each time Jim brings her to the restaurant and gets her coffee. She takes two codeine pills from her bottle while he watches. At the last stop she hurries back to the bus with Jim holding her arm, and realises as it starts moving that she has left the bottle on the restaurant table. She is now at the mercy of her tooth. She puts her head on his shoulder.",
+      "quote": "she had left her bottle of codeine pills sitting on the table in the restaurant",
+      "look": "A small detail with a big effect: she has lost her relief, and leans on Jim instead.",
+      "mood": 5,
+      "motifs": [
+        "tooth",
+        "jim"
+      ],
+      "art": {
+        "sky": "#e2d8bc",
+        "ground": "#a89a78",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 40,
+            "y": 108,
+            "w": 100
+          },
+          {
+            "t": "rect",
+            "x": 80,
+            "y": 98,
+            "w": 8,
+            "h": 10,
+            "c": "#e8a030"
+          },
+          {
+            "t": "text",
+            "x": 84,
+            "y": 126,
+            "s": "the codeine, left behind",
+            "anchor": "middle"
+          },
+          {
+            "t": "bus",
+            "x": 170,
+            "y": 98,
+            "w": 130,
+            "c": "#7c9ab8"
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 62,
+            "c": "#a07f9a",
+            "label": "Clara, at the window",
+            "s": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "5:15 a.m.",
+      "title": "New York: I'll watch out for you",
+      "caption": "They stand together in New York, in the bus station. A woman passing says they are on time, it is five-fifteen. Clara says she is going to the dentist. Jim says he knows, and that he will watch out for her. He goes away, although she does not see him go. She watches for his blue suit going through the door and there is nothing. She thinks she ought to have thanked him.",
+      "quote": "I'll watch out for you.",
+      "look": "Ambiguity: the story never confirms that Jim is real. Notice how he leaves without being seen to leave.",
+      "mood": 5,
+      "motifs": [
+        "jim"
+      ],
+      "art": {
+        "sky": "#d8d4c8",
+        "ground": "#98948a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "clock",
+            "x": 160,
+            "y": 34
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 52,
+            "s": "5:15",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 110,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 132,
+            "c": "#d0d8e8",
+            "label": "Jim, gone?",
+            "s": 1.25,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 200,
+            "y": 70,
+            "s": "I'll watch out for you",
+            "w": 110
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Morning",
+      "title": "A handful of pearls",
+      "caption": "Clara sleeps on a bench in the station, and later, on the escalator, someone touches her arm. It is Jim, telling her the grass is so green and so soft and the water of the river so cool. She steps away from him and thinks people are looking at her. Waiting at a corner for the light, she sees Jim come swiftly up to her and away again. 'Look,' he says as he passes, and holds out a handful of pearls.",
+      "quote": "he held out a handful of pearls",
+      "look": "Imagery: the pearls are the first thing from his world that she can see. Notice how brief it is.",
+      "mood": 5,
+      "motifs": [
+        "jim"
+      ],
+      "art": {
+        "sky": "#dfe4e6",
+        "ground": "#a9a69a",
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 128,
+            "c": "#3a5a9a",
+            "label": "Jim, passing",
+            "s": 1.2
+          },
+          {
+            "t": "pearls",
+            "x": 190,
+            "y": 84,
+            "n": 9
+          },
+          {
+            "t": "text",
+            "x": 200,
+            "y": 70,
+            "s": "'Look'",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Morning",
+      "title": "The dentist: 'Extraction'",
+      "caption": "At the dentist's office a clean white nurse brings her straight in. The X-ray is taken and the dentist says 'Extraction', regretfully. Her tooth, which brought her here unerringly, seems the only part of her to have any identity: a creature to be recorded and examined, with her as its unwilling vehicle. The dentist gives her a slip marked 'Lower molar; extraction' and sends her to a surgeon. He smiles at the end, showing full white teeth, all in perfect control.",
+      "quote": "the only part of her to have any identity",
+      "look": "Symbol: she has become 'the bearer of her tooth'. Notice how the staff talk about the tooth, not about her.",
+      "mood": 6,
+      "motifs": [
+        "tooth"
+      ],
+      "art": {
+        "sky": "#f2f0ea",
+        "ground": "#d8d4c8",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "tooth",
+            "x": 160,
+            "y": 70,
+            "s": 2.2
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 100,
+            "s": "'Lower molar; extraction'",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 128,
+            "c": "#f4f4f4",
+            "label": "the dentist",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 256,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.05
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "Late morning",
+      "title": "The surgeon's office",
+      "caption": "A taxi takes her to a building lined with medical signs. On the seventh floor a nurse behind a glass window looks at her as if she were two teeth in arrears. She is passed through corridors to a cubicle and left to wait, over an hour. In the chair she asks if it will hurt, and the dentist says they could not stay in business if they hurt people. He tells her only to watch what she says while she is asleep. A rubber mask goes over her face.",
+      "quote": "we couldn't stay in business if we hurt people",
+      "look": "Tone: a bright, bank-like efficiency. Notice the joke about her secrets.",
+      "mood": 7,
+      "motifs": [
+        "tooth"
+      ],
+      "art": {
+        "sky": "#eeeae0",
+        "ground": "#cfc8b8",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 56,
+            "w": 70,
+            "h": 40,
+            "c": "#d8dce0"
+          },
+          {
+            "t": "text",
+            "x": 55,
+            "y": 108,
+            "s": "the nurse's window",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#f4f4f4",
+            "label": "the dentist",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 240,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Clara, masked",
+            "s": 1.05
+          },
+          {
+            "t": "rect",
+            "x": 233,
+            "y": 100,
+            "w": 14,
+            "h": 8,
+            "c": "#8a8a90"
+          },
+          {
+            "t": "speech",
+            "x": 160,
+            "y": 66,
+            "s": "We couldn't stay in business",
+            "w": 140
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "Under the anaesthetic",
+      "title": "A hallway of doors",
+      "caption": "As the mask goes on, things get far away. She hears whirling, deafening music and runs as fast as she can down a long, horribly clear hallway with doors on both sides. At the end is Jim, holding out his hands and laughing. She says she is not afraid. Someone takes her arm and pulls her through a door, and she wakes with the dentist looking down at her and a mouth full of blood. 'Why did you pull me back?' she says. 'I wanted to go on.'",
+      "quote": "Why did you pull me back?",
+      "look": "Dream sequence: she runs toward Jim, and the real world pulls her away. Note what she says when she comes to.",
+      "mood": 8,
+      "motifs": [
+        "jim"
+      ],
+      "art": {
+        "sky": "#e8e4d8",
+        "ground": "#bcb4a0",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 40,
+            "y": 100,
+            "w": 18,
+            "h": 48,
+            "c": "#7a5230"
+          },
+          {
+            "t": "door",
+            "x": 80,
+            "y": 100,
+            "w": 18,
+            "h": 48,
+            "c": "#7a5230"
+          },
+          {
+            "t": "door",
+            "x": 120,
+            "y": 100,
+            "w": 18,
+            "h": 48,
+            "c": "#7a5230"
+          },
+          {
+            "t": "door",
+            "x": 200,
+            "y": 100,
+            "w": 18,
+            "h": 48,
+            "c": "#7a5230"
+          },
+          {
+            "t": "door",
+            "x": 240,
+            "y": 100,
+            "w": 18,
+            "h": 48,
+            "c": "#7a5230"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 134,
+            "c": "#a07f9a",
+            "label": "Clara, running",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 290,
+            "y": 132,
+            "c": "#3a5a9a",
+            "label": "Jim",
+            "s": 0.9
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 44,
+            "s": "whirling, deafening music",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "time": "Afterwards",
+      "title": "Which face is mine?",
+      "caption": "She goes into the ladies' room, splashes her face and sees a crowd of strangers in the mirror. She realises with a stinging shock that she has no idea which face is hers. There is a creamy chinless face with bright blond hair, a sharp face under a red hat, a colourless anxious face with brown hair pulled back, a square rosy one. She hopes she is not the blonde. She is the pale, anxious one, and is indignant: it is not fair, they gave her no time to choose.",
+      "quote": "you'd think my own face would know me",
+      "look": "The central moment: identity is something she has to work out. Count how many times she compares faces.",
+      "mood": 9,
+      "motifs": [
+        "identity"
+      ],
+      "art": {
+        "sky": "#e6ebee",
+        "ground": "#bcc4c6",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 24,
+            "w": 280,
+            "h": 62,
+            "c": "#f4f9fb"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#e8d890",
+            "label": "blonde",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 128,
+            "c": "#c0392b",
+            "label": "red hat",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 190,
+            "y": 128,
+            "c": "#9c7a60",
+            "label": "square, rosy",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 128,
+            "c": "#d9d4c8",
+            "label": "pale and anxious: me?",
+            "s": 1.05,
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "time": "Afterwards",
+      "title": "The barrette and the pin",
+      "caption": "She unfastens the wide barrette and finds the name 'Clara' engraved on it. She drops it into the ashstand with a clang. She empties her pocketbook onto her lap: a plain handkerchief, a compact with an unused rouge compartment, an almost-finished rose lipstick, a comb, cigarettes, a purse with ninety-seven cents and a wallet with nineteen dollars. There are no papers, no address book, no identification. She takes off the blue plastic letter C pin and drops that in the ashstand too. Then she takes off her ruined stockings, and paints herself a red mouth and pink cheeks.",
+      "quote": "no papers, no address book, no identification",
+      "look": "Symbols of self: the name and the letter go into the ashtray. Notice she is not distressed by it, only practical.",
+      "mood": 9,
+      "motifs": [
+        "identity"
+      ],
+      "art": {
+        "sky": "#e6ebee",
+        "ground": "#bcc4c6",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 40,
+            "y": 60,
+            "w": 36,
+            "h": 38,
+            "c": "#5a5a60"
+          },
+          {
+            "t": "text",
+            "x": 58,
+            "y": 112,
+            "s": "ashstand",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 46,
+            "y": 50,
+            "w": 24,
+            "h": 5,
+            "c": "#c0c0c8"
+          },
+          {
+            "t": "text",
+            "x": 58,
+            "y": 44,
+            "s": "barrette: Clara; pin: C",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 70,
+            "w": 56,
+            "h": 28,
+            "c": "#b8b0a0"
+          },
+          {
+            "t": "text",
+            "x": 178,
+            "y": 112,
+            "s": "pocketbook: 97 cents, $19",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 178,
+            "y": 124,
+            "s": "no papers, no keys, no name",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 130,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.05
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "time": "The end",
+      "title": "Barefoot in the sand",
+      "caption": "Clara puts the stockings in the wastebasket and goes barelegged to the elevator and out into the street. After a few minutes Jim comes out of the crowd and takes her hand. Somewhere behind her is her bottle of codeine pills, and upstairs in the ladies' room is the little slip headed 'Extraction'. Seven floors below, her hair down and her hand in Jim's, she runs barefoot through hot sand.",
+      "quote": "she ran barefoot through hot sand",
+      "look": "The ending: the setting stays New York, but the language moves to Jim's world. Is it escape or collapse? The story does not say.",
+      "mood": 10,
+      "motifs": [
+        "jim",
+        "identity"
+      ],
+      "art": {
+        "sky": "#f4e8b0",
+        "ground": "#f2dca0",
+        "items": [
+          {
+            "t": "sun",
+            "x": 260,
+            "y": 34
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 122,
+            "c": "#a07f9a",
+            "label": "Clara",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 124,
+            "c": "#3a5a9a",
+            "label": "Jim",
+            "s": 1.25
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 149,
+            "s": "hand in hand, barefoot in hot sand",
+            "anchor": "middle"
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "tooth": "The tooth",
+    "bus": "The bus and the thread of lights",
+    "jim": "Jim and the blue suit",
+    "identity": "Names and faces"
+  },
+  "characters": [
+    {
+      "name": "Clara Spencer",
+      "group": "The woman",
+      "facts": "Travelling overnight to New York for a tooth. Dazed by codeine, whisky and a sleeping pill. Loses her sense of who she is over a single day.",
+      "notice": "The title belongs to her tooth, not her."
+    },
+    {
+      "name": "Her husband",
+      "group": "At home",
+      "facts": "Sees her onto the bus, tells her it is only a toothache, and is sure the New York dentist will fix it.",
+      "notice": "His reassurances come in a 'weighty' voice."
+    },
+    {
+      "name": "Jim",
+      "group": "The stranger",
+      "facts": "Tall, in a blue suit. Sits next to her on the bus, talks of faraway places, and appears again in New York. May or may not be real.",
+      "notice": "Appears when she is half asleep and vanishes when others appear."
+    },
+    {
+      "name": "The dentists and the nurses",
+      "group": "The professionals",
+      "facts": "A first dentist who says 'Extraction' and a surgeon-dentist who says they could not stay in business if they hurt people. Their nurses are efficient and bright.",
+      "notice": "They speak about the tooth, not the person."
+    },
+    {
+      "name": "The bus driver",
+      "group": "The journey",
+      "facts": "Asks for her ticket at a red light and says he is coming back by bus.",
+      "notice": "A thin thread of lights joins her to him."
+    }
+  ],
+  "compare": {
+    "title": "Jim's world and Clara's world",
+    "left": {
+      "head": "What Jim talks about",
+      "items": [
+        "Places farther than Samarkand, and waves ringing like bells",
+        "Flutes all night, stars as big as the moon",
+        "Nothing to do all day but lie under the trees",
+        "Sand so white it looks like snow, hot under your feet",
+        "Grass so green and so soft, the river cool"
+      ]
+    },
+    "right": {
+      "head": "What Clara goes through",
+      "items": [
+        "A bus station, a bus, and all-night restaurants",
+        "A dentist's office with an X-ray and a slip of paper",
+        "A surgeon's office, a rubber mask, a mouth full of blood",
+        "A ladies' room, a mirror, and a faceless crowd",
+        "A pocketbook with no papers, and a tooth that is gone"
+      ]
+    },
+    "note": "The two lists never overlap, until the ending puts one inside the other."
+  },
+  "route": {
+    "title": "Clara's journey",
+    "stops": [
+      {
+        "label": "Bus station, midnight",
+        "note": "She says goodbye to her husband."
+      },
+      {
+        "label": "The night bus",
+        "note": "Sleep and restaurant stops; Jim sits beside her."
+      },
+      {
+        "label": "New York, 5:15",
+        "note": "Jim says he will watch out for her."
+      },
+      {
+        "label": "First dentist",
+        "note": "An X-ray and a slip: 'Extraction'."
+      },
+      {
+        "label": "Surgeon's office",
+        "note": "Seventh floor; the mask; the dream."
+      },
+      {
+        "label": "Ladies' room",
+        "note": "The mirror; the barrette and the pin."
+      },
+      {
+        "label": "The street",
+        "note": "Jim takes her hand; hot sand."
+      }
+    ]
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

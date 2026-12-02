@@ -1,0 +1,552 @@
+{
+  "slug": "the-witch",
+  "title": "The Witch",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "Includes a violent story told aloud by a stranger to a small child. The pictures are abstract and show none of it.",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "ordinary",
+    "high": "disturbing",
+    "axis": "one train journey",
+    "note": "The numbers are the scenes below. The story stays calm on the surface for most of its length, and the disturbing turn comes in a single scene."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "On the train",
+      "title": "An almost empty coach",
+      "caption": "The coach is so nearly empty that the little boy has a seat to himself. His mother sits across the aisle with his baby sister, who is strapped securely into her seat with a piece of toast in one hand and a rattle in the other. The boy looks out of the window, eating a cookie, and tells himself and his mother what he sees: a river, a bridge, a cow.",
+      "quote": "This is a river and we're on it.",
+      "look": "Setting: an ordinary, safe, bored journey. Notice how little the mother needs to look up.",
+      "mood": 1,
+      "motifs": [
+        "window",
+        "strap"
+      ],
+      "art": {
+        "sky": "#e4dfd2",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "window",
+            "x": 30,
+            "y": 28,
+            "w": 52,
+            "h": 34
+          },
+          {
+            "t": "window",
+            "x": 120,
+            "y": 28,
+            "w": 52,
+            "h": 34
+          },
+          {
+            "t": "window",
+            "x": 210,
+            "y": 28,
+            "w": 52,
+            "h": 34
+          },
+          {
+            "t": "person",
+            "x": 56,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 178,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "his mother",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 238,
+            "y": 128,
+            "c": "#b0976b",
+            "label": "baby, strapped in",
+            "s": 0.55
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "On the train",
+      "title": "A witch outside the window",
+      "caption": "When the baby falls sideways and bangs her head, the boy runs across to pet her feet and beg her not to cry, and his mother gives him a lollipop. Back at the window he tells her he saw a witch outside. He tells himself that the witch came and said she would eat him up, and that he told her no and chased her away. His mother answers 'Fine' without really listening.",
+      "quote": "a big old ugly old bad old witch",
+      "look": "Foreshadowing: the witch exists only in the boy's head, until a man appears just after.",
+      "mood": 2,
+      "motifs": [
+        "window",
+        "lollipop"
+      ],
+      "art": {
+        "sky": "#e4dfd2",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "window",
+            "x": 40,
+            "y": 24,
+            "w": 70,
+            "h": 44
+          },
+          {
+            "t": "person",
+            "x": 62,
+            "y": 54,
+            "c": "#d9d4c8",
+            "label": "the witch (in his head)",
+            "s": 0.6,
+            "dashed": true
+          },
+          {
+            "t": "person",
+            "x": 80,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "his mother: 'Fine'",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "A stranger arrives",
+      "title": "Hello yourself, son",
+      "caption": "An elderly man with a pleasant face and white hair comes in from the outside door, carrying a cigar. The boy says hello and the man says it back. He asks what the boy is looking for out of the window. 'Witches,' says the boy, 'bad old mean witches.' The man asks if he has found many.",
+      "quote": "Hello yourself, son.",
+      "look": "Characterisation: the man is friendly, ordinary and a little formal. Nothing about him warns the reader.",
+      "mood": 2,
+      "motifs": [
+        "window"
+      ],
+      "art": {
+        "sky": "#e4dfd2",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "door",
+            "x": 270,
+            "y": 134,
+            "w": 28,
+            "h": 60
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 134,
+            "c": "#3a4a6a",
+            "label": "the man",
+            "s": 1.25
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 40,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "his mother",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "A stranger arrives",
+      "title": "Twenty-six, and Mr Jesus",
+      "caption": "The man asks the boy how old he is. The boy says he is twenty-six, with a few more invented numbers, and his mother corrects him: he is four. Asked his name, the boy says Mr Jesus, and his mother says Johnny with a deep frown. The boy says his baby sister is twelve and a half. The man asks if he loves his sister, and sits down next to him.",
+      "quote": "Twenty-six. Eight hunnerd and forty eighty.",
+      "look": "Voice: the boy plays at being grown up. Notice that the mother only corrects, and does not ask who the man is.",
+      "mood": 3,
+      "motifs": [
+        "window"
+      ],
+      "art": {
+        "sky": "#e4dfd2",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "mother: 'Four.'",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Johnny",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 134,
+            "c": "#3a4a6a",
+            "label": "the man",
+            "s": 1.25
+          },
+          {
+            "t": "speech",
+            "x": 150,
+            "y": 70,
+            "s": "Twenty-six",
+            "w": 72
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "The man sits",
+      "title": "Shall I tell you about my little sister?",
+      "caption": "The man sits down next to the little boy. The mother looks up anxiously, then, since he is only talking, goes peacefully back to her book. 'Tell me about your sister,' the boy says. 'Was she a witch?' 'Maybe,' the man says, and the boy laughs excitedly.",
+      "quote": "shall I tell you about my little sister?",
+      "look": "Turning point: the mother relaxes at the moment she should not. Watch what she looks at.",
+      "mood": 4,
+      "motifs": [
+        "window"
+      ],
+      "art": {
+        "sky": "#e4dfd2",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "person",
+            "x": 130,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 172,
+            "y": 132,
+            "c": "#3a4a6a",
+            "label": "the man",
+            "s": 1.25
+          },
+          {
+            "t": "person",
+            "x": 50,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "back to her book",
+            "s": 1.05
+          },
+          {
+            "t": "rect",
+            "x": 64,
+            "y": 108,
+            "w": 16,
+            "h": 10,
+            "c": "#5a6a8a"
+          },
+          {
+            "t": "speech",
+            "x": 190,
+            "y": 60,
+            "s": "Was she a witch? Maybe.",
+            "w": 130
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "The story",
+      "title": "The man's story",
+      "caption": "The man tells a story about his own little sister. He says that he loved her more than anything, and then describes killing her, in detail. The boy nods at every word and asks eagerly whether he cut her all in pieces. The mother turns around, her smile fading, and starts to speak, but the baby falls over just then and by the time she has set her up the man is still going. The story ends with the sister's head in a cage with a bear.",
+      "quote": "Did you cut her all in pieces?",
+      "look": "Contrast: the horror is told in a fairy-tale voice, and the child answers with excitement, not fear.",
+      "mood": 8,
+      "motifs": [
+        "strap",
+        "window"
+      ],
+      "art": {
+        "sky": "#cfc9bd",
+        "ground": "#7a6c58",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "person",
+            "x": 110,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy: eager",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 132,
+            "c": "#3a4a6a",
+            "label": "the man: calm",
+            "s": 1.25
+          },
+          {
+            "t": "person",
+            "x": 44,
+            "y": 128,
+            "c": "#d9d4c8",
+            "label": "the mother turns",
+            "s": 1.05,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 108,
+            "y": 60,
+            "s": "Did you cut her all in pieces?",
+            "w": 150
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "The mother steps in",
+      "title": "Get out of here",
+      "caption": "The mother puts her book down, crosses the aisle and asks the man what he thinks he is doing. She tells him to get out of here. He asks if he frightened her, nudges the boy, and the two of them laugh. The boy tells his mother the man cut up his little sister. She threatens to call the conductor, and the boy says the conductor will eat his mommy. She tells the man not to come back to this car.",
+      "quote": "Don't ever come back in this car",
+      "look": "Tone: the mother reacts as an adult must; the boy plays along with the man and sides with him.",
+      "mood": 7,
+      "motifs": [
+        "laughter"
+      ],
+      "art": {
+        "sky": "#d8d2c4",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "mother",
+            "s": 1.2
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 134,
+            "c": "#3a4a6a",
+            "label": "the man",
+            "s": 1.25
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy laughs",
+            "s": 0.8
+          },
+          {
+            "t": "speech",
+            "x": 70,
+            "y": 66,
+            "s": "Get out of here",
+            "w": 90
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Afterwards",
+      "title": "Another lollipop",
+      "caption": "When the man has gone, the boy asks how much longer. The mother wants to say something and finally tells him to sit still and be good: he may have another lollipop. He thanks her and asks whether that man really cut his sister up. 'He was just teasing,' she says, and adds, urgently, 'Just teasing.'",
+      "quote": "Just teasing.",
+      "look": "Reward and control: the lollipop is how she moves past it. Notice the word 'urgently'.",
+      "mood": 6,
+      "motifs": [
+        "lollipop"
+      ],
+      "art": {
+        "sky": "#e4dfd2",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "window",
+            "x": 210,
+            "y": 28,
+            "w": 52,
+            "h": 34
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "mother",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy",
+            "s": 0.8
+          },
+          {
+            "t": "speech",
+            "x": 100,
+            "y": 66,
+            "s": "He was just teasing",
+            "w": 112
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "The end",
+      "title": "Probably he was a witch",
+      "caption": "With his lollipop the boy goes back to his own seat and settles down to look out of the window again. He decides that probably the man was a witch.",
+      "quote": "Prob'ly he was a witch.",
+      "look": "The ending: the boy has turned something real into a fairy tale. Compare this with scene 2, where the witch was only pretend.",
+      "mood": 7,
+      "motifs": [
+        "window",
+        "lollipop"
+      ],
+      "art": {
+        "sky": "#d8d2c4",
+        "ground": "#8a7a66",
+        "horizon": 108,
+        "items": [
+          {
+            "t": "window",
+            "x": 100,
+            "y": 24,
+            "w": 70,
+            "h": 44
+          },
+          {
+            "t": "person",
+            "x": 122,
+            "y": 56,
+            "c": "#3a4a6a",
+            "label": "the witch?",
+            "s": 0.6,
+            "dashed": true
+          },
+          {
+            "t": "person",
+            "x": 140,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "the boy",
+            "s": 0.8
+          },
+          {
+            "t": "text",
+            "x": 260,
+            "y": 60,
+            "s": "Prob'ly",
+            "anchor": "middle"
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "window": "The window and the witch",
+    "strap": "Straps and being held in place",
+    "lollipop": "The lollipop",
+    "laughter": "Laughing together"
+  },
+  "characters": [
+    {
+      "name": "Johnny",
+      "group": "The family",
+      "facts": "Four years old. Looks out of the window, announces what he sees, tells a stranger he is twenty-six.",
+      "notice": "Reacts to the story with excitement, not fear."
+    },
+    {
+      "name": "The mother",
+      "group": "The family",
+      "facts": "Reads, answers 'Fine', gives lollipops. Steps in only after the story is told.",
+      "notice": "Insists it was 'just teasing'."
+    },
+    {
+      "name": "The baby sister",
+      "group": "The family",
+      "facts": "Strapped into her seat, with toast and a rattle. Falls sideways twice.",
+      "notice": "The strap holds her halfway when she slips."
+    },
+    {
+      "name": "The old man",
+      "group": "The stranger",
+      "facts": "Elderly, pleasant, white hair, blue suit and a cigar. Tells a violent story about his own little sister.",
+      "notice": "Appears just after the boy imagines a witch."
+    }
+  ],
+  "compare": {
+    "title": "The boy and his mother",
+    "left": {
+      "head": "What the boy does",
+      "items": [
+        "Tells the stranger he is twenty-six",
+        "Asks 'Was she a witch?' and laughs excitedly",
+        "Asks 'Did you cut her all in pieces?'",
+        "Laughs with the man when he asks if he frightened her",
+        "Decides, at the end, that the man was probably a witch"
+      ]
+    },
+    "right": {
+      "head": "What his mother does",
+      "items": [
+        "Answers 'Fine' without looking up",
+        "Goes back peacefully to her book when the man sits down",
+        "Turns round, her smile fading",
+        "Tells the man to get out and never come back",
+        "Gives a lollipop and says 'Just teasing'"
+      ]
+    },
+    "note": "Both are reading the same event. The mother needs it to be safe, and the boy needs it to be a story."
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

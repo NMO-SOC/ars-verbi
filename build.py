@@ -367,6 +367,31 @@ _last6b = max(i for i, p in enumerate(all_pages) if p.get("nav") == P06)
 all_pages.insert(_last6b + 1, {"file": "sentence-starters.html", "title": "Sentence Starters for Analytical Writing",
                               "html": SST_HTML, "nav": P06})
 
+# The Stories in Pictures: a chapter in Part 3, right after the Story Study Guides, with one page per story.
+# Data is in storypics/*.json and the pages are drawn by storypics.py (no booklet source involved).
+import storypics
+_P03 = "part-03-the-lottery-and-other-stories.html"
+_AFTER = "p03-story-study-guides.html"
+_it3 = next(it for it in nav_items if it["file"] == _P03)
+_pm3 = next(pm for pm in part_meta if pm["file"] == _P03)
+_sp = storypics.build(os.path.join(BUILD, "storypics"), _P03, _pm3["title"], _it3["num"])
+_pos = next(i for i, c in enumerate(_it3["chapters"]) if c["file"] == _AFTER) + 1
+_hubch = {"title": _sp["hub_title"], "file": _sp["hub_file"]}
+_it3["chapters"].insert(_pos, dict(_hubch))
+for _pg in all_pages:
+    if _pg["file"] == _P03 and "chapters" in _pg:
+        _pg["chapters"].insert(_pos, dict(_hubch))
+_order3 = [c["file"] for c in _it3["chapters"]]
+for _pg in all_pages:   # the chapters after the new one move down by one
+    if _pg.get("nav") == _P03 and "chidx" in _pg:
+        _pg["chidx"] = _order3.index(_pg["file"]) + 1
+        _pg["chtotal"] = len(_order3)
+_hub_html = _sp["hub_html"].replace("__CHPOS__", "Chapter %d of %d" % (_pos + 1, len(_order3)))
+_new = [{"file": _sp["hub_file"], "title": _sp["hub_title"], "html": _hub_html, "nav": _P03}]
+_new += [{"file": p["file"], "title": p["title"], "html": p["html"], "nav": _P03, "active": _sp["hub_file"]} for p in _sp["pages"]]
+_pi = next(i for i, p in enumerate(all_pages) if p["file"] == _AFTER) + 1
+all_pages[_pi:_pi] = _new
+
 for e in exemplars:
     e["url"] = (id_to_page.get(e["id"], "index.html") + "#" + e["id"]) if e["id"] else "index.html"
 
@@ -1774,7 +1799,7 @@ for k, pg in enumerate(all_pages):
             body = body.replace(_g.group(1), "", 1) + PRACTICE_LINKS + _g.group(1)
         else:
             body += PRACTICE_LINKS
-    _html = shell(pg["title"], pg["nav"], pg["file"], body, pn)
+    _html = shell(pg["title"], pg["nav"], pg.get("active", pg["file"]), body, pn)
     # colour each exam section's pages with that section's colour (see style.css body.sec-a/b/c)
     _cls = section_class(pg["file"])
     if _cls:
@@ -1921,6 +1946,7 @@ before_links = "".join('<li><a href="%s">%s</a></li>' % (f, t) for f, t in [
 
 # What's new: newest first; add a line whenever something students should notice goes live. The home page shows the top 4.
 WHATS_NEW = [
+    ("Dec 2026", "The Stories in Pictures: each Shirley Jackson story told scene by scene, in Part 3", "p03-the-stories-in-pictures.html"),
     ("Dec 2026", "Appleyard Quest: a free study game for Picnic at Hanging Rock and The Lottery and Other Stories", "https://nmo-soc.github.io/soc-at-hanging-rock/"),
     ("Nov 2026", "Three new study tools: Topic Unpacker, Paragraph Checker and Essay Self-Assessment", "study-tools.html"),
     ("Nov 2026", "Search: press Enter for a full page of results", "search.html"),

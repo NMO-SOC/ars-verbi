@@ -1,0 +1,774 @@
+{
+  "slug": "charles",
+  "title": "Charles",
+  "author": "Shirley Jackson",
+  "year": 1948,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "amused",
+    "high": "exposed",
+    "axis": "the first weeks of kindergarten",
+    "note": "The numbers are the scenes below. The story stays light until the final scene; the clues are in the earlier ones."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "The first morning",
+      "title": "Laurie starts kindergarten",
+      "caption": "The day Laurie starts kindergarten he gives up corduroy overalls with bibs and puts on blue jeans with a belt. His mother watches him go off with the older girl next door, seeing that an era of her life is over. He forgets to stop at the corner and wave good-bye. He comes home slamming the front door, his cap on the floor, shouting 'Isn't anybody here?'",
+      "quote": "renounced corduroy overalls with bibs",
+      "look": "Narrator: the mother tells the story, and we see Laurie only as she describes him.",
+      "mood": 1,
+      "motifs": [
+        "change"
+      ],
+      "art": {
+        "sky": "#e4eef2",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "sun",
+            "x": 270,
+            "y": 28
+          },
+          {
+            "t": "cottage",
+            "x": 24,
+            "w": 70,
+            "h": 44,
+            "label": "home"
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 124,
+            "c": "#3a5a9a",
+            "label": "Laurie",
+            "s": 0.85
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 124,
+            "c": "#b09ab0",
+            "label": "girl next door",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 58,
+            "y": 108,
+            "c": "#8c6f9a",
+            "label": "",
+            "s": 0.7
+          },
+          {
+            "t": "text",
+            "x": 300,
+            "y": 146,
+            "s": "no wave at the corner",
+            "anchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "The first lunch",
+      "title": "I didn't learn nothing",
+      "caption": "At lunch Laurie speaks insolently to his father and spills his baby sister's milk. He says his teacher told them not to take the Lord's name in vain. Asked if he learned anything, he looks coldly at his father and says he didn't learn nothing. His mother corrects his grammar.",
+      "quote": "I didn't learn nothing",
+      "look": "Clue: his behaviour at home changes before Charles is ever mentioned. Note the order.",
+      "mood": 2,
+      "motifs": [
+        "change"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 106,
+            "w": 140
+          },
+          {
+            "t": "rect",
+            "x": 200,
+            "y": 100,
+            "w": 20,
+            "h": 4,
+            "c": "#fff"
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#4a5a6a",
+            "label": "his father",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 128,
+            "c": "#3a5a9a",
+            "label": "Laurie",
+            "s": 0.75
+          },
+          {
+            "t": "person",
+            "x": 246,
+            "y": 128,
+            "c": "#b0976b",
+            "label": "baby sister",
+            "s": 0.55
+          },
+          {
+            "t": "speech",
+            "x": 160,
+            "y": 62,
+            "s": "I didn't learn nothing",
+            "w": 114
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "The first lunch",
+      "title": "Enter Charles",
+      "caption": "Then Laurie says that the teacher spanked a boy for being fresh. His mother asks who. Laurie thinks, and says it was Charles. He says Charles was awfully fresh, and was spanked and made to stand in a corner. When his mother asks again what Charles did, Laurie slides off his chair, takes a cookie and leaves.",
+      "quote": "He was awfully fresh.",
+      "look": "The invention: Charles is born as a pause and a name. Notice 'Laurie thought'.",
+      "mood": 2,
+      "motifs": [
+        "charles"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "his mother",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#3a5a9a",
+            "label": "Laurie",
+            "s": 0.75
+          },
+          {
+            "t": "person",
+            "x": 240,
+            "y": 128,
+            "c": "#d9d4c8",
+            "label": "Charles",
+            "s": 0.8,
+            "dashed": true
+          },
+          {
+            "t": "text",
+            "x": 240,
+            "y": 82,
+            "s": "stood in the corner",
+            "anchor": "middle"
+          },
+          {
+            "t": "speech",
+            "x": 150,
+            "y": 62,
+            "s": "It was Charles",
+            "w": 84
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "The first week",
+      "title": "Charles is bad again",
+      "caption": "Each day Laurie reports something worse. On Monday the teacher spanked a boy called Charles for being fresh. On Tuesday Charles hit the teacher over red and green crayons. On Wednesday Charles bounced a see-saw onto a little girl's head. On Thursday he stood in the corner for pounding his feet, and on Friday he lost blackboard privileges for throwing chalk. Laurie tells it with a huge grin, and his mother worries that kindergarten is too unsettling for him.",
+      "quote": "Charles was bad again",
+      "look": "Pattern: a new crime every day, told with relish. Notice how Laurie grins.",
+      "mood": 3,
+      "motifs": [
+        "charles"
+      ],
+      "art": {
+        "sky": "#e4eef2",
+        "ground": "#d9d4c8",
+        "horizon": 98,
+        "items": [
+          {
+            "t": "rect",
+            "x": 10,
+            "y": 30,
+            "w": 56,
+            "h": 54,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 38,
+            "y": 52,
+            "s": "Mon: teacher",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 38,
+            "y": 64,
+            "s": "spanked a boy",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 70,
+            "y": 30,
+            "w": 56,
+            "h": 54,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 98,
+            "y": 52,
+            "s": "Tue: hit",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 98,
+            "y": 64,
+            "s": "the teacher",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 130,
+            "y": 30,
+            "w": 56,
+            "h": 54,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 158,
+            "y": 52,
+            "s": "Wed: see-saw",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 158,
+            "y": 64,
+            "s": "on a girl",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 190,
+            "y": 30,
+            "w": 56,
+            "h": 54,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 218,
+            "y": 52,
+            "s": "Thu: the corner",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 218,
+            "y": 64,
+            "s": "pounding feet",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 250,
+            "y": 30,
+            "w": 56,
+            "h": 54,
+            "c": "#fff"
+          },
+          {
+            "t": "text",
+            "x": 278,
+            "y": 52,
+            "s": "Fri: chalk",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 278,
+            "y": 64,
+            "s": "thrown",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 160,
+            "y": 130,
+            "c": "#3a5a9a",
+            "label": "Laurie, grinning",
+            "s": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "The second week",
+      "title": "Hi, Pop, y'old dust mop",
+      "caption": "Laurie comes up the hill shouting that Charles was bad again. Charles yelled so loudly they sent a boy from first grade to tell the teacher to keep him quiet, and the other children all stayed after school to watch him sit. Laurie greets his father with 'Hi, Pop, y'old dust mop'. His father asks what Charles looks like, and Laurie says he is bigger than him, has no rubbers and never wears a jacket.",
+      "quote": "Hi, Pop, y'old dust mop.",
+      "look": "Voice: Laurie borrows the rudeness he blames on Charles. Notice the details he gives about Charles.",
+      "mood": 3,
+      "motifs": [
+        "charles",
+        "change"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 40,
+            "y": 128,
+            "w": 28,
+            "h": 58
+          },
+          {
+            "t": "person",
+            "x": 96,
+            "y": 128,
+            "c": "#3a5a9a",
+            "label": "Laurie",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 180,
+            "y": 128,
+            "c": "#4a5a6a",
+            "label": "his father",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 260,
+            "y": 128,
+            "c": "#d9d4c8",
+            "label": "Charles: bigger, no jacket",
+            "s": 1.05,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 118,
+            "y": 62,
+            "s": "Hi, Pop, y'old dust mop",
+            "w": 118
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "The third week",
+      "title": "Charles becomes a family byword",
+      "caption": "By the third week Charles is an institution in the family. The baby is being a Charles when she cries all afternoon. Laurie does a Charles when he fills his wagon with mud and pulls it through the kitchen. Even his father, when he catches his elbow in the phone cord and pulls the phone, ashtray and a bowl of flowers off the table, says it looks like Charles.",
+      "quote": "Looks like Charles.",
+      "look": "Irony: the family uses Charles as a joke and never asks who he really is.",
+      "mood": 2,
+      "motifs": [
+        "charles"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 60,
+            "y": 130,
+            "c": "#b0976b",
+            "label": "baby: a Charles",
+            "s": 0.6
+          },
+          {
+            "t": "rect",
+            "x": 112,
+            "y": 112,
+            "w": 30,
+            "h": 14,
+            "c": "#8a6a4a"
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#3a5a9a",
+            "label": "Laurie: a mud wagon",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 128,
+            "c": "#4a5a6a",
+            "label": "father: 'Looks like Charles'",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 40,
+            "s": "everything is a Charles",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Weeks three and four",
+      "title": "A reformation",
+      "caption": "Laurie reports that Charles was so good today that the teacher gave him an apple. He handed out the crayons, picked up the books and became the teacher's helper. His mother cannot believe it, and his father wonders if Charles is only plotting. For over a week, no one has to stay after school.",
+      "quote": "Charles was so good today the teacher gave him an apple",
+      "look": "Mirror: Charles's good and bad days match what we would expect of Laurie. Mark the word 'helper'.",
+      "mood": 3,
+      "motifs": [
+        "charles"
+      ],
+      "art": {
+        "sky": "#e4eef2",
+        "ground": "#d9d4c8",
+        "horizon": 98,
+        "items": [
+          {
+            "t": "rect",
+            "x": 14,
+            "y": 28,
+            "w": 60,
+            "h": 42,
+            "c": "#3f6a4a"
+          },
+          {
+            "t": "text",
+            "x": 44,
+            "y": 52,
+            "s": "blackboard",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 126,
+            "c": "#3a3a4a",
+            "label": "the teacher",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 126,
+            "c": "#d9d4c8",
+            "label": "Charles, the helper",
+            "s": 0.85,
+            "dashed": true
+          },
+          {
+            "t": "rect",
+            "x": 250,
+            "y": 106,
+            "w": 8,
+            "h": 8,
+            "c": "#c0392b"
+          },
+          {
+            "t": "text",
+            "x": 254,
+            "y": 126,
+            "s": "an apple",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Weeks four and five",
+      "title": "The word",
+      "caption": "On Friday things are back to normal. Laurie says Charles told a little girl to say a word, and the teacher washed her mouth out with soap. Laurie whispers the word into his father's ear because it is so bad, and his father's eyes widen. On Monday morning Charles says the word himself three or four times and gets soap each time. He also throws chalk.",
+      "quote": "I'll have to whisper it to you, it's so bad.",
+      "look": "Comedy: the reader hears none of the word. Notice how pleased Laurie is.",
+      "mood": 3,
+      "motifs": [
+        "charles"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 130,
+            "y": 128,
+            "c": "#3a5a9a",
+            "label": "Laurie",
+            "s": 0.8
+          },
+          {
+            "t": "person",
+            "x": 172,
+            "y": 128,
+            "c": "#4a5a6a",
+            "label": "his father",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 130,
+            "y": 66,
+            "s": "(a very bad word)",
+            "w": 100
+          },
+          {
+            "t": "rect",
+            "x": 240,
+            "y": 100,
+            "w": 26,
+            "h": 14,
+            "c": "#dfe8d0"
+          },
+          {
+            "t": "text",
+            "x": 253,
+            "y": 128,
+            "s": "soap",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "The P.T.A. meeting",
+      "title": "Looking for Charles's mother",
+      "caption": "The mother sets out for the P.T.A. meeting. Her husband tells her to invite Charles's mother for tea, because he wants to see her. At the meeting she scans each comfortable, matronly face to find the one that hides the secret of Charles. None looks haggard enough. No one stands up to apologise for a son, and no one mentions Charles.",
+      "quote": "trying to determine which one hid the secret of Charles",
+      "look": "Dramatic irony: she looks at every face except her own. Notice 'no one mentioned Charles'.",
+      "mood": 5,
+      "motifs": [
+        "charles"
+      ],
+      "art": {
+        "sky": "#e8e4d8",
+        "ground": "#bfae92",
+        "horizon": 98,
+        "items": [
+          {
+            "t": "crowd",
+            "x": 140,
+            "y": 104,
+            "n": 12,
+            "cols": 6,
+            "gap": 20,
+            "scale": 0.8,
+            "c": "#b09ab0"
+          },
+          {
+            "t": "person",
+            "x": 50,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "Laurie's mother",
+            "s": 1.15
+          },
+          {
+            "t": "text",
+            "x": 200,
+            "y": 50,
+            "s": "which one is Charles's mother?",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "After the meeting",
+      "title": "There is no Charles",
+      "caption": "After the meeting the mother finds the kindergarten teacher, each holding tea and cake. She says she has been so anxious to meet her. The teacher says they had a little trouble adjusting the first week or so, but now he is a fine little helper, with occasional lapses. The mother says it must be Charles's influence, and laughs. The teacher asks, 'Charles?' and says there is no Charles in the kindergarten.",
+      "quote": "We don't have any Charles in the kindergarten.",
+      "look": "The ending: the clues all point one way and the narrator is the last to see it. Reread scenes 1 to 8 with that in mind.",
+      "mood": 10,
+      "motifs": [
+        "charles",
+        "change"
+      ],
+      "art": {
+        "sky": "#e8e4d8",
+        "ground": "#bfae92",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 80,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Laurie's mother",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 190,
+            "y": 128,
+            "c": "#3a3a4a",
+            "label": "the teacher",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 128,
+            "c": "#d9d4c8",
+            "label": "Charles (not there)",
+            "s": 0.9,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 200,
+            "y": 62,
+            "s": "We don't have any Charles",
+            "w": 132
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "change": "Laurie changes",
+    "charles": "Charles"
+  },
+  "characters": [
+    {
+      "name": "Laurie",
+      "group": "The family",
+      "facts": "Starts kindergarten and arrives home changed: blue jeans, slammed doors, rude to his father. Tells stories every day about a boy called Charles.",
+      "notice": "The 'bad boy' stories match his own new behaviour."
+    },
+    {
+      "name": "The mother (narrator)",
+      "group": "The family",
+      "facts": "Tells the story in the first person. Waits anxiously for each day's news and wants to meet Charles's mother.",
+      "notice": "Sees everything except the obvious."
+    },
+    {
+      "name": "The father",
+      "group": "The family",
+      "facts": "Gruff and amused. Says there are bound to be people like Charles in the world, and later that Charles may only be plotting.",
+      "notice": "Laughs along without asking."
+    },
+    {
+      "name": "The baby sister",
+      "group": "The family",
+      "facts": "Has her milk spilled on the first day. Cries all afternoon and is 'being a Charles'.",
+      "notice": "Even she is brought into the joke."
+    },
+    {
+      "name": "Charles",
+      "group": "The invented boy",
+      "facts": "Bigger than Laurie, has no rubbers, never wears a jacket. Hits, kicks, yells and throws chalk. For over a week he is the teacher's helper.",
+      "notice": "Does not exist."
+    },
+    {
+      "name": "The teacher",
+      "group": "School",
+      "facts": "Describes Laurie as a fine little helper, with occasional lapses. Says there is no Charles in the kindergarten.",
+      "notice": "Holds the answer that closes the story."
+    }
+  ],
+  "compare": {
+    "title": "What Laurie says, and what the clues say",
+    "left": {
+      "head": "What Laurie says about Charles",
+      "items": [
+        "Charles hit the teacher",
+        "Charles bounced a see-saw on a girl's head",
+        "Charles yelled and kicked the teacher's friend",
+        "Charles was so good the teacher gave him an apple",
+        "Charles told a girl to say a very bad word"
+      ]
+    },
+    "right": {
+      "head": "What the clues say about Laurie",
+      "items": [
+        "He comes home slamming the door, and speaks insolently to his father",
+        "He spills his baby sister's milk",
+        "He says 'Hi, Pop, y'old dust mop'",
+        "He does his own 'Charles' with the mud wagon",
+        "The teacher says he had trouble adjusting, then became a fine helper with lapses"
+      ]
+    },
+    "note": "The two lists describe the same child. Only his mother does not notice."
+  },
+  "route": {
+    "title": "The weeks in order",
+    "stops": [
+      {
+        "label": "First day",
+        "note": "Blue jeans, slammed door, 'Charles' is born."
+      },
+      {
+        "label": "Rest of week one",
+        "note": "Red crayons, see-saw, corner, chalk."
+      },
+      {
+        "label": "Week two",
+        "note": "Charles stays after school; the whole class stays too."
+      },
+      {
+        "label": "Week three",
+        "note": "'Looks like Charles': the byword at home."
+      },
+      {
+        "label": "Weeks three and four",
+        "note": "A reformation, an apple, and a 'helper'."
+      },
+      {
+        "label": "Week five",
+        "note": "The whispered word; soap; back to normal."
+      },
+      {
+        "label": "P.T.A. meeting",
+        "note": "No Charles' mother, and no Charles."
+      }
+    ]
+  },
+  "byline": "Shirley Jackson (first published 1948)"
+}

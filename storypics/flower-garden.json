@@ -1,0 +1,1021 @@
+{
+  "slug": "flower-garden",
+  "title": "Flower Garden",
+  "author": "Shirley Jackson",
+  "year": 1949,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "About racism in a small town. The original text uses racist language, including a slur said by a child, and terms from its time. They are not repeated here.",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "hopeful",
+    "high": "cold",
+    "axis": "from March to the end of summer",
+    "note": "The numbers are the scenes below. The friendship and the garden rise together, and fall together once the town turns."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "A cold morning",
+      "title": "Two Mrs Winnings",
+      "caption": "In an old Vermont manor house, the two Mrs Winnings, mother and daughter-in-law, have lived together for almost eleven years. The younger one was a Talbot, but she is now officially a Winning, a member of the oldest family in town, and has begun to grey at the temples as her mother-in-law did. They work in the same kitchen in the same way, and their hands communicate more easily than their minds. At breakfast, Helen Winning thinks they look like a block print for a New England wallpaper.",
+      "quote": "had grown to look a good deal alike",
+      "look": "Setting and character: the two women have become one pattern. Note how the older woman keeps authority in her own kitchen.",
+      "mood": 2,
+      "motifs": [
+        "house"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 90,
+            "y": 106,
+            "w": 140
+          },
+          {
+            "t": "cup",
+            "x": 130,
+            "y": 106
+          },
+          {
+            "t": "cup",
+            "x": 190,
+            "y": 106
+          },
+          {
+            "t": "person",
+            "x": 114,
+            "y": 128,
+            "c": "#8a8a96",
+            "label": "Mrs Winning (older)",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 128,
+            "c": "#8a8a96",
+            "label": "Helen Winning",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 128,
+            "c": "#b0976b",
+            "label": "baby",
+            "s": 0.55
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 54,
+            "s": "like a wallpaper pattern",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "February to March",
+      "title": "The empty cottage",
+      "caption": "Helen Winning once wanted to buy the little cottage down the hill, for her husband to make into a home for their children. She has only kindness left for it, and a wistful hope that some happy young people will live there. It was sold in January. Every morning she looks for smoke from its chimney, and every day on her way to the store she watches it. Nobody comes. She says she wishes someone would move in before spring.",
+      "quote": "If only someone would move in before spring.",
+      "look": "Desire: the cottage stands for the life she did not get. Notice how often she watches for a sign.",
+      "mood": 2,
+      "motifs": [
+        "cottage"
+      ],
+      "art": {
+        "sky": "#d8dfe6",
+        "ground": "#e4e8ee",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 110,
+            "w": 90,
+            "h": 50,
+            "label": "the old cottage"
+          },
+          {
+            "t": "text",
+            "x": 155,
+            "y": 24,
+            "s": "no smoke from the chimney",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 124,
+            "c": "#8c6f9a",
+            "label": "Helen Winning",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 260,
+            "y": 120,
+            "s": "snow, icicles",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "April",
+      "title": "The cottage is done up",
+      "caption": "The snow is melting and the cottage has been painted inside and repapered, with new steps and glass. The new people have not yet moved in, but it looks neater and firmer. Standing at the foot of the walk, Helen sets it against the picture she made long ago: roses by the porch, a neat garden, white paint outside, a kitchen painted yellow. Then she goes on to the store.",
+      "quote": "She had wanted roses by the porch",
+      "look": "Detail: she has a full plan for a house she will never live in. Remember the yellow kitchen.",
+      "mood": 2,
+      "motifs": [
+        "cottage",
+        "garden"
+      ],
+      "art": {
+        "sky": "#dfe4e8",
+        "ground": "#b8b4a0",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 110,
+            "w": 90,
+            "h": 50,
+            "label": "painted inside"
+          },
+          {
+            "t": "door",
+            "x": 150,
+            "y": 96,
+            "w": 12,
+            "h": 20
+          },
+          {
+            "t": "text",
+            "x": 60,
+            "y": 130,
+            "s": "her old plan: roses, white paint, a yellow kitchen",
+            "anchor": "start"
+          },
+          {
+            "t": "person",
+            "x": 56,
+            "y": 112,
+            "c": "#8c6f9a",
+            "label": "",
+            "s": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "A few days later",
+      "title": "News from the grocer",
+      "caption": "The grocer, Tom, ties up the three pounds of hamburger the large Winning family eats in a meal and asks if she has seen her new neighbours. A lady and a little boy came in that morning and seemed like nice people. They say her husband is dead. Helen has known him since childhood, and knows that when he says 'lady' he means something different from 'woman'. She walks home past the cottage and sees figures moving in the windows.",
+      "quote": "Seen your new neighbors yet?",
+      "look": "Tone: the town's small talk, where a single word can sort people. Notice what 'lady' means here.",
+      "mood": 1,
+      "motifs": [
+        "town"
+      ],
+      "art": {
+        "sky": "#e8e2d4",
+        "ground": "#b6aa90",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 120,
+            "y": 104,
+            "w": 100
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 100,
+            "c": "#7a8a6a",
+            "label": "Tom, the grocer",
+            "s": 0.95
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Helen Winning",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 190,
+            "y": 58,
+            "s": "Seen your new neighbors yet?",
+            "w": 144
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "April",
+      "title": "At the cottage door",
+      "caption": "On a sudden impulse Helen climbs the steps and knocks. A little boy opens the door, about the same age as her own son. She says she has come to see if she can help his mother move in. 'We're all moved in,' he says. His mother, Mrs MacLane, who is younger than Helen, about thirty, and pretty, comes up behind him and says 'Yes?' Helen sees the hallway newly painted light green and says how nice it is to have someone living in this house.",
+      "quote": "It's so nice to have someone living in this house",
+      "look": "First meeting: Helen is shy and warm here, a different woman from the one in the Winning kitchen.",
+      "mood": 1,
+      "motifs": [
+        "cottage",
+        "friendship"
+      ],
+      "art": {
+        "sky": "#e6f0f4",
+        "ground": "#a9d18e",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 150,
+            "w": 100,
+            "h": 54,
+            "label": "the cottage"
+          },
+          {
+            "t": "door",
+            "x": 192,
+            "y": 96,
+            "w": 16,
+            "h": 26
+          },
+          {
+            "t": "person",
+            "x": 214,
+            "y": 98,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 0.7
+          },
+          {
+            "t": "person",
+            "x": 252,
+            "y": 100,
+            "c": "#7aa8d8",
+            "label": "Davey",
+            "s": 0.5
+          },
+          {
+            "t": "person",
+            "x": 80,
+            "y": 124,
+            "c": "#8c6f9a",
+            "label": "Helen Winning",
+            "s": 1.1
+          },
+          {
+            "t": "rect",
+            "x": 104,
+            "y": 108,
+            "w": 12,
+            "h": 12,
+            "c": "#c8a878"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "April",
+      "title": "Everything exactly right",
+      "caption": "Inside, Helen sees with quick, wonderful relief that Mrs MacLane has done everything just as she herself would have: andirons, books, a glorious blue bowl, a row of orange plates. The kitchen is yellow, the bedrooms green and rose, 'all garden colours'. Mrs MacLane means to plant flowers on all four sides of the house. Helen, thinking of the nasturtiums along the side of the Winning house, which no flowers grow well beside, says it is perfectly lovely.",
+      "quote": "This could have been mine",
+      "look": "Envy: everything she wanted is here, in someone else's hands. Notice the blue bowl and the nasturtiums.",
+      "mood": 1,
+      "motifs": [
+        "cottage",
+        "garden",
+        "envy"
+      ],
+      "art": {
+        "sky": "#f0ead8",
+        "ground": "#d6b98a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 64,
+            "w": 46,
+            "h": 14,
+            "c": "#3a6ab8"
+          },
+          {
+            "t": "text",
+            "x": 43,
+            "y": 92,
+            "s": "the blue bowl",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 100,
+            "y": 62,
+            "w": 66,
+            "h": 8,
+            "c": "#e08a3a"
+          },
+          {
+            "t": "text",
+            "x": 133,
+            "y": 84,
+            "s": "orange plates",
+            "anchor": "middle"
+          },
+          {
+            "t": "rect",
+            "x": 196,
+            "y": 40,
+            "w": 50,
+            "h": 36,
+            "c": "#f4d44a"
+          },
+          {
+            "t": "text",
+            "x": 221,
+            "y": 92,
+            "s": "yellow kitchen",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 280,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Helen",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 128,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "April, noon",
+      "title": "Back to the big house",
+      "caption": "Helen stays at the cottage longer than she should, and invites Davey to play, Mrs MacLane for tea and both of them for lunch, all without her mother-in-law's permission. Back home she is met with irritation: the grocer said she left an hour ago. By noon the house is noisy: the old Howard, her husband Howard and her son Howard all come in to eat, and everyone eats quickly and in silence. She thinks she has at least given them another Howard in exchange for her food and her bed.",
+      "quote": "in exchange for her food and her bed",
+      "look": "The cost of belonging: there are three Howards and she is the one who serves. Compare this table with the cottage.",
+      "mood": 3,
+      "motifs": [
+        "house"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 50,
+            "y": 108,
+            "w": 220
+          },
+          {
+            "t": "person",
+            "x": 78,
+            "y": 128,
+            "c": "#4a5a6a",
+            "label": "old Howard",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 132,
+            "y": 128,
+            "c": "#5a6a7a",
+            "label": "her husband",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 186,
+            "y": 130,
+            "c": "#7a8a9a",
+            "label": "young Howard",
+            "s": 0.7
+          },
+          {
+            "t": "person",
+            "x": 232,
+            "y": 128,
+            "c": "#8a8a96",
+            "label": "Mrs Winning",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 282,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Helen",
+            "s": 1.05
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Spring into summer",
+      "title": "A friendship, and a garden",
+      "caption": "Helen and Mrs MacLane meet daily at the grocery and walk up the hill together. Their boys play, Mrs MacLane stays for coffee in the great kitchen, and Mrs Winning goes home more cheerfully. As the days get long and warm, Mrs MacLane's garden begins to show colour, still young and unsure but promising much. Helen feels she would give anything to live in her house.",
+      "quote": "Mrs. MacLane's garden began to show colors",
+      "look": "Imagery: the garden grows as the friendship grows. Remember the colours.",
+      "mood": 1,
+      "motifs": [
+        "friendship",
+        "garden"
+      ],
+      "art": {
+        "sky": "#dff0f8",
+        "ground": "#8fca78",
+        "items": [
+          {
+            "t": "sun",
+            "x": 270,
+            "y": 30
+          },
+          {
+            "t": "flowerbed",
+            "x": 20,
+            "y": 108,
+            "n": 9
+          },
+          {
+            "t": "flowerbed",
+            "x": 130,
+            "y": 122,
+            "n": 7
+          },
+          {
+            "t": "person",
+            "x": 110,
+            "y": 102,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 102,
+            "c": "#8c6f9a",
+            "label": "Helen",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 230,
+            "y": 118,
+            "c": "#7aa8d8",
+            "label": "Davey",
+            "s": 0.55
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 118,
+            "c": "#7a8a9a",
+            "label": "Howard",
+            "s": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Summer",
+      "title": "Billy Jones on the wall",
+      "caption": "On a walk, Mrs MacLane admires a boy of about twelve sitting on a wall, silently watching Davey and Howard. Helen says he is Billy Jones, and that the Jones children are half Black; their white mother left. Howard shouts a racist slur at Billy, and Davey repeats it. Mrs MacLane, in a voice Helen has never heard from her, makes Davey apologise. Billy looks at Davey, then for a long time at Mrs MacLane. She calls him over and offers him work in her garden. He says he will come tomorrow.",
+      "quote": "Go tell that boy you're sorry",
+      "look": "Contrast: Mrs MacLane acts at once, in public, and Helen watches. Notice how the children have learned the word.",
+      "mood": 5,
+      "motifs": [
+        "racism",
+        "garden"
+      ],
+      "art": {
+        "sky": "#e0eef6",
+        "ground": "#8ec06e",
+        "items": [
+          {
+            "t": "rect",
+            "x": 200,
+            "y": 84,
+            "w": 100,
+            "h": 16,
+            "c": "#a8a090"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 86,
+            "c": "#7a6a58",
+            "label": "Billy Jones",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 126,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "Helen",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 130,
+            "c": "#7aa8d8",
+            "label": "Davey",
+            "s": 0.6
+          },
+          {
+            "t": "speech",
+            "x": 130,
+            "y": 56,
+            "s": "Go tell that boy you're sorry",
+            "w": 150
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "The next day",
+      "title": "Mr Jones comes to work",
+      "caption": "Billy's father comes to the cottage kitchen door. He says Billy told him about the work, but a summer job is too much for a boy his age, and that is the kind of work he does anyway. Mrs MacLane agrees at once and he starts straight away. Mrs Winning, who has been told by her mother-in-law that Mrs MacLane was asking about the Jones boy, thinks she should have been asked first and sends Howard home. Later she asks Mrs MacLane not to keep Mr Jones past today. Mrs MacLane smiles, not understanding, and Helen walks away indignant and embarrassed.",
+      "quote": "I think maybe a summer job's too much for a boy his age",
+      "look": "Dignity: Mr Jones asks for work for himself. Notice that Helen assumes she should have been consulted.",
+      "mood": 5,
+      "motifs": [
+        "racism",
+        "garden"
+      ],
+      "art": {
+        "sky": "#e0eef6",
+        "ground": "#8ec06e",
+        "items": [
+          {
+            "t": "cottage",
+            "x": 180,
+            "w": 100,
+            "h": 54,
+            "label": "the cottage"
+          },
+          {
+            "t": "flowerbed",
+            "x": 188,
+            "y": 120,
+            "n": 7
+          },
+          {
+            "t": "person",
+            "x": 90,
+            "y": 128,
+            "c": "#6a5a4a",
+            "label": "Mr Jones, working",
+            "s": 1.3
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 126,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 1
+          },
+          {
+            "t": "person",
+            "x": 40,
+            "y": 132,
+            "c": "#7a6a58",
+            "label": "Billy",
+            "s": 0.6
+          },
+          {
+            "t": "person",
+            "x": 290,
+            "y": 122,
+            "c": "#8c6f9a",
+            "label": "Helen leaves",
+            "s": 0.9,
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "Early summer",
+      "title": "The town leans on Helen",
+      "caption": "Mrs Harris at the store laughs at Mrs MacLane's shoes and asks where her 'dressed-up friend' is. Her mother-in-law tells her to speak to Mrs MacLane about the man working there every day. That evening Mr Burton, in front of all the Winnings, asks her to tell her friend to keep the boy out of his vegetables. Helen realises she is being watched. She thinks that pretty soon they will stop coming to her first and tell someone else to speak to her. She starts avoiding the cottage.",
+      "quote": "pretty soon they'll stop coming to me first",
+      "look": "Pressure: nobody orders her to do anything. They simply make sure she knows what is expected.",
+      "mood": 6,
+      "motifs": [
+        "town",
+        "racism"
+      ],
+      "art": {
+        "sky": "#e4e6e8",
+        "ground": "#b6aa90",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "person",
+            "x": 70,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Helen",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 140,
+            "y": 128,
+            "c": "#8a8a96",
+            "label": "Mrs Winning",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 210,
+            "y": 128,
+            "c": "#8a6a5a",
+            "label": "Mr Burton",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 280,
+            "y": 128,
+            "c": "#a08aa0",
+            "label": "Mrs Harris",
+            "s": 1.05
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 54,
+            "s": "everyone is looking",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "time": "Late summer",
+      "title": "The birthday party",
+      "caption": "At the store Mrs Burton says her son Johnny will be six on Saturday and invites Howard. She hesitates, then asks whether it would be all right if she did not invite the MacLane boy. Helen feels sick, but says lightly that it is fine with her, and why does she need to ask? She says that Mrs MacLane is like a second mother to Billy. They laugh together. Then Helen looks up and sees Mrs MacLane at the end of the aisle, looking at her.",
+      "quote": "would it be all right with you if I didn't invite the MacLane boy?",
+      "look": "The decisive scene: Helen chooses the town. Notice the laughter, and who may have heard.",
+      "mood": 7,
+      "motifs": [
+        "town",
+        "friendship"
+      ],
+      "art": {
+        "sky": "#e8e2d4",
+        "ground": "#b6aa90",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 40,
+            "y": 70,
+            "w": 80,
+            "h": 34,
+            "c": "#c8b898"
+          },
+          {
+            "t": "rect",
+            "x": 200,
+            "y": 70,
+            "w": 80,
+            "h": 34,
+            "c": "#c8b898"
+          },
+          {
+            "t": "person",
+            "x": 120,
+            "y": 128,
+            "c": "#a08aa0",
+            "label": "Mrs Burton",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Helen",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 272,
+            "y": 120,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane, watching",
+            "s": 0.8,
+            "dashed": true
+          },
+          {
+            "t": "speech",
+            "x": 160,
+            "y": 56,
+            "s": "not invite the MacLane boy?",
+            "w": 134
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "time": "Late summer",
+      "title": "What on earth has gone wrong?",
+      "caption": "The garden is suffering in the heat: flowers wilting, grass browning, the new roses dying, the blue curtains hanging limp. Mrs MacLane asks Helen in for a talk. She says everyone was so nice at first, and now no one does more than speak. She asks directly if it is because of Mr Jones working there. Helen lifts her chin and says nobody would be rude to her over him. Outside, she thinks: the nerve of her, trying to put the blame on Black people.",
+      "quote": "what on earth is gone wrong?",
+      "look": "Dramatic irony: Helen knows the answer and says the opposite. Notice what she thinks as she walks away.",
+      "mood": 8,
+      "motifs": [
+        "garden",
+        "racism",
+        "friendship"
+      ],
+      "art": {
+        "sky": "#e0d8c4",
+        "ground": "#b4a678",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 20,
+            "y": 80,
+            "w": 36,
+            "h": 22,
+            "c": "#3a6ab8"
+          },
+          {
+            "t": "text",
+            "x": 38,
+            "y": 114,
+            "s": "the blue bowl",
+            "anchor": "middle"
+          },
+          {
+            "t": "flowerbed",
+            "x": 90,
+            "y": 62,
+            "n": 4
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 78,
+            "s": "wilting in the heat",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 210,
+            "y": 128,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Helen: denies it",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "time": "The end",
+      "title": "The storm and the branch",
+      "caption": "After a thunderstorm, a great branch from one of the Burtons' trees lies across Mrs MacLane's garden, crushing the bushes and pinning down the tulip bed. Mrs MacLane calls good morning to Mrs Burton, who says 'Looks so' and closes her door. Mrs MacLane asks Mr Jones if she should give it up and go back to the city. He tries to move the branch and cannot. She tells him to leave it for the next people to move. Davey calls out, 'There's Mrs. Winning!' and Mrs MacLane waves. Helen turns and walks back up the hill without speaking.",
+      "quote": "Leave it for the next people to move!",
+      "look": "The ending: the town closes its doors and Helen turns away with dignity. Compare this with the first time she walked down this hill.",
+      "mood": 10,
+      "motifs": [
+        "garden",
+        "town",
+        "friendship"
+      ],
+      "art": {
+        "sky": "#9fb0bc",
+        "ground": "#6e8a62",
+        "items": [
+          {
+            "t": "rect",
+            "x": 110,
+            "y": 110,
+            "w": 150,
+            "h": 8,
+            "c": "#5a3a22"
+          },
+          {
+            "t": "flowerbed",
+            "x": 130,
+            "y": 108,
+            "n": 5
+          },
+          {
+            "t": "person",
+            "x": 70,
+            "y": 126,
+            "c": "#7a6a58",
+            "label": "Mr Jones",
+            "s": 1.25
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 100,
+            "c": "#6f9ac8",
+            "label": "Mrs MacLane",
+            "s": 0.9
+          },
+          {
+            "t": "person",
+            "x": 190,
+            "y": 104,
+            "c": "#7aa8d8",
+            "label": "Davey",
+            "s": 0.55
+          },
+          {
+            "t": "door",
+            "x": 272,
+            "y": 96,
+            "w": 14,
+            "h": 30
+          },
+          {
+            "t": "person",
+            "x": 280,
+            "y": 62,
+            "c": "#c8c0d0",
+            "label": "Helen, turning away",
+            "s": 0.7,
+            "dashed": true
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "house": "The Winning house",
+    "cottage": "The cottage",
+    "garden": "The garden",
+    "friendship": "The friendship",
+    "envy": "Envy",
+    "town": "The town's opinion",
+    "racism": "Racism"
+  },
+  "characters": [
+    {
+      "name": "Helen Winning",
+      "group": "The Winnings",
+      "facts": "Born a Talbot, now 'officially a Winning'. Lives in the Winning house with her husband, son, baby daughter and mother-in-law. Befriends Mrs MacLane, then turns on her.",
+      "notice": "Her own life is narrow, and she cannot stand to see another woman's life open."
+    },
+    {
+      "name": "The older Mrs Winning",
+      "group": "The Winnings",
+      "facts": "Helen's mother-in-law. Runs the kitchen, notices everything, and tells her to speak to Mrs MacLane about the Black man working there.",
+      "notice": "Keeps authority by watching."
+    },
+    {
+      "name": "Howard, Howard and Howard",
+      "group": "The Winnings",
+      "facts": "Helen's father-in-law, her husband, and her five-year-old son. All come in for noon dinner and eat in silence.",
+      "notice": "A line of men in the same shape."
+    },
+    {
+      "name": "Mrs MacLane",
+      "group": "The newcomer",
+      "facts": "A widow of about thirty from the city. Makes the cottage into exactly what Helen imagined and plants a garden.",
+      "notice": "Acts on her principles without waiting for permission."
+    },
+    {
+      "name": "Davey",
+      "group": "The newcomer",
+      "facts": "Mrs MacLane's five-year-old son, small and gentle. Repeats a slur he has heard Howard use, and is made to apologise.",
+      "notice": "Left out of Johnny Burton's party."
+    },
+    {
+      "name": "Billy and Mr Jones",
+      "group": "The Jones family",
+      "facts": "Billy is about twelve and quiet. His father works as a handyman, and takes the garden job himself.",
+      "notice": "Both treat Mrs MacLane with courtesy; the town treats them with suspicion."
+    },
+    {
+      "name": "The Burtons",
+      "group": "The town",
+      "facts": "Next-door neighbours. Mr Burton complains about Billy; Mrs Burton asks Helen if she may leave Davey out of her son's party.",
+      "notice": "Never openly rude. They close a door."
+    },
+    {
+      "name": "Mrs Harris and Tom the grocer",
+      "group": "The town",
+      "facts": "Mrs Harris laughs at Mrs MacLane's shoes and asks about her friend. Tom, the grocer, has known Helen since she was a child.",
+      "notice": "Gossip as a way of keeping score."
+    }
+  ],
+  "compare": {
+    "title": "Two gardens",
+    "left": {
+      "head": "Mrs MacLane's garden",
+      "items": [
+        "Flowers planned for all four sides of the cottage",
+        "Bulbs planted in spring, a tulip bed, new roses",
+        "Blue, yellow and green: 'all garden colours'",
+        "Mr Jones works it every day",
+        "Wilts in the heat, then a branch crushes the tulip bed"
+      ]
+    },
+    "right": {
+      "head": "Mrs Winning's garden",
+      "items": [
+        "A row of nasturtiums along the side of the Winning house",
+        "She tends them carefully",
+        "No flowers grow well: the old maples shade the whole yard",
+        "The grass under the trees stays smooth and green",
+        "It survives the heat and the storm"
+      ]
+    },
+    "note": "One garden is full of colour and risk. The other is sturdy, shaded and safe."
+  },
+  "route": {
+    "title": "The year in order",
+    "stops": [
+      {
+        "label": "January",
+        "note": "The cottage is sold."
+      },
+      {
+        "label": "March",
+        "note": "Painters; Helen watches the chimney."
+      },
+      {
+        "label": "April",
+        "note": "Mrs MacLane and Davey move in."
+      },
+      {
+        "label": "Spring",
+        "note": "Friendship, coffee and walks up the hill."
+      },
+      {
+        "label": "Summer",
+        "note": "Billy Jones, then Mr Jones, work in the garden."
+      },
+      {
+        "label": "Late summer",
+        "note": "The birthday party; the heat; 'What has gone wrong?'"
+      },
+      {
+        "label": "The storm",
+        "note": "A branch across the garden; Helen turns away."
+      }
+    ]
+  },
+  "byline": "Shirley Jackson, from The Lottery and Other Stories (1949)"
+}

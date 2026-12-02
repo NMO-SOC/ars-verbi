@@ -1,0 +1,801 @@
+{
+  "slug": "the-renegade",
+  "title": "The Renegade",
+  "author": "Shirley Jackson",
+  "year": 1948,
+  "lede": "The story told in pictures, one scene at a time, in the order it happens. The pictures are deliberately simple: shapes and colour carry the mood, so you can see how the story's tone shifts. Captions are paraphrased from the text; the short quoted phrases are word-for-word.",
+  "note": "Includes neighbours' talk about hurting a dog, and the children's description of a spiked collar. The pictures show none of it.",
+  "arc": {
+    "title": "How the mood changes",
+    "low": "irritated",
+    "high": "afraid",
+    "axis": "one morning, 8:20 to the afternoon",
+    "note": "The numbers are the scenes below. Notice the dip at scene 5, when Mrs Nash is kind, before the advice turns darker."
+  },
+  "extras": [],
+  "scenes": [
+    {
+      "id": 1,
+      "time": "8:20 a.m.",
+      "title": "A late school morning",
+      "caption": "The alarm did not go off at seven. The twins, Judy and Jack, are loitering over their cereal, measuring who has more milk. Mrs Walpole watches the clock and the kitchen window, past which the school bus will come in a few minutes. Her morning already feels late.",
+      "quote": "the wading-through-molasses feeling of trying to hurry children",
+      "look": "Setting: ordinary domestic pressure, shown through Mrs Walpole's rushing thoughts.",
+      "mood": 2,
+      "motifs": [
+        "clock"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "window",
+            "x": 200,
+            "y": 22,
+            "w": 64,
+            "h": 40
+          },
+          {
+            "t": "rect",
+            "x": 206,
+            "y": 36,
+            "w": 50,
+            "h": 18,
+            "c": "#e8b020"
+          },
+          {
+            "t": "text",
+            "x": 232,
+            "y": 76,
+            "s": "the school bus is coming",
+            "anchor": "middle"
+          },
+          {
+            "t": "clock",
+            "x": 40,
+            "y": 34
+          },
+          {
+            "t": "text",
+            "x": 40,
+            "y": 52,
+            "s": "8:20",
+            "anchor": "middle"
+          },
+          {
+            "t": "table",
+            "x": 100,
+            "y": 106,
+            "w": 80
+          },
+          {
+            "t": "person",
+            "x": 100,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Jack",
+            "s": 0.7
+          },
+          {
+            "t": "person",
+            "x": 170,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Judy",
+            "s": 0.7
+          },
+          {
+            "t": "person",
+            "x": 270,
+            "y": 130,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "time": "Before nine",
+      "title": "Breakfast for Mr Walpole",
+      "caption": "The children run for the bus. Mrs Walpole sets out her husband's breakfast: soft-boiled eggs, toast, coffee. He says 'Morning' without looking up from his paper. She wants desperately to say that other people have feelings too, and that she has not had a chance to eat. She sets the dishes down as softly as she can.",
+      "quote": "Don't you think other people ever have any feelings or--",
+      "look": "Characterisation: she does not say what she thinks. Count the unfinished sentences.",
+      "mood": 3,
+      "motifs": [
+        "unsaid"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 110,
+            "y": 106,
+            "w": 100
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 90,
+            "w": 28,
+            "h": 14,
+            "c": "#fffdf4"
+          },
+          {
+            "t": "person",
+            "x": 220,
+            "y": 128,
+            "c": "#4a5a6a",
+            "label": "Mr Walpole: 'Morning'",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 86,
+            "y": 64,
+            "s": "(unspoken) others have feelings",
+            "w": 148
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "time": "Just before nine",
+      "title": "The telephone call",
+      "caption": "The phone rings on the party line. A woman asks if Mrs Walpole has a brown-and-black hound. Mrs Walpole thinks of Lady, known to the neighbours as Lady Walpole, quiet and gentle. The woman says the dog has been killing her chickens: her husband found four dead and chased the dog off with a stick. Mrs Walpole offers to pay for the damage, but the woman says she must do something about the dog.",
+      "quote": "You'll have to do something about the dog.",
+      "look": "Tone: the caller is polite and immovable. Notice how the word 'something' frightens Mrs Walpole.",
+      "mood": 6,
+      "motifs": [
+        "dog",
+        "phone"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "rect",
+            "x": 60,
+            "y": 40,
+            "w": 16,
+            "h": 26,
+            "c": "#2a2a2a"
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 78,
+            "s": "party line",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 98,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "dog",
+            "x": 200,
+            "y": 128,
+            "s": 1.2
+          },
+          {
+            "t": "text",
+            "x": 200,
+            "y": 144,
+            "s": "Lady",
+            "anchor": "middle"
+          },
+          {
+            "t": "speech",
+            "x": 220,
+            "y": 56,
+            "s": "Brown-and-black hound?",
+            "w": 120
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "time": "Half past nine",
+      "title": "Coffee, and city folk",
+      "caption": "After the call she pours coffee and makes toast, telling herself she will not let it bother her until she has had her coffee. She decides to put the wash off until tomorrow. She thinks of how the Walpoles have not lived in the country town long enough for washing on a Tuesday to feel like a disgrace: they are still city folk. In the country they have to ask the neighbours for advice about everything. Seeing Lady's water dish under the sink, she puts on her jacket and goes next door.",
+      "quote": "they were still city folk and would probably always be city folk",
+      "look": "Outsider: she is cut off from the people she must now ask. Notice how often she measures herself against them.",
+      "mood": 5,
+      "motifs": [
+        "outsider",
+        "dog"
+      ],
+      "art": {
+        "sky": "#efe8d8",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 100,
+            "y": 106,
+            "w": 70
+          },
+          {
+            "t": "cup",
+            "x": 118,
+            "y": 106
+          },
+          {
+            "t": "person",
+            "x": 78,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "rect",
+            "x": 220,
+            "y": 114,
+            "w": 22,
+            "h": 8,
+            "c": "#9aa0a6"
+          },
+          {
+            "t": "text",
+            "x": 231,
+            "y": 134,
+            "s": "Lady's water dish",
+            "anchor": "middle"
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 44,
+            "s": "city folk, in the country",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "time": "Morning",
+      "title": "Mrs Nash and the doughnuts",
+      "caption": "Mrs Nash, in a shockingly clean house dress, is frying doughnuts in a kitchen that is freshly washed. Mrs Walpole tells her about the dog, and Mrs Nash already knows: it was at Harris's. She says there is nothing to do with a dog that kills chickens, but the best thing to try first is to tie her up with a good stout chain. She promises to bring doughnuts over later and asks Mrs Walpole to tell the grocer she wants a pork roast.",
+      "quote": "You get a good stout chain for that dog.",
+      "look": "Contrast: Mrs Nash's clean kitchen and confidence against Mrs Walpole's mess. She is kind, and also certain.",
+      "mood": 3,
+      "motifs": [
+        "outsider",
+        "dog"
+      ],
+      "art": {
+        "sky": "#f0ead8",
+        "ground": "#d6b98a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 130,
+            "y": 108,
+            "w": 90
+          },
+          {
+            "t": "rect",
+            "x": 150,
+            "y": 98,
+            "w": 50,
+            "h": 10,
+            "c": "#e8c070"
+          },
+          {
+            "t": "text",
+            "x": 175,
+            "y": 126,
+            "s": "doughnuts",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 94,
+            "y": 128,
+            "c": "#f2f2f2",
+            "label": "Mrs Nash",
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 100,
+            "y": 66,
+            "s": "a good stout chain",
+            "w": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "time": "Morning",
+      "title": "Mr White on the porch",
+      "caption": "Old Mr White, who identified the dog, sits on his porch and grins at Mrs Walpole. He asks if she will have the dog shot, and whether her husband has a gun. When she asks if there is anything she can do, he suggests tying a dead chicken around the dog's neck and leaving it there until it falls off. He has never tried it himself. She cannot show the hatred she feels.",
+      "quote": "Guess you're not going to have any more dog.",
+      "look": "Tone: relish. He is not a villain by country standards, and that is the problem.",
+      "mood": 5,
+      "motifs": [
+        "advice"
+      ],
+      "art": {
+        "sky": "#e2e6e8",
+        "ground": "#a9b18a",
+        "items": [
+          {
+            "t": "building",
+            "x": 150,
+            "w": 110,
+            "h": 58,
+            "label": "Mr White's porch"
+          },
+          {
+            "t": "person",
+            "x": 206,
+            "y": 100,
+            "c": "#8a7a6a",
+            "label": "Mr White",
+            "s": 1.05
+          },
+          {
+            "t": "person",
+            "x": 80,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 80,
+            "y": 66,
+            "s": "Is there anything I can do?",
+            "w": 126
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "time": "Late morning",
+      "title": "In the grocery",
+      "caption": "At the grocery, Mr Kittredge says it is bad luck about the dog. A man standing with him asks if she is going to shoot the dog, and says someone will put buckshot into him if she does not. They laugh. The grocer tells a story about his father's egg-eating dog, which was cured by being forced to swallow a rotten, red-hot egg. Mrs Walpole asks how the dog felt about him afterwards, and whether he ever liked him again. The grocer says no, not much of a dog anyway.",
+      "quote": "Did he ever like you again?",
+      "look": "Her question: she is the only one who thinks of the dog's feelings. Notice the men's laughter.",
+      "mood": 6,
+      "motifs": [
+        "advice"
+      ],
+      "art": {
+        "sky": "#e8e2d4",
+        "ground": "#b6aa90",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 120,
+            "y": 100,
+            "w": 100
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 100,
+            "c": "#7a8a6a",
+            "label": "Mr Kittredge",
+            "s": 0.95
+          },
+          {
+            "t": "person",
+            "x": 200,
+            "y": 100,
+            "c": "#6a6a72",
+            "label": "a customer",
+            "s": 0.95
+          },
+          {
+            "t": "person",
+            "x": 60,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "speech",
+            "x": 70,
+            "y": 60,
+            "s": "Did he ever like you again?",
+            "w": 134
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "time": "Late morning",
+      "title": "A hen with chicks",
+      "caption": "The other man leans forward and says that if she really wants to cure the dog, she should put it in a pen with a mother hen that has chicks to protect. Mrs Walpole looks at him, bewildered. The grocer laughs. The grocer says the hen would scratch the dog's eyes out, so it could never see another chicken. Mrs Walpole feels faint and moves quickly to the other end of the store.",
+      "quote": "his eyes wide and yellow, like a cat's",
+      "look": "Imagery: the man is described like an animal himself. Notice who is laughing and who feels faint.",
+      "mood": 8,
+      "motifs": [
+        "advice"
+      ],
+      "art": {
+        "sky": "#dcd8cc",
+        "ground": "#a49a86",
+        "items": [
+          {
+            "t": "fence",
+            "x": 190,
+            "y": 118,
+            "n": 8
+          },
+          {
+            "t": "text",
+            "x": 226,
+            "y": 100,
+            "s": "a pen with a mother hen and chicks",
+            "anchor": "middle"
+          },
+          {
+            "t": "person",
+            "x": 130,
+            "y": 126,
+            "c": "#6a6a72",
+            "label": "the man",
+            "s": 1.15
+          },
+          {
+            "t": "person",
+            "x": 56,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "faint",
+            "s": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "time": "Noon",
+      "title": "Lady comes home",
+      "caption": "At home Mrs Walpole cannot lie down until the dishes are washed. Then a dark shape crosses the sunlight in the doorway: Lady is back. She comes in quietly and harmlessly, with spots of blood on her legs, and drinks her water eagerly. Mrs Walpole's first impulse is to scold her and beat her, but she turns helplessly and takes the first cans she finds from the pantry.",
+      "quote": "she had spent the morning frolicking on the grass with her friends",
+      "look": "Contrast: the dog is gentle and ordinary at home. Notice Mrs Walpole's first impulse and what she does instead.",
+      "mood": 6,
+      "motifs": [
+        "dog"
+      ],
+      "art": {
+        "sky": "#eee6d4",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "door",
+            "x": 40,
+            "y": 128,
+            "w": 32,
+            "h": 60
+          },
+          {
+            "t": "dog",
+            "x": 128,
+            "y": 128,
+            "s": 1.5
+          },
+          {
+            "t": "rect",
+            "x": 134,
+            "y": 116,
+            "w": 3,
+            "h": 3,
+            "c": "#a03030"
+          },
+          {
+            "t": "rect",
+            "x": 122,
+            "y": 124,
+            "w": 3,
+            "h": 3,
+            "c": "#a03030"
+          },
+          {
+            "t": "rect",
+            "x": 200,
+            "y": 116,
+            "w": 24,
+            "h": 8,
+            "c": "#9aa0a6"
+          },
+          {
+            "t": "person",
+            "x": 262,
+            "y": 128,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.1
+          },
+          {
+            "t": "text",
+            "x": 128,
+            "y": 144,
+            "s": "quietly, harmlessly",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "time": "Lunchtime",
+      "title": "The twins' news",
+      "caption": "The children come in noisily and Judy tells Lady she is a bad dog and is going to get shot. They tell their mother what Mr Shepherd, a genial neighbour who gives them nickels, told them: a collar with big nails hammered inside, a long rope, and chickens. They take it in turns to tell it, acting out the strangling, and end by describing the spikes cutting a head off. They laugh, and Lady pants as though she were laughing too.",
+      "quote": "The spikes cut her head off",
+      "look": "Children: they pass on the cruelty with enthusiasm and affection at once. Notice how Jack kisses the dog while describing it.",
+      "mood": 8,
+      "motifs": [
+        "dog",
+        "laughter"
+      ],
+      "art": {
+        "sky": "#eee6d4",
+        "ground": "#c9a97a",
+        "horizon": 100,
+        "items": [
+          {
+            "t": "table",
+            "x": 80,
+            "y": 106,
+            "w": 100
+          },
+          {
+            "t": "person",
+            "x": 96,
+            "y": 128,
+            "c": "#6f8a99",
+            "label": "Jack",
+            "s": 0.75
+          },
+          {
+            "t": "person",
+            "x": 150,
+            "y": 128,
+            "c": "#a07f9a",
+            "label": "Judy",
+            "s": 0.75
+          },
+          {
+            "t": "dog",
+            "x": 214,
+            "y": 128,
+            "s": 1.1
+          },
+          {
+            "t": "person",
+            "x": 276,
+            "y": 130,
+            "c": "#d9d4c8",
+            "label": "their mother",
+            "s": 1,
+            "dashed": true
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 44,
+            "s": "ha ha ha",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "time": "Afternoon",
+      "title": "Outside the door",
+      "caption": "Mrs Walpole goes to the kitchen doorway to look at the cool green hills and the apple tree moving in the soft afternoon breeze. The children's voices go on behind her. Everything outside is quiet and lovely in the sunlight. She closes her eyes, and feels the harsh hands pulling her down and the sharp points closing in on her throat.",
+      "quote": "the sharp points closing in on her throat",
+      "look": "The ending: the punishment lands on her, not the dog. Compare the calm picture outside with what she feels.",
+      "mood": 10,
+      "motifs": [
+        "outsider",
+        "dog"
+      ],
+      "art": {
+        "sky": "#bfd4e0",
+        "ground": "#8fb08a",
+        "items": [
+          {
+            "t": "cloud",
+            "x": 100,
+            "y": 24
+          },
+          {
+            "t": "tree",
+            "x": 70,
+            "y": 118,
+            "s": 1.5
+          },
+          {
+            "t": "rect",
+            "x": 0,
+            "y": 76,
+            "w": 320,
+            "h": 20,
+            "c": "#7fa87a"
+          },
+          {
+            "t": "person",
+            "x": 250,
+            "y": 126,
+            "c": "#8c6f9a",
+            "label": "Mrs Walpole",
+            "s": 1.2
+          },
+          {
+            "t": "text",
+            "x": 160,
+            "y": 60,
+            "s": "quiet and lovely in the sunlight",
+            "anchor": "middle"
+          }
+        ]
+      }
+    }
+  ],
+  "motif_labels": {
+    "clock": "Hurry and the clock",
+    "unsaid": "Things she does not say",
+    "dog": "Lady the dog",
+    "outsider": "City folk",
+    "advice": "Neighbours' advice",
+    "phone": "The phone",
+    "laughter": "Laughter"
+  },
+  "characters": [
+    {
+      "name": "Mrs Walpole",
+      "group": "The Walpoles",
+      "facts": "New to a small country town. Polite, rushed, and unsure how to ask for help.",
+      "notice": "Her thoughts are far fuller than her words."
+    },
+    {
+      "name": "Mr Walpole",
+      "group": "The Walpoles",
+      "facts": "Says 'Morning' without glancing up from his paper, and leaves for work during the phone call.",
+      "notice": "Barely present."
+    },
+    {
+      "name": "Judy and Jack",
+      "group": "The Walpoles",
+      "facts": "The twins. Argue over cereal and milk, then describe a spiked collar with relish.",
+      "notice": "They love the dog and tell the story anyway."
+    },
+    {
+      "name": "Lady",
+      "group": "The dog",
+      "facts": "A brown-and-black hound, known to the neighbours as Lady Walpole. Quiet and tolerant. She comes home with blood on her legs.",
+      "notice": "The story's title is open: who is the renegade?"
+    },
+    {
+      "name": "Mrs Nash",
+      "group": "The neighbours",
+      "facts": "Next-door neighbour. Frying doughnuts in a spotless kitchen. Advises a stout chain.",
+      "notice": "Kind, and certain."
+    },
+    {
+      "name": "Mr White",
+      "group": "The neighbours",
+      "facts": "Lives two houses away. Saw the dog and named her. Suggests a dead chicken around her neck.",
+      "notice": "Pleased to have been the one who knew."
+    },
+    {
+      "name": "Mr Kittredge and a customer",
+      "group": "The neighbours",
+      "facts": "The grocer and a man leaning on the meat counter. They laugh at the idea of shooting the dog.",
+      "notice": "The grocer tells a story and does not mind the answer."
+    },
+    {
+      "name": "Mr Shepherd",
+      "group": "The neighbours",
+      "facts": "A genial neighbour who gives the children nickels and takes the boys fishing.",
+      "notice": "His idea reaches the kitchen through the twins."
+    }
+  ],
+  "compare": {
+    "title": "The advice, and how she answers",
+    "left": {
+      "head": "What the neighbours say",
+      "items": [
+        "Mrs Nash: tie her up with a good stout chain",
+        "Mr White: tie a dead chicken round her neck until it falls off",
+        "The grocer and a customer: shoot him, or try the dead chicken",
+        "The customer: put him in a pen with a mother hen and her chicks",
+        "The children, quoting Mr Shepherd: a spiked collar and a long rope"
+      ]
+    },
+    "right": {
+      "head": "What Mrs Walpole does",
+      "items": [
+        "Thanks Mrs Nash and says she will buy a chain",
+        "Asks Mr White politely if there is anything she can do",
+        "Tells the grocer, 'We're all so fond of the dog'",
+        "Smiles over her shoulder so as not to seem discourteous, and feels faint",
+        "Closes her eyes and feels the points on her own throat"
+      ]
+    },
+    "note": "Each person is helpful by country standards. She is polite each time and stronger in her head than out loud."
+  },
+  "route": {
+    "title": "Her morning",
+    "stops": [
+      {
+        "label": "Kitchen, 8:20",
+        "note": "The twins dawdle; the bus is coming."
+      },
+      {
+        "label": "Telephone",
+        "note": "A woman says Lady killed her chickens."
+      },
+      {
+        "label": "Mrs Nash",
+        "note": "Doughnuts and a good stout chain."
+      },
+      {
+        "label": "Mr White's porch",
+        "note": "A dead chicken round her neck."
+      },
+      {
+        "label": "The grocery",
+        "note": "The egg story; the pen with a hen."
+      },
+      {
+        "label": "Home at noon",
+        "note": "Lady is back; the twins tell the story."
+      },
+      {
+        "label": "The doorway",
+        "note": "The hills, the apple tree, and her own throat."
+      }
+    ]
+  },
+  "byline": "Shirley Jackson (first published 1948)"
+}
