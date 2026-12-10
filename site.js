@@ -539,3 +539,6 @@ document.querySelectorAll('.toc .grp-toggle').forEach(function(b){
     b.setAttribute('aria-expanded',String(!open));if(ul)ul.hidden=open;
   });
 });
+
+/* Offline copy: sw.js sits at the site root so it covers every page. */
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(function(){});

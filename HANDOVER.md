@@ -4,8 +4,8 @@ Prepared by Mr N. Morlin (English) — for IT deployment onto the school web ser
 
 ## What this is
 
-A fully static website (~100 HTML pages + assets): the Units 3/4 English exam
-preparation guide with interactive study tools for the 2026 Year 12 cohort.
+A fully static website (~130 HTML pages plus about 195 other files: images, PDFs, data): the Units 3/4 English exam
+preparation guide with interactive study tools for the 2027 Year 12 cohort.
 No server-side code, no database, no accounts. Everything in the zip is plain
 HTML/CSS/JS and can be served by any web server (IIS, Apache, nginx).
 
@@ -53,3 +53,7 @@ Contact: Mr Morlin, English faculty.
 - **What's new on the home page:** edit the `WHATS_NEW` list in `build.py` (newest first; the top 4 show).
 - **Ask Appleyard embeddings:** updated automatically by `make_embeddings.py` on every build and push; `make-embeddings.ps1` is no longer needed.
 - **Booklet source:** `main.tex` is backed up in the private repo NMO-SOC/yr12-english-booklet-2027. Commit and push there after editing it.
+- **Offline copy:** `sw.js` (registered by `site.js`) keeps the last copy of each page a student opened, so the site still opens on a poor connection. It is network-first, so students always get the newest page when online. Serve `sw.js` from the site root.
+- **Checks:** `.github/workflows/tests.yml` runs the unit tests, the quiz and worker tests, and `test_public_sync.py` (fails if `public/` holds stale `style.css`, `site.js` or `sw.js`) on every pull request.
+- **Content to write next:** once a month, open the GoatCounter events for `search-no-results/...` and the "flag" column of `python export_log.py`, or run `marimo edit site_notebook.py` for a ready-made view of both.
+- **Local clutter:** `scratch/`, `graphify-out/` and `.playwright-mcp/` are git-ignored; put one-off files in `scratch/`.
