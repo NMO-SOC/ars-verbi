@@ -42,3 +42,4 @@ scratch/
 .playwright-mcp/
 graphify-out/
 CLAUDE-SECURITY-*
+__marimo__/
