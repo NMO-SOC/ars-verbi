@@ -36,6 +36,7 @@ def file_ver(path):
     except OSError: return '0'
 for _f in ("style.css", "site.js"):
     shutil.copyfile(os.path.join(BUILD, _f), os.path.join(PUBLIC, "assets", _f))
+shutil.copyfile(os.path.join(BUILD, "sw.js"), os.path.join(PUBLIC, "sw.js"))   # root scope: offline copy of every page
 CSS_V = file_ver(os.path.join(PUBLIC, "assets", "style.css"))
 JS_V = file_ver(os.path.join(PUBLIC, "assets", "site.js"))
 
@@ -2053,3 +2054,5 @@ print("PAGES:", len(all_pages) + 1, "| PARTS:", len(nav_items), "| IMGS:", n_img
       "| SEARCH:", len(search), "| EXEMPLARS:", len(exemplars))
 for it in nav_items:
     print(" %02d %-46s %d chapters" % (it["num"], it["title"][:46], len(it["chapters"])))
+
+print("REMINDER: main.tex is not in this repo - commit and push it to NMO-SOC/yr12-english-booklet-2027 now.")
